@@ -1,0 +1,735 @@
+﻿cable_id,name,feature_id,segments,points,label_lon,label_lat
+auur,AUÐUR,auur-0,1,11,-11.94779301,58.05618273
+apx-west,APX West,apx-west-0,2,21,108.3366529,-15.11270672
+apx-north,APX North,apx-north-0,2,23,152.7382097,1.829869247
+apx-east-2,APX East-2,apx-east-2-0,2,14,-150.0070308,35.3359845
+petal,Petal,petal-0,1,14,-38.72052426,42.15674387
+exa-meridian,EXA Meridian,exa-meridian-0,1,12,-38.26736763,43.63843844
+staonuk,Sta’O’Nuk,staonuk-0,2,15,-151.8881299,50.16726116
+teide,Teide,teide-0,1,6,-16.83467891,27.61278461
+sharm-el-sheikhtaba,Sharm El Sheikh–Taba,sharm-el-sheikhtaba-0,1,5,34.61480922,28.67192533
+reunion,ReuNION,reunion-0,1,10,44.44622254,-26.88265013
+aurora,Aurora,aurora-0,1,17,-32.36716546,50.90984978
+ebla,Ebla,ebla-0,1,3,34.75231029,34.8840427
+canoa,Canoa,canoa-0,1,6,-64.31943139,24.90316788
+olaluz,OlaLuz,olaluz-0,1,8,-72.41508966,25.22711327
+alisios,Alisios,alisios-0,2,19,-81.09630871,-12.19631021
+fnix,Fénix,fnix-0,1,5,-67.9962698,11.18620699
+ion-cable-system-1-ics1,ION Cable System-1 (ICS1),ion-cable-system-1-ics1-0,4,21,103.6211391,-0.780498961
+i-2sea,I-2SEA,i-2sea-0,3,21,92.98084574,9.925274019
+mvista,MViSTA,mvista-0,4,129,105.189464,5.471025874
+bernacchi-1,Bernacchi-1,bernacchi-1-0,1,3,146.6386818,-40.32045368
+kunoa-north,Kunoa North,kunoa-north-0,3,16,-156.9665631,21.29572106
+oceanic-tatitlek-telecommunications-enhancement-route-otter,Oceanic Tatitlek Telecommunications Enhancement Route (OTTER),oceanic-tatitlek-telecommunications-enhancement-route-otter-0,1,7,-146.6897911,61.00651754
+iokwe,IOKWE,iokwe-0,1,2,171.3392295,6.834015701
+andromeda,ANDROMEDA,andromeda-0,1,28,22.2242674,36.20957594
+norte-conectado-infovia-06,Norte Conectado (Infovia 06),norte-conectado-infovia-06-0,1,27,-64.34704314,-6.435769079
+norte-conectado-infovia-08,Norte Conectado (Infovia 08),norte-conectado-infovia-08-0,1,15,-68.27711461,-6.4257081
+norte-conectado-infovia-05,Norte Conectado (Infovia 05),norte-conectado-infovia-05-0,1,22,-61.76313927,-6.130729857
+fea,FEA,fea-0,7,66,48.28492053,12.64819697
+pasela,PASELA,pasela-0,1,57,136.2959654,-8.335578947
+kattegat-cable,Kattegat Cable,kattegat-cable-0,1,4,11.20702179,57.40084136
+le-vasa,Le Vasa,le-vasa-0,1,3,-170.3269944,-15.33603257
+apx-east,APX East,apx-east-0,4,28,-158.4036802,19.536653
+i-am-cable,I-AM Cable,i-am-cable-0,5,45,118.758748,16.79348078
+barracuda,Barracuda,barracuda-0,1,8,5.069024473,41.15519509
+thetis-express,Thetis Express,thetis-express-0,1,9,24.2868613,36.59558861
+antigua-st-kitts,Antigua-St.Kitts,antigua-st-kitts-0,1,4,-62.3010948,17.25380427
+panam-south,PanAm South,panam-south-0,1,8,-80.41343461,3.376496438
+grand-bahama-bimini-submarine-cable,Grand Bahama Bimini Submarine Cable,grand-bahama-bimini-submarine-cable-0,1,3,-78.94767107,26.06145008
+adamasia-cable-system-1-acs-1,Adamasia Cable System 1 (ACS-1),adamasia-cable-system-1-acs-1-0,1,7,159.9762928,-6.967845032
+red-hook-little-saint-james,Red Hook-Little Saint James,red-hook-little-saint-james-0,1,2,-64.83241946,18.3123613
+verena,Verena,verena-0,1,4,4.018840383,54.87980263
+dhivaru,Dhivaru,dhivaru-0,2,11,74.54454111,-1.43531491
+fastnet,Fastnet,fastnet-0,1,11,-42.19412113,46.05589298
+longyearbyen-ny-lesund,Longyearbyen-Ny-Ålesund,longyearbyen-ny-lesund-0,2,22,11.79224936,78.12717328
+portsmouth-ryde-11,Portsmouth-Ryde 11,portsmouth-ryde-11-0,1,4,-1.099794365,50.74599612
+portsmouth-ryde-10,Portsmouth-Ryde 10,portsmouth-ryde-10-0,1,2,-1.125284073,50.76665702
+cowes-fawley-2,Cowes-Fawley 2,cowes-fawley-2-0,1,2,-1.344465068,50.77350783
+kardesa,Kardesa,kardesa-0,3,9,34.68143413,42.20609496
+asia-united-gateway-east-aug-east,Asia United Gateway East (AUG East),asia-united-gateway-east-aug-east-0,8,47,120.5229492,21.19471663
+trans-global-cable-system-tgcs,Trans Global Cable System (TGCS),trans-global-cable-system-tgcs-0,2,9,108.3903467,-1.767195144
+tmx5,TMX5,tmx5-0,1,2,-108.0617045,23.13736058
+candle,Candle,candle-0,5,37,124.6533066,15.00880984
+mobily-red-sea-cable-mrsc,Mobily Red Sea Cable (MRSC),mobily-red-sea-cable-mrsc-0,1,3,34.96176018,27.46848421
+challenger-one-bermuda,Challenger One Bermuda,challenger-one-bermuda-0,1,3,-64.68092714,32.24912552
+americas-ii-west,Americas-II West,americas-ii-west-0,1,5,-65.35452056,18.4193555
+daraja,Daraja,daraja-0,1,9,49.65891625,5.203587903
+ithaafushi-maafushi-hulhumale,Ithaafushi-Maafushi-Hulhumale,ithaafushi-maafushi-hulhumale-0,1,3,73.50361651,4.01163414
+farewell-change-fogo,Farewell-Change-Fogo,farewell-change-fogo-0,1,3,-54.38380955,49.58393869
+indonesia-tengah-cable-systems,Indonesia Tengah Cable Systems,indonesia-tengah-cable-systems-0,6,33,123.2293213,-5.491358707
+manx-northern-ireland,Manx-Northern Ireland,manx-northern-ireland-0,1,2,-5.1254285,54.26059798
+jako,JAKO,jako-0,1,3,129.9150381,34.54274037
+taiwan-matsu-no-4,Taiwan-Matsu No.4,taiwan-matsu-no-4-0,1,8,120.718718,26.10949725
+sol,Sol,sol-0,3,16,-40.86025117,34.56809567
+mjolner-east,Mjolner East,mjolner-east-0,2,8,20.52159531,58.26490685
+mjolner-west,Mjolner West,mjolner-west-0,1,4,19.91763819,60.52450058
+rising-8,RISING 8,rising-8-0,1,2,104.0601055,1.274539332
+rising-8,RISING 8,rising-8-1,1,8,106.6882219,-2.053006138
+project-waterworth,Project Waterworth,project-waterworth-0,6,128,5.863543126,-27.98841785
+qe-south,Q&E South,qe-south-0,1,3,0.747625797,50.38235095
+qe-north,Q&E North,qe-north-0,1,4,2.151685674,51.16076158
+e2a,E2A,e2a-0,5,28,150.2048359,35.33956063
+fibre-in-gulf-fig,Fibre in Gulf (FIG),fibre-in-gulf-fig-0,5,20,53.05222387,25.82851007
+tanjung-pandan-sungai-kakap,Tanjung Pandan-Sungai Kakap,tanjung-pandan-sungai-kakap-0,1,7,108.005434,-1.160354699
+groote-eylandt,Groote Eylandt,groote-eylandt-0,1,2,136.0796654,-14.07103512
+sovetskaya-gavan-ilyinskoye,Sovetskaya Gavan-Ilyinskoye,sovetskaya-gavan-ilyinskoye-0,1,2,141.241537,48.47733128
+tampnet-south,Tampnet South,tampnet-south-0,1,6,3.278736328,56.18224714
+tampnet-north,Tampnet North,tampnet-north-0,3,13,1.97515726,57.76223386
+sx-tasman-express-sx-tx,SX Tasman Express (SX-TX),sx-tasman-express-sx-tx-0,1,5,162.6450959,-37.07495892
+padang-tua-pejat,Padang-Tua Pejat,padang-tua-pejat-0,1,2,99.97532568,-1.486040687
+orient-island-ring,Orient Island Ring,orient-island-ring-0,6,15,-14.4133794,27.70820083
+arctic-way,Arctic Way,arctic-way-0,2,12,4.312682926,72.38263794
+thailand-domestic-submarine-cable-network-tdscn,Thailand Domestic Submarine Cable Network (TDSCN),thailand-domestic-submarine-cable-network-tdscn-0,1,11,99.26496211,10.52218709
+cat-submarine-network-csn,CAT Submarine Network (CSN),cat-submarine-network-csn-0,1,7,101.0779424,10.02863228
+orca,ORCA,orca-0,3,21,150.2496032,30.59792888
+cyclades-a,Cyclades A,cyclades-a-0,3,14,24.67009331,37.68232289
+cyclades-b,Cyclades B,cyclades-b-0,2,8,25.38123695,37.27969559
+lake-tanganyika,Lake Tanganyika,lake-tanganyika-0,1,8,29.33755345,-4.703290646
+lake-albert-1,Lake Albert 1,lake-albert-1-0,1,2,30.57232449,1.277493699
+lake-albert-2,Lake Albert 2,lake-albert-2-0,1,2,30.54342213,1.247496475
+celia,CELIA,celia-0,6,39,-70.74409649,22.65946666
+awashima-murakami,Awashima-Murakami,awashima-murakami-0,2,8,139.3170687,38.29678084
+tasman-ring-network-phase-1,Tasman Ring Network-Phase 1,tasman-ring-network-phase-1-0,1,10,156.0428276,-41.88946331
+okinawa-miyakojima-ishigaki,Okinawa-Miyakojima-Ishigaki,okinawa-miyakojima-ishigaki-0,1,7,126.0793513,24.96315626
+mishima-village,Mishima Village,mishima-village-0,2,10,130.2819002,31.26224749
+talaylink,TalayLink,talaylink-0,3,30,110.5954483,-26.60668996
+bosun,Bosun,bosun-0,1,11,118.4043164,-11.11109896
+finland-estonia-connection-1-fec-1,Finland Estonia Connection 1 (FEC-1),finland-estonia-connection-1-fec-1-0,1,4,25.0182487,59.78822695
+eagle,EAGLE,eagle-0,2,16,22.8934386,34.82609007
+e-finest,E-FINEST,e-finest-0,1,4,24.63755678,59.80878554
+finland-estonia-connection-2-fec-2,Finland Estonia Connection 2 (FEC-2),finland-estonia-connection-2-fec-2-0,1,4,24.90866399,59.79555433
+sealink-south,SEALink South,sealink-south-0,2,15,-132.3379834,55.3681639
+isle-au-haut-cable,Isle Au Haut Cable,isle-au-haut-cable-0,1,2,-68.64592282,44.10391449
+hokkaido-rebun-rishiri,Hokkaido-Rebun-Rishiri,hokkaido-rebun-rishiri-0,1,3,141.3723113,45.29260325
+okinawa-remote-islands,Okinawa Remote Islands,okinawa-remote-islands-0,5,17,125.1827238,25.41825402
+minamidaito-island,Minamidaito Island,minamidaito-island-0,1,4,129.4589709,25.81352764
+kitadaito-island,Kitadaito Island,kitadaito-island-0,1,4,129.5127865,25.92451606
+daito-loop,Daito Loop,daito-loop-0,1,2,131.2737644,25.89441667
+vaka,VAKA,vaka-0,1,3,176.5280354,-11.18421197
+konstanz-friedrichshafen,Konstanz-Friedrichshafen,konstanz-friedrichshafen-0,1,2,9.32662485,47.6698572
+konstanz-meersburg,Konstanz-Meersburg,konstanz-meersburg-0,1,2,9.223155109,47.68741077
+muroran-hachinohe,Muroran-Hachinohe,muroran-hachinohe-0,1,4,141.6468388,41.5217676
+emc-west-1,EMC West-1,emc-west-1-0,4,34,14.4542852,35.55827685
+emc-west-2,EMC West-2,emc-west-2-0,3,27,19.49883931,35.2351426
+asia-connect-cable-1-acc-1,Asia Connect Cable-1 (ACC-1),asia-connect-cable-1-acc-1-0,9,73,143.9201445,12.80096324
+norte-conectado-infovia-00,Norte Conectado (Infovia 00),norte-conectado-infovia-00-0,1,18,-52.89739681,-1.61245949
+norte-conectado-infovia-01,Norte Conectado (Infovia 01),norte-conectado-infovia-01-0,1,20,-57.25917509,-2.50667884
+norte-conectado-infovia-02,Norte Conectado (Infovia 02),norte-conectado-infovia-02-0,1,27,-67.69779897,-2.832267376
+norte-conectado-infovia-03,Norte Conectado (Infovia 03),norte-conectado-infovia-03-0,1,17,-50.7643137,-1.427413945
+norte-conectado-infovia-04,Norte Conectado (Infovia 04),norte-conectado-infovia-04-0,1,10,-61.56169849,0.695238524
+projeto-amaznia-conectada-pac-01,Projeto Amazônia Conectada (PAC 01),projeto-amaznia-conectada-pac-01-0,1,15,-61.83819747,-3.890148121
+projeto-amaznia-conectada-pac-02,Projeto Amazônia Conectada (PAC 02),projeto-amaznia-conectada-pac-02-0,1,18,-63.54264465,-0.487375146
+barat-timur-indonesia-2-bti-2,Barat Timur Indonesia-2 (BTI-2),barat-timur-indonesia-2-bti-2-0,9,51,115.0642446,-6.058897974
+trans-caspian-fiber-optic-cable,Trans-Caspian Fiber Optic Cable,trans-caspian-fiber-optic-cable-0,1,4,50.35170929,42.1662929
+kangaroo-island-2,Kangaroo Island 2,kangaroo-island-2-0,1,2,137.8681824,-35.62775164
+bangladesh-private-cable-system-bpcs,Bangladesh Private Cable System (BPCS),bangladesh-private-cable-system-bpcs-0,1,7,93.18105844,17.21273509
+vstervik-visby,Västervik-Visby,vstervik-visby-0,1,4,17.47347414,57.75922374
+oskarshamn-visby,Oskarshamn-Visby,oskarshamn-visby-0,1,5,17.35483918,57.53696966
+globalconnect-6-gc6,GlobalConnect 6 (GC6),globalconnect-6-gc6-0,1,2,10.04430712,55.63818954
+vietnam-singapore-cable-system-vts,Vietnam-Singapore Cable System (VTS),vietnam-singapore-cable-system-vts-0,3,16,106.4532516,5.730996285
+lake-michigan-crossing-peninsula-and-island-connection,Lake Michigan Crossing Peninsula and Island Connection,lake-michigan-crossing-peninsula-and-island-connection-0,1,8,-85.61138391,45.7105709
+lake-michigan-chicago-crossing,Lake Michigan Chicago Crossing,lake-michigan-chicago-crossing-0,2,8,-87.04280711,41.99697907
+nongsa-changi,Nongsa-Changi,nongsa-changi-0,1,3,104.0768804,1.295370026
+insica,INSICA,insica-0,1,4,103.8595046,1.191125804
+ioema-1,IOEMA-1,ioema-1-0,6,29,6.183178399,53.85288802
+umoja,Umoja,umoja-0,1,8,73.36913616,-30.19427262
+proa,Proa,proa-0,2,11,140.9440977,23.96831805
+taihei,Taihei,taihei-0,2,10,160.2883681,32.02917547
+new-cam-ring,New CAM Ring,new-cam-ring-0,5,29,-18.32402653,38.83193922
+sto-hel-one,STO-HEL-One,sto-hel-one-0,2,11,20.54861234,60.63045843
+sovetskaya-gavan-uglegorsk,Sovetskaya Gavan-Uglegorsk,sovetskaya-gavan-uglegorsk-0,1,2,141.1317574,49.0150886
+rompin-tioman-island,Rompin-Tioman Island,rompin-tioman-island-0,1,2,103.8242609,2.808355911
+besut-perhentian-islands,Besut-Perhentian Islands,besut-perhentian-islands-0,1,3,102.660266,5.858942719
+lumut-pangkor-island,Lumut-Pangkor Island,lumut-pangkor-island-0,1,2,100.604422,4.210781411
+calvi-st-florent,Calvi-St. Florent,calvi-st-florent-0,1,5,8.986297648,42.74371346
+romsar-2,ROMSAR 2,romsar-2-0,1,11,10.05080748,41.79429658
+les-dhyres-cable,Îles d'Hyères Cable,les-dhyres-cable-0,1,5,6.363991434,43.00615564
+lic-lin-lamp,Lic-Lin-Lamp,lic-lin-lamp-0,1,5,13.32713258,36.25158655
+ruppione-isolella,Ruppione-Isolella,ruppione-isolella-0,1,5,8.601761055,41.70530774
+sarco,SARCO,sarco-0,1,2,9.179701715,41.31515225
+honomoana,Honomoana,honomoana-0,7,40,-140.3028525,12.53258835
+tabua,Tabua,tabua-0,6,41,-158.6403066,19.81612521
+hawaiian-islands-fiber-link-hifl,Hawaiian Islands Fiber Link (HIFL),hawaiian-islands-fiber-link-hifl-0,5,28,-155.6115841,20.58579501
+5-villages-6-islands,5 Villages 6 Islands,5-villages-6-islands-0,6,26,139.9155048,32.80032038
+izu-islands-cable-system,Izu Islands Cable System,izu-islands-cable-system-0,1,9,139.486316,34.05581335
+hachijojima-mainland,Hachijojima-Mainland,hachijojima-mainland-0,1,4,139.8573968,34.13267918
+ogasawara-cable-network,Ogasawara Cable Network,ogasawara-cable-network-0,3,13,140.9518115,30.0582676
+bulikula,Bulikula,bulikula-0,11,58,159.8318603,-3.531667449
+halaihai,Halaihai,halaihai-0,5,24,-128.7871688,-20.88365712
+coral-bridge,Coral Bridge,coral-bridge-0,1,2,34.9509968,29.5367539
+tamtam,Tamtam,tamtam-0,4,17,168.2640474,-19.50042572
+barat-timur-indonesia-1-bti-1,Barat Timur Indonesia-1 (BTI-1),barat-timur-indonesia-1-bti-1-0,5,39,117.2195217,-3.838737452
+jeju-udo,Jeju-Udo,jeju-udo-0,1,2,126.9325289,33.47345376
+domestic-submarine-cable-of-maldives-dscom,Domestic Submarine Cable of Maldives (DSCoM),domestic-submarine-cable-of-maldives-dscom-0,3,14,72.7523227,3.153668531
+nome-to-homer-express-nthe,Nome to Homer Express (NTHE),nome-to-homer-express-nthe-0,5,36,-163.41548,59.03611613
+mercator,Mercator,mercator-0,1,4,2.188491012,51.3766755
+iceni,Iceni,iceni-0,1,5,3.201748854,52.79015091
+tam-1,TAM-1,tam-1-0,9,56,-73.10356091,23.77858245
+cross-sound-cable,Cross Sound Cable,cross-sound-cable-0,1,3,-72.87873602,41.13651601
+tautira-teahupoo,Tautira-Teahupo'o,tautira-teahupoo-0,1,5,-149.1410735,-17.91763375
+whidbey-island-seattle,Whidbey Island-Seattle,whidbey-island-seattle-0,1,5,-122.4252553,47.76389239
+whidbey-island-everett,Whidbey Island-Everett,whidbey-island-everett-0,1,2,-122.281925,47.9780225
+whidbey-island-hat-island,Whidbey Island-Hat Island,whidbey-island-hat-island-0,1,2,-122.3386168,47.99652986
+whidbey-island-camano-island,Whidbey Island-Camano Island,whidbey-island-camano-island-0,1,2,-122.5417181,48.12044241
+israel-coasting-1-ic-1,Israel Coasting 1 (IC-1),israel-coasting-1-ic-1-0,2,23,34.82774875,32.30639881
+zayo-festoon,Zayo Festoon,zayo-festoon-0,1,10,-119.9212378,34.25287626
+fish-south,FISH South,fish-south-0,5,46,-140.0590515,59.52316532
+patara-2,Patara-2,patara-2-0,2,12,133.2583729,-0.041831009
+nuvem,Nuvem,nuvem-0,4,21,-52.48579468,33.29578856
+tko-connect,TKO Connect,tko-connect-0,2,6,114.2548421,22.2916913
+airraq,Airraq,airraq-0,4,31,-160.4808504,58.32675711
+javali,JAVALI,javali-0,1,4,114.5971356,-8.83616901
+jalapati,Jalapati,jalapati-0,1,3,114.4345594,-8.390174166
+fish-north,FISH North,fish-north-0,1,11,-146.5992583,60.66661077
+sydney-melbourne-adelaide-perth-smap,Sydney-Melbourne-Adelaide-Perth (SMAP),sydney-melbourne-adelaide-perth-smap-0,4,28,132.4514961,-37.19272194
+ulleung-mainland-2,Ulleung-Mainland 2,ulleung-mainland-2-0,1,4,130.1262683,37.27733076
+jeju-mainland-3,Jeju-Mainland 3,jeju-mainland-3-0,1,5,127.539296,34.00615715
+jeju-mainland-2,Jeju-Mainland 2,jeju-mainland-2-0,1,4,127.1699927,33.99757611
+yuza-tobishima,Yuza-Tobishima,yuza-tobishima-0,1,3,139.7253894,39.0950371
+yui,YUI,yui-0,2,10,126.3755862,24.501004
+beaufort,Beaufort,beaufort-0,1,4,-5.884989154,51.82305515
+tpu,TPU,tpu-0,5,26,150.200263,16.57427596
+sihanoukville-hong-kong-shv-hk,Sihanoukville-Hong Kong (SHV-HK),sihanoukville-hong-kong-shv-hk-0,1,10,110.0100268,12.5713606
+american-1,AmeriCan-1,american-1-0,3,19,-122.5913345,48.01016245
+anjana,Anjana,anjana-0,1,12,-40.83823293,39.21588934
+sunoque-ii,Sunoque II,sunoque-ii-0,1,3,-68.86272864,48.5890864
+sunoque-i,Sunoque I,sunoque-i-0,1,3,-68.35435429,48.88002864
+vancouver-bowen-island-vancouver-island,Vancouver-Bowen Island-Vancouver Island,vancouver-bowen-island-vancouver-island-0,2,7,-123.8953996,49.41860561
+fish-west,FISH West,fish-west-0,1,21,-147.6180973,60.21192204
+sunoque-iii,Sunoque III,sunoque-iii-0,1,3,-66.47500823,49.67966584
+t3,T3,t3-0,1,12,45.03562963,-27.13791453
+submarine-cable-in-the-philippines-scip,Submarine Cable in the Philippines (SCiP),submarine-cable-in-the-philippines-scip-0,7,49,122.4260347,12.16569851
+taiwan-penghu-kinmen-matsu-no-2-tpkm2,Taiwan Penghu Kinmen Matsu No.2 (TPKM2),taiwan-penghu-kinmen-matsu-no-2-tpkm2-0,3,11,119.541825,24.36196861
+red2med,Red2Med,red2med-0,1,11,32.46450486,29.75791935
+r100-north,R100 North,r100-north-0,16,45,-1.958120494,59.35416749
+piano-isole-minori,Piano Isole Minori,piano-isole-minori-0,13,48,11.93913766,36.8401457
+east-micronesia-cable-system-emcs,East Micronesia Cable System (EMCS),east-micronesia-cable-system-emcs-0,3,13,165.1337908,2.379492515
+energy-bridge-cable,Energy Bridge Cable,energy-bridge-cable-0,1,2,36.68098679,45.42731785
+globalconnect-aurora,GlobalConnect Aurora,globalconnect-aurora-0,6,23,15.61283241,55.80375186
+tikal-amx3,TIKAL-AMX3,tikal-amx3-0,2,18,-85.04597082,22.47541057
+connected-coast,Connected Coast,connected-coast-0,35,139,-126.8341388,50.54897851
+connected-coast,Connected Coast,connected-coast-1,17,122,-128.6323226,53.13257219
+haikou-beihai-cable,Haikou-Beihai Cable,haikou-beihai-cable-0,1,3,109.235074,20.63674891
+ningbo-zhoushan-cable,Ningbo-Zhoushan Cable,ningbo-zhoushan-cable-0,1,3,121.7635626,30.16082434
+dalian-yantai-cable,Dalian-Yantai Cable,dalian-yantai-cable-0,1,3,121.6065358,38.22073141
+petropavlovsk-kamchatsky---anadyr,Petropavlovsk-Kamchatsky - Anadyr,petropavlovsk-kamchatsky---anadyr-0,3,15,170.2676344,54.84967799
+cadmos-2,CADMOS-2,cadmos-2-0,1,4,34.53155372,34.33003036
+norfest,Norfest,norfest-0,7,35,7.781000063,57.87071672
+arimao,ARIMAO,arimao-0,1,10,-71.54107006,16.92861162
+eastern-light-sweden-finland-ii,Eastern Light Sweden-Finland II,eastern-light-sweden-finland-ii-0,1,12,21.31191198,59.90808366
+timor-leste-south-submarine-cable-tlssc,Timor-Leste South Submarine Cable (TLSSC),timor-leste-south-submarine-cable-tlssc-0,1,8,127.4941061,-9.106975524
+medloop,Medloop,medloop-0,1,4,7.78185563,42.18150711
+medloop,Medloop,medloop-1,2,11,7.308275093,42.98029989
+asia-link-cable-alc,Asia Link Cable (ALC),asia-link-cable-alc-0,7,41,112.4164779,10.04370058
+manta,MANTA,manta-0,6,31,-80.95313552,16.02710219
+taiwan-penghu-kinmen-matsu-no-3-tpkm3,Taiwan Penghu Kinmen Matsu No.3 (TPKM3),taiwan-penghu-kinmen-matsu-no-3-tpkm3-0,4,21,119.3265271,23.74006483
+unitirreno,Unitirreno,unitirreno-0,3,19,10.92076843,41.0550611
+kochi-lakshadweep-islands-kli-sofc,Kochi-Lakshadweep Islands (KLI-SOFC),kochi-lakshadweep-islands-kli-sofc-0,5,41,73.83756587,10.68287785
+sagres,Sagres,sagres-0,1,6,-9.158888038,37.49365483
+continente-madeira,Continente-Madeira,continente-madeira-0,1,6,-13.43524752,36.04351784
+almera-melilla-alme,Almería-Melilla (ALME),almera-melilla-alme-0,1,4,-2.543969417,36.00572179
+roquetas-melilla-cam,Roquetas-Melilla (CAM),roquetas-melilla-cam-0,1,4,-2.65756067,35.99866657
+philippine-domestic-submarine-cable-network-pdscn,Philippine Domestic Submarine Cable Network (PDSCN),philippine-domestic-submarine-cable-network-pdscn-0,22,95,121.8480864,7.691515447
+groix-4,Groix 4,groix-4-0,1,3,-3.480189037,47.68245465
+thetis,Thetis,thetis-0,10,39,26.93845589,35.69536322
+juno,JUNO,juno-0,3,18,-149.7385267,42.42191791
+vodafone-greece-domestic,Vodafone Greece Domestic,vodafone-greece-domestic-0,1,4,24.54221061,37.79066939
+apocs-1,APOCS 1,apocs-1-0,1,4,-59.64279083,46.86540583
+apocs-2,APOCS 2,apocs-2-0,2,8,-59.93902786,47.40045396
+unitel-north-submarine-cable-unsc,Unitel North Submarine Cable (UNSC),unitel-north-submarine-cable-unsc-0,2,13,11.48630024,-6.713444863
+romulo,Romulo,romulo-0,1,4,1.111940162,39.43815664
+penbal-4,Penbal-4,penbal-4-0,1,7,1.321871257,38.9295648
+trans-adriatic-express-tae,Trans Adriatic Express (TAE),trans-adriatic-express-tae-0,1,4,18.84586567,40.62759182
+olisipo,Olisipo,olisipo-0,1,6,-9.289230839,38.2719984
+carnival-submarine-network-1-csn-1,Carnival Submarine Network-1 (CSN-1),carnival-submarine-network-1-csn-1-0,4,29,-84.65743758,17.93171527
+sea-h2x,SEA-H2X,sea-h2x-0,4,27,111.3682206,10.24436503
+hronn,Hronn,hronn-0,2,7,6.459455514,55.37596796
+cook-strait,Cook Strait,cook-strait-0,1,3,174.4301836,-41.37029288
+minoas-east-and-west,Minoas East and West,minoas-east-and-west-0,1,7,23.66363463,35.66560465
+apollo-east-and-west,Apollo East and West,apollo-east-and-west-0,1,13,24.84719133,35.48642068
+seamewe-6,SeaMeWe-6,seamewe-6-0,17,138,67.71027968,15.06328387
+biznet-nusantara-cable-system-1-bncs-1,Biznet Nusantara Cable System-1 (BNCS-1),biznet-nusantara-cable-system-1-bncs-1-0,2,6,105.7066125,-5.950901469
+hokkaido-akita-cable,Hokkaido-Akita Cable,hokkaido-akita-cable-0,1,9,138.8249759,42.52538602
+topaz,Topaz,topaz-0,5,35,-152.3035664,49.58728674
+medusa-submarine-cable-system,Medusa Submarine Cable System,medusa-submarine-cable-system-0,5,16,1.310438737,37.0908864
+medusa-submarine-cable-system,Medusa Submarine Cable System,medusa-submarine-cable-system-1,14,66,20.62062758,34.74930825
+saudi-vision,Saudi Vision,saudi-vision-0,3,17,36.69993,25.5430885
+scotland-northern-ireland-4,Scotland-Northern Ireland 4,scotland-northern-ireland-4-0,1,4,-5.373545682,55.15334082
+scotland-northern-ireland-3,Scotland-Northern Ireland 3,scotland-northern-ireland-3-0,1,4,-5.295928196,54.68794521
+hawaiki-nui-1,Hawaiki Nui 1,hawaiki-nui-1-0,10,73,115.5138499,-7.882913102
+blue,Blue,blue-0,13,58,27.5423391,34.02895456
+raman,Raman,raman-0,5,40,50.51187004,14.01327207
+kingisepp-kaliningrad-system-baltika,Kingisepp-Kaliningrad System (Baltika),kingisepp-kaliningrad-system-baltika-0,1,10,22.51934076,59.17716405
+deep-blue-one,Deep Blue One,deep-blue-one-0,5,22,-56.18860702,7.655289169
+apricot,Apricot,apricot-0,2,22,129.2379807,20.05908809
+apricot,Apricot,apricot-1,5,41,119.9649704,1.184104061
+scylla,Scylla,scylla-0,1,5,3.169706576,52.62326142
+polar-express,Polar Express,polar-express-0,1,9,48.42333327,69.78245285
+polar-express,Polar Express,polar-express-1,13,71,100.7576606,77.59274941
+darwin-jakarta-singapore-cable-djsc,Darwin-Jakarta-Singapore Cable (DJSC),darwin-jakarta-singapore-cable-djsc-0,1,5,114.1680078,-19.80010704
+zeus,Zeus,zeus-0,1,4,3.132223909,52.48646132
+india-asia-xpress-iax,India Asia Xpress (IAX),india-asia-xpress-iax-0,2,5,88.07615026,12.08036113
+india-asia-xpress-iax,India Asia Xpress (IAX),india-asia-xpress-iax-1,6,42,82.9155752,2.434669825
+india-europe-xpress-iex,India Europe Xpress (IEX),india-europe-xpress-iex-0,11,86,48.47984086,12.25642992
+firmina,Firmina,firmina-0,3,27,-34.3473491,1.407257351
+firmina,Firmina,firmina-1,1,5,-62.35831097,20.9233
+ionian,Ionian,ionian-0,1,4,18.93871076,38.98126593
+sape-labuan-bajo-ende-kupang,Sape-Labuan Bajo-Ende-Kupang,sape-labuan-bajo-ende-kupang-0,2,10,122.547503,-9.60922246
+kupang-alor-cable-systems,Kupang-Alor Cable Systems,kupang-alor-cable-systems-0,1,6,123.6297514,-9.10097456
+denpasar-waingapu-cable-systems,Denpasar-Waingapu Cable Systems,denpasar-waingapu-cable-systems-0,3,20,116.6921657,-9.364432611
+bifrost,Bifrost,bifrost-0,1,5,-120.106389,33.37325212
+bifrost,Bifrost,bifrost-1,7,56,-152.3830534,37.36629964
+echo,Echo,echo-0,1,8,160.861888,21.51860044
+echo,Echo,echo-1,4,34,127.3711136,-4.619987345
+echo,Echo,echo-2,1,6,-152.864421,36.50721872
+jamaica-submarine-cable-festoon-system-jscfs,Jamaica Submarine Cable Festoon System (JSCFS),jamaica-submarine-cable-festoon-system-jscfs-0,1,11,-77.84875084,17.98210713
+kafos,KAFOS,kafos-0,2,12,28.05976846,41.87846575
+jakarta-bangka-batam-singapore-b2js,Jakarta-Bangka-Batam-Singapore (B2JS),jakarta-bangka-batam-singapore-b2js-0,1,18,105.8468008,-1.886298408
+maroc-telecom-west-africa,Maroc Telecom West Africa,maroc-telecom-west-africa-0,5,35,-16.68894148,8.725316794
+africa-1,Africa-1,africa-1-0,10,90,48.51132785,11.8240407
+natitua-sud,Natitua Sud,natitua-sud-0,2,9,-148.9498202,-20.46017447
+cogim,COGIM,cogim-0,2,8,-63.09871067,47.99957082
+au-aleutian,AU-Aleutian,au-aleutian-0,6,18,-163.1289862,54.7882235
+au-aleutian,AU-Aleutian,au-aleutian-1,6,56,-159.8039589,55.39091487
+sealink,SEALink,sealink-0,1,33,-133.5728856,57.16786004
+colombian-festoon,Colombian Festoon,colombian-festoon-0,2,11,-75.57206688,10.34577135
+iris,IRIS,iris-0,1,14,-14.88823024,59.70271873
+amitie,Amitie,amitie-0,2,15,-35.61512826,47.2289169
+gulf-of-mexico-fiber-optic-network,Gulf of Mexico Fiber Optic Network,gulf-of-mexico-fiber-optic-network-0,1,6,-91.16801373,28.05519879
+havsil,Havsil,havsil-0,1,4,8.401890179,57.66162794
+grace-hopper,Grace Hopper,grace-hopper-0,2,65,-38.46669041,42.66535628
+asia-direct-cable-adc,Asia Direct Cable (ADC),asia-direct-cable-adc-0,6,54,120.8898811,20.05833455
+eaufon-3,EAUFON 3,eaufon-3-0,6,37,-68.97503762,60.34035186
+eaufon-2,EAUFON 2,eaufon-2-0,4,19,-78.53781712,62.76322167
+eaufon-1,EAUFON 1,eaufon-1-0,4,24,-77.2217396,56.73124145
+2africa,2Africa,2africa-0,14,71,60.52503136,18.27768421
+2africa,2Africa,2africa-1,38,214,-21.14428588,16.45536331
+sir-abu-nuayr-cable,Sir Abu Nu’ayr Cable,sir-abu-nuayr-cable-0,1,4,54.79394747,25.50678055
+senegal-horn-of-africa-regional-express-share-cable,Senegal Horn of Africa Regional Express (SHARE) Cable,senegal-horn-of-africa-regional-express-share-cable-0,1,4,-20.5083437,14.58351165
+gondwana-2picot-2,Gondwana-2/Picot-2,gondwana-2picot-2-0,6,23,172.0945118,-20.01293205
+java-kalimantan-sulawesi-jakasusi,Java-Kalimantan-Sulawesi (JAKASUSI),java-kalimantan-sulawesi-jakasusi-0,1,11,114.8172582,-4.378143198
+ixchel,Ixchel,ixchel-0,1,3,-87.00221007,20.50543386
+dos-continentes-l-ll,DOS CONTINENTES l & ll,dos-continentes-l-ll-0,1,7,-5.317170136,35.89240754
+crosschannel-fibre,CrossChannel Fibre,crosschannel-fibre-0,1,4,0.258988428,50.26698213
+x-link-submarine-cable,X-Link Submarine Cable,x-link-submarine-cable-0,1,5,-58.42683685,10.00667814
+maldives-sri-lanka-cable-msc,Maldives Sri Lanka Cable (MSC),maldives-sri-lanka-cable-msc-0,1,4,76.75325064,5.4087405
+eviny-digital,Eviny Digital,eviny-digital-0,1,23,5.510618084,59.58239555
+tokelau-submarine-cable,Tokelau Submarine Cable,tokelau-submarine-cable-0,1,8,-172.0457898,-9.178183025
+mist,MIST,mist-0,4,35,83.14307883,2.935143072
+la-gomera-el-hierro,La Gomera-El Hierro,la-gomera-el-hierro-0,1,5,-17.40643238,27.77980823
+tegopa,TEGOPA,tegopa-0,1,11,-17.10467386,28.17764372
+tenerife-la-palma,Tenerife-La Palma,tenerife-la-palma-0,1,5,-17.15328043,28.68999205
+tenerife-gran-canaria,Tenerife-Gran Canaria,tenerife-gran-canaria-0,1,4,-16.11496653,28.15494878
+candalta,CANDALTA,candalta-0,2,10,-16.00881179,28.22552319
+transcan-2,TRANSCAN-2,transcan-2-0,2,7,-14.85119135,27.85463852
+converge-domestic-submarine-cable-network-cdscn,Converge Domestic Submarine Cable Network (CDSCN),converge-domestic-submarine-cable-network-cdscn-0,9,59,120.9181438,11.95585821
+guadeloupe-cable-des-iles-du-sud-gcis,Guadeloupe Cable des Iles du Sud (GCIS),guadeloupe-cable-des-iles-du-sud-gcis-0,4,11,-61.35044267,16.11397308
+rockabill,Rockabill,rockabill-0,1,5,-4.571461648,53.76256062
+oman-australia-cable-oac,Oman Australia Cable (OAC),oman-australia-cable-oac-0,1,3,57.39295929,16.59728162
+oman-australia-cable-oac,Oman Australia Cable (OAC),oman-australia-cable-oac-1,3,20,77.83897821,-11.77688553
+tanjung-pandan-sungai-kakap,Tanjung Pandan-Sungai Kakap,tanjung-pandan-sungai-kakap-1,1,6,108.1156805,-1.226769228
+hainan-to-hong-kong-express-h2he,Hainan to Hong Kong Express (H2HE),hainan-to-hong-kong-express-h2he-0,2,10,112.5464787,20.71152983
+ketchcan1-submarine-fiber-cable-system,KetchCan1 Submarine Fiber Cable System,ketchcan1-submarine-fiber-cable-system-0,1,10,-130.9696405,54.78868596
+equiano,Equiano,equiano-0,6,45,-20.6999111,12.48326208
+south-pacific-cable-system-spcsmistral,South Pacific Cable System (SPCS)/Mistral,south-pacific-cable-system-spcsmistral-0,4,22,-83.5192474,-9.940940046
+n0r5ke-viking,N0r5ke Viking,n0r5ke-viking-0,3,51,5.651900351,62.384467
+okinawa-cellular-cable,Okinawa Cellular Cable,okinawa-cellular-cable-0,1,10,128.6662385,29.19679047
+cabo-verde-telecom-domestic-submarine-cable-phase-2,Cabo Verde Telecom Domestic Submarine Cable Phase 2,cabo-verde-telecom-domestic-submarine-cable-phase-2-0,1,7,-24.56759067,16.08456743
+cabo-verde-telecom-domestic-submarine-cable-phase-3,Cabo Verde Telecom Domestic Submarine Cable Phase 3,cabo-verde-telecom-domestic-submarine-cable-phase-3-0,1,26,-24.55289714,15.10018219
+cabo-verde-telecom-domestic-submarine-cable-phase-1,Cabo Verde Telecom Domestic Submarine Cable Phase 1,cabo-verde-telecom-domestic-submarine-cable-phase-1-0,1,14,-23.09994709,16.62645875
+miyazaki-okinawa-cable-moc,Miyazaki-Okinawa Cable (MOC),miyazaki-okinawa-cable-moc-0,1,7,130.6160824,28.67589745
+japan-information-highway-jih,Japan Information Highway (JIH),japan-information-highway-jih-0,5,66,138.9944929,34.30257714
+lazaro-cardenas-manzanillo-santiago-submarine-cable-system-lcmsscs,Lazaro Cardenas-Manzanillo Santiago Submarine Cable System (LCMSSCS),lazaro-cardenas-manzanillo-santiago-submarine-cable-system-lcmsscs-0,2,10,-103.5339174,18.05407066
+fibra-optica-al-pacfico,Fibra Optica al Pacífico,fibra-optica-al-pacfico-0,1,7,-75.43774085,-15.91101261
+batam-sarawak-internet-cable-system-basics,Batam Sarawak Internet Cable System (BaSICS),batam-sarawak-internet-cable-system-basics-0,1,8,107.2351875,2.212046232
+eastern-light-sweden-finland-i,Eastern Light Sweden-Finland I,eastern-light-sweden-finland-i-0,1,14,22.61855166,59.73193251
+sorsogon-samar-submarine-fiber-optical-interconnection-project-sssfoip,Sorsogon-Samar Submarine Fiber Optical Interconnection Project (SSSFOIP),sorsogon-samar-submarine-fiber-optical-interconnection-project-sssfoip-0,1,3,124.2283118,12.61497434
+manatua,Manatua,manatua-0,5,29,-162.2310006,-20.99513154
+malta-italy-interconnector,Malta-Italy Interconnector,malta-italy-interconnector-0,1,4,14.56570991,36.36381505
+caribbean-regional-communications-infrastructure-program-carcip,Caribbean Regional Communications Infrastructure Program (CARCIP),caribbean-regional-communications-infrastructure-program-carcip-0,7,29,-61.55578125,12.66910318
+energinet-laeso-varberg,Energinet Laeso-Varberg,energinet-laeso-varberg-0,1,4,11.55720309,57.10544915
+energinet-lyngsa-laeso,Energinet Lyngsa-Laeso,energinet-lyngsa-laeso-0,1,3,10.70103539,57.22562397
+skagenfiber-west,Skagenfiber West,skagenfiber-west-0,1,5,9.900067223,58.33642329
+pasuli,PASULI,pasuli-0,1,3,105.0034654,-2.162360359
+sjjk,SJJK,sjjk-0,3,15,113.7186194,-4.956509167
+link-5-phase-2,Link 5 Phase-2,link-5-phase-2-0,1,7,105.0899857,-0.953859025
+link-4-phase-2,Link 4 Phase-2,link-4-phase-2-0,1,7,106.9031447,-2.575892578
+link-3-phase-2,Link 3 Phase-2,link-3-phase-2-0,2,7,107.3685616,-4.704474226
+link-2-phase-2,Link 2 Phase-2,link-2-phase-2-0,1,5,114.2440928,-8.92957321
+link-1-phase-2,Link 1 Phase-2,link-1-phase-2-0,1,4,115.6726819,-8.623660111
+link-3-phase-1,Link 3 Phase-1,link-3-phase-1-0,1,6,116.8111465,-7.955717094
+link-2-phase-1,Link 2 Phase-1,link-2-phase-1-0,1,4,118.6282973,-0.133062738
+link-1-phase-1,Link 1 Phase-1,link-1-phase-1-0,1,5,119.0523403,-7.035983789
+prat,Prat,prat-0,1,42,-71.99642152,-30.33361209
+ultramar-ge,Ultramar GE,ultramar-ge-0,1,5,6.401350084,-0.616695714
+umo,UMO,umo-0,1,13,97.38392862,7.594235565
+polar-circle-cable,Polar Circle Cable,polar-circle-cable-0,1,47,13.00301367,66.3120542
+tverrlinken,Tverrlinken,tverrlinken-0,1,10,13.56363885,66.26218455
+national-digital-transmission-network-ndtn,National Digital Transmission Network (NDTN),national-digital-transmission-network-ndtn-0,3,21,122.2201301,10.3215169
+rnne-rdvig,Rønne-Rødvig,rnne-rdvig-0,1,4,13.53326787,55.11321572
+chennai-andaman-nicobar-islands-cable-cani,Chennai-Andaman & Nicobar Islands Cable (CANI),chennai-andaman-nicobar-islands-cable-cani-0,2,28,86.72745832,12.31494911
+dunant,Dunant,dunant-0,1,12,-38.83745496,40.2322393
+gulf-of-california-cable,Gulf of California Cable,gulf-of-california-cable-0,1,4,-109.8219208,24.99027077
+coral-sea-cable-system-cs,Coral Sea Cable System (CS²),coral-sea-cable-system-cs-0,5,33,155.4031062,-21.1468998
+malbec,Malbec,malbec-0,1,3,-50.43830222,-31.71849883
+malbec,Malbec,malbec-1,3,11,-49.04790358,-32.87518113
+st-pierre-and-miquelon-cable,St. Pierre and Miquelon Cable,st-pierre-and-miquelon-cable-0,1,9,-56.18893456,47.06659226
+sea2shore,sea2shore,sea2shore-0,1,3,-71.50328332,41.30829079
+nordbalt,NordBalt,nordbalt-0,1,7,18.28746856,55.71665209
+southeast-asia-japan-cable-2-sjc2,Southeast Asia-Japan Cable 2 (SJC2),southeast-asia-japan-cable-2-sjc2-0,9,69,120.2462297,20.28082528
+no-uk,NO-UK,no-uk-0,1,9,2.48970363,56.52964381
+sakhalin-kuril-islands-cable,Sakhalin-Kuril Islands Cable,sakhalin-kuril-islands-cable-0,1,13,147.1652866,45.47093387
+meltingpot-indianoceanic-submarine-system-metiss,Meltingpot Indianoceanic Submarine System (METISS),meltingpot-indianoceanic-submarine-system-metiss-0,3,18,44.94949102,-26.35983053
+java-bali-cable-system-jbcs,Java Bali Cable System (JBCS),java-bali-cable-system-jbcs-0,1,3,114.4227075,-8.376206041
+jakarta-surabaya-cable-system-jayabaya,Jakarta Surabaya Cable System (JAYABAYA),jakarta-surabaya-cable-system-jayabaya-0,1,17,110.1001034,-6.867191962
+southern-cross-next,Southern Cross NEXT,southern-cross-next-0,7,47,-152.8307694,11.37706198
+havfrueaec-2,Havfrue/AEC-2,havfrueaec-2-0,3,27,-32.16773992,50.1069888
+damai-cable-system,DAMAI Cable System,damai-cable-system-0,1,13,100.3249678,2.472045412
+japan-guam-australia-south-jga-s,Japan-Guam-Australia South (JGA-S),japan-guam-australia-south-jga-s-0,2,25,162.4066498,-8.315266718
+japan-guam-australia-north-jga-n,Japan-Guam-Australia North (JGA-N),japan-guam-australia-north-jga-n-0,1,14,139.8121354,23.81381591
+tonga-domestic-cable-extension-tdce,Tonga Domestic Cable Extension (TDCE),tonga-domestic-cable-extension-tdce-0,2,8,-174.933639,-19.72491637
+paniolo-cable-network,Paniolo Cable Network,paniolo-cable-network-0,3,15,-159.0244436,21.43722513
+bodo-rost-cable,Bodo-Rost Cable,bodo-rost-cable-0,1,4,13.22363414,67.336148
+malta-gozo-cable,Malta-Gozo Cable,malta-gozo-cable-0,1,3,14.30791412,35.97958757
+mauritius-and-rodrigues-submarine-cable-system-mars,Mauritius and Rodrigues Submarine Cable System (MARS),mauritius-and-rodrigues-submarine-cable-system-mars-0,1,8,60.49855605,-20.36844555
+palapa-ring-east,Palapa Ring East,palapa-ring-east-0,5,84,135.6686058,-1.155981804
+palapa-ring-west,Palapa Ring West,palapa-ring-west-0,6,40,106.6122749,3.243198842
+palapa-ring-middle,Palapa Ring Middle,palapa-ring-middle-0,5,60,126.3092383,4.037101646
+ulysses-2,Ulysses 2,ulysses-2-0,1,5,3.171539084,52.55491468
+natitua,Natitua,natitua-0,10,53,-144.1813683,-13.27797958
+curie,Curie,curie-0,2,23,-88.43717404,6.505991892
+venezuelan-festoon,Venezuelan Festoon,venezuelan-festoon-0,1,35,-67.6938891,10.64218359
+fibra-optica-austral,Fibra Optica Austral,fibra-optica-austral-0,3,25,-75.75521397,-50.41720733
+djibouti-africa-regional-express-1-dare-1,Djibouti Africa Regional Express 1 (DARE 1),djibouti-africa-regional-express-1-dare-1-0,8,28,42.07504443,-19.10292197
+djibouti-africa-regional-express-1-dare-1,Djibouti Africa Regional Express 1 (DARE 1),djibouti-africa-regional-express-1-dare-1-1,4,21,53.05571546,6.414811995
+peace-cable,PEACE Cable,peace-cable-0,3,17,41.80928742,-18.97468167
+peace-cable,PEACE Cable,peace-cable-1,14,109,81.18159047,2.025087667
+jupiter,JUPITER,jupiter-0,5,35,-148.2876611,43.44372401
+crosslake-fibre,Crosslake Fibre,crosslake-fibre-0,1,5,-78.99633893,43.35045981
+gtmo-pr,GTMO-PR,gtmo-pr-0,1,13,-71.51216308,17.2190052
+gtmo-1,GTMO-1,gtmo-1-0,1,21,-74.95689087,24.46418029
+havhingstennorth-sea-connect-nsc,Havhingsten/North Sea Connect (NSC),havhingstennorth-sea-connect-nsc-0,1,7,3.300835253,55.46804237
+havhingstenceltixconnect-2-cc-2,Havhingsten/CeltixConnect-2 (CC-2),havhingstenceltixconnect-2-cc-2-0,3,12,-4.583345455,53.82919426
+cobracable,COBRAcable,cobracable-0,1,5,7.423990331,54.89909631
+kanawa,Kanawa,kanawa-0,1,9,-56.102765,10.70475419
+fly-lion3,FLY-LION3,fly-lion3-0,1,8,44.02971817,-12.26470089
+nelson-levin,Nelson-Levin,nelson-levin-0,1,5,174.1121395,-40.5492283
+png-lng,PNG LNG,png-lng-0,1,5,145.5775625,-8.667132034
+kumul-domestic-submarine-cable-system,Kumul Domestic Submarine Cable System,kumul-domestic-submarine-cable-system-0,14,81,150.1127843,-9.549626145
+pukpuk-1-cable-system,Pukpuk-1 Cable System,pukpuk-1-cable-system-0,1,5,141.3309791,-2.055267633
+strategic-evolution-underwater-link-seul,Strategic Evolution Underwater Link (SEUL),strategic-evolution-underwater-link-seul-0,1,3,-88.13645168,17.91429586
+labuan-brunei-submarine-cable,Labuan-Brunei Submarine Cable,labuan-brunei-submarine-cable-0,1,3,114.9844747,5.126623342
+marea,MAREA,marea-0,1,61,-38.91917237,40.68211002
+brazilian-festoon,Brazilian Festoon,brazilian-festoon-0,1,44,-39.02320379,-14.83336259
+nationwide-submarine-cable-ooredoo-maldives-nascom,Nationwide Submarine Cable Ooredoo Maldives (NaSCOM),nationwide-submarine-cable-ooredoo-maldives-nascom-0,1,16,73.49377677,3.077143915
+saba-statia-cable-system-sscs,"Saba, Statia Cable System (SSCS)",saba-statia-cable-system-sscs-0,1,13,-63.31664743,17.61604067
+east-west-submarine-cable-system,East-West Submarine Cable System,east-west-submarine-cable-system-0,1,13,107.4618163,3.312341534
+smpcs-packet-1,SMPCS Packet-1,smpcs-packet-1-0,10,57,127.3215516,-3.169471179
+smpcs-packet-2,SMPCS Packet-2,smpcs-packet-2-0,8,57,131.7481483,-2.928285746
+luwuk-tutuyan-cable-system-ltcs,Luwuk Tutuyan Cable System (LTCS),luwuk-tutuyan-cable-system-ltcs-0,1,7,124.0947186,-0.575463753
+tarakan-selor-cable-system-tscs,Tarakan Selor Cable System (TSCS),tarakan-selor-cable-system-tscs-0,1,5,117.8999907,3.041428189
+sumatera-bangka-cable-system-sbcs,Sumatera Bangka Cable System (SBCS),sumatera-bangka-cable-system-sbcs-0,1,7,104.7426707,-2.457813402
+s-u-b-cable-system,S-U-B Cable System,s-u-b-cable-system-0,1,21,116.5921401,-6.350116359
+indigo-west,INDIGO-West,indigo-west-0,2,25,108.3898166,-19.09324792
+junior,Junior,junior-0,1,4,-44.59798566,-23.9276429
+skagerrak-4,Skagerrak 4,skagerrak-4-0,1,9,8.933237151,57.37283388
+atisa,Atisa,atisa-0,3,12,144.889585,14.53031814
+tui-samoa,Tui-Samoa,tui-samoa-0,6,23,-176.2024592,-14.47580014
+bugio,BUGIO,bugio-0,1,5,-9.356394684,38.45053529
+quintillion-subsea-cable-network,Quintillion Subsea Cable Network,quintillion-subsea-cable-network-0,5,29,-161.5222488,71.14473871
+arsat-submarine-fiber-optic-cable,ARSAT Submarine Fiber Optic Cable,arsat-submarine-fiber-optic-cable-0,1,3,-68.4670432,-52.5542359
+balok,BALOK,balok-0,1,3,115.9109457,-8.39936092
+pencan-9,Pencan-9,pencan-9-0,1,7,-11.54060905,33.07476541
+taba-aqaba,Taba-Aqaba,taba-aqaba-0,1,3,34.95962526,29.52324844
+tannat,Tannat,tannat-0,2,10,-47.40137467,-31.99436271
+south-atlantic-inter-link-sail,South Atlantic Inter Link (SAIL),south-atlantic-inter-link-sail-0,1,11,-13.85993201,-2.614200652
+brusa,BRUSA,brusa-0,3,25,-42.08907981,8.420314619
+ellalink,EllaLink,ellalink-0,4,16,-44.35186159,2.720972705
+ellalink,EllaLink,ellalink-1,6,39,-22.96085384,17.04148937
+gulf2africa-g2a,Gulf2Africa (G2A),gulf2africa-g2a-0,2,9,49.05989894,13.82400971
+nigeria-cameroon-submarine-cable-system-ncscs,Nigeria Cameroon Submarine Cable System (NCSCS),nigeria-cameroon-submarine-cable-system-ncscs-0,1,7,5.613815222,2.98878972
+san-andres-isla-tolu-submarine-cable-sait,San Andres Isla Tolu Submarine Cable (SAIT),san-andres-isla-tolu-submarine-cable-sait-0,1,4,-78.77573744,10.71501482
+lynn-canal-fiber,Lynn Canal Fiber,lynn-canal-fiber-0,1,9,-135.2319361,58.90140007
+hawaii-island-fibre-network-hifn,Hawaii Island Fibre Network (HIFN),hawaii-island-fibre-network-hifn-0,4,22,-156.820081,20.60383338
+hawaii-inter-island-cable-system-hics,Hawaii Inter-Island Cable System (HICS),hawaii-inter-island-cable-system-hics-0,2,18,-156.7077164,20.78215184
+unisur,Unisur,unisur-0,1,4,-55.66534985,-35.84896744
+transcan-3,TRANSCAN-3,transcan-3-0,1,5,-14.84684521,28.53159336
+northern-lights,Northern Lights,northern-lights-0,1,4,-3.599923214,58.88106634
+jambi-batam-cable-system-jiba,Jambi-Batam Cable System (JIBA),jambi-batam-cable-system-jiba-0,1,7,104.0062506,0.006766885
+segunda-fos-canal-de-chacao,Segunda FOS Canal de Chacao,segunda-fos-canal-de-chacao-0,1,3,-73.32529821,-41.90666342
+sistem-kabel-rakyat-1malaysia-skr1m,Sistem Kabel Rakyat 1Malaysia (SKR1M),sistem-kabel-rakyat-1malaysia-skr1m-0,1,27,114.3425274,5.214155558
+aqualink,Aqualink,aqualink-0,5,24,174.711312,-37.88080586
+bt-highlands-and-islands-submarine-cable-system,BT Highlands and Islands Submarine Cable System,bt-highlands-and-islands-submarine-cable-system-0,19,69,-5.759517844,58.04737095
+c-lion1,C-Lion1,c-lion1-0,2,19,18.8510624,56.3743408
+far-east-submarine-cable-system,Far East Submarine Cable System,far-east-submarine-cable-system-0,1,9,144.4188789,53.58378796
+isles-of-scilly-cable,Isles of Scilly Cable,isles-of-scilly-cable-0,1,3,-5.992594435,50.02688151
+new-cross-pacific-ncp-cable-system,New Cross Pacific (NCP) Cable System,new-cross-pacific-ncp-cable-system-0,7,53,150.1828861,39.04324962
+monet,Monet,monet-0,2,22,-40.09319418,7.245978255
+sea-us,SEA-US,sea-us-0,6,42,-150.2383982,27.39148688
+faster,FASTER,faster-0,5,31,-152.1105907,45.96024524
+kerch-strait-cable,Kerch Strait Cable,kerch-strait-cable-0,1,3,36.63054428,45.36862438
+north-west-cable-system,North-West Cable System,north-west-cable-system-0,2,19,122.9276226,-13.95763416
+terra-sw,TERRA SW,terra-sw-0,7,52,-155.8781108,59.33341964
+alaska-united-turnagain-arm-auta,Alaska United Turnagain Arm (AUTA),alaska-united-turnagain-arm-auta-0,1,7,-149.3571211,60.92189595
+acs-alaska-oregon-network-akorn,ACS Alaska-Oregon Network (AKORN),acs-alaska-oregon-network-akorn-0,2,22,-137.9438996,54.73163712
+adria-1,Adria-1,adria-1-0,1,9,19.25227047,41.16624299
+africa-coast-to-europe-ace,Africa Coast to Europe (ACE),africa-coast-to-europe-ace-0,16,89,-15.41239258,7.410105238
+alaska-united-east-au-east,Alaska United East (AU-East),alaska-united-east-au-east-0,3,70,-135.4918007,55.29638227
+alaska-united-west-au-west,Alaska United West (AU-West),alaska-united-west-au-west-0,2,19,-136.2932574,53.97488465
+alba-1,ALBA-1,alba-1-0,2,11,-71.07810157,15.64840215
+aletar,Aletar,aletar-0,1,4,32.77334458,33.17888889
+alonso-de-ojeda,Alonso de Ojeda,alonso-de-ojeda-0,1,4,-69.40457564,12.14518036
+americas-i-north,Americas-I North,americas-i-north-0,1,10,-70.13277581,27.17302359
+amerigo-vespucci,Amerigo Vespucci,amerigo-vespucci-0,1,3,-68.5771287,12.07007463
+antillas-1,Antillas 1,antillas-1-0,1,11,-68.42888899,18.59865513
+seax-1,SEAX-1,seax-1-0,3,11,104.3999891,1.918183967
+apollo,Apollo,apollo-0,2,73,-38.49841548,41.18840747
+arcos,ARCOS,arcos-0,5,112,-75.07080241,11.27276961
+asia-america-gateway-aag-cable-system,Asia-America Gateway (AAG) Cable System,asia-america-gateway-aag-cable-system-0,5,72,131.982523,16.39397812
+atlantic-crossing-1-ac-1,Atlantic Crossing-1 (AC-1),atlantic-crossing-1-ac-1-0,3,97,-31.54006973,50.79105963
+atlas-offshore,Atlas Offshore,atlas-offshore-0,1,10,1.248441538,37.70380876
+australia-japan-cable-ajc,Australia-Japan Cable (AJC),australia-japan-cable-ajc-0,5,57,157.2653873,0.449870165
+apcn-2,APCN-2,apcn-2-0,4,115,124.3138325,23.34960116
+australia-singapore-cable-asc,Australia-Singapore Cable (ASC),australia-singapore-cable-asc-0,3,29,107.6120839,-15.15105163
+azores-fiber-optic-system-afos,Azores Fiber Optic System (AFOS),azores-fiber-optic-system-afos-0,1,24,-25.71564822,37.09411084
+bahamas-2,Bahamas 2,bahamas-2-0,2,8,-78.90737857,26.35601825
+bahamas-domestic-submarine-network-bdsni,Bahamas Domestic Submarine Network (BDSNi),bahamas-domestic-submarine-network-bdsni-0,17,70,-73.74030476,19.30394856
+bahamas-internet-cable-system-bics,Bahamas Internet Cable System (BICS),bahamas-internet-cable-system-bics-0,3,26,-77.21820661,26.62057836
+balalink,Balalink,balalink-0,1,4,1.136886141,39.35121757
+baltica,Baltica,baltica-0,2,14,13.46077694,54.87279132
+bass-strait-1,Bass Strait-1,bass-strait-1-0,1,4,145.9061826,-39.89701571
+bass-strait-2,Bass Strait-2,bass-strait-2-0,1,4,145.4896552,-39.69147282
+basslink,Basslink,basslink-0,1,4,146.9775193,-39.74048235
+batam-singapore-cable-system-bscs,Batam Singapore Cable System (BSCS),batam-singapore-cable-system-bscs-0,1,3,103.9563587,1.22032246
+sweden-latvia,Sweden-Latvia,sweden-latvia-0,1,9,19.34261347,57.75509345
+bcs-east-west-interlink,BCS East-West Interlink,bcs-east-west-interlink-0,1,4,19.94821574,56.71721988
+bcs-north---phase-1,BCS North - Phase 1,bcs-north---phase-1-0,1,15,21.8079597,59.99407662
+bcs-north---phase-2,BCS North - Phase 2,bcs-north---phase-2-0,2,11,25.96166923,60.13094287
+berytar,BERYTAR,berytar-0,1,7,35.54357374,34.27032091
+bharat-lanka-cable-system,Bharat Lanka Cable System,bharat-lanka-cable-system-0,1,4,78.76007118,7.506418249
+bicentenario,Bicentenario,bicentenario-0,1,4,-55.76545216,-35.74763679
+botnia,Botnia,botnia-0,1,7,20.81061939,63.23067356
+bt-mt-1,BT-MT-1,bt-mt-1-0,1,4,-3.888293248,54.16597179
+cadmos,CADMOS,cadmos-0,2,7,34.57176654,34.40408324
+cam-ring,CAM Ring,cam-ring-0,1,10,-21.40108882,34.37576307
+canalink,Canalink,canalink-0,7,42,-11.92827251,32.88482972
+cantat-3,CANTAT-3,cantat-3-0,4,13,6.084804786,55.88334262
+caribbean-bermuda-u-s-cbus,Caribbean-Bermuda U.S. (CBUS),caribbean-bermuda-u-s-cbus-0,1,6,-64.36414694,25.34371
+caucasus-cable-system,Caucasus Cable System,caucasus-cable-system-0,1,5,34.88847264,42.49061443
+cayman-jamaica-fiber-system-cjfs,Cayman-Jamaica Fiber System (CJFS),cayman-jamaica-fiber-system-cjfs-0,5,20,-79.06738929,19.27827498
+ceiba-2,Ceiba-2,ceiba-2-0,2,7,9.276676998,2.945927883
+ceiba-1,Ceiba-1,ceiba-1-0,1,5,9.389137995,3.05328481
+celtixconnect-1-cc-1,CeltixConnect-1 (CC-1),celtixconnect-1-cc-1-0,1,3,-5.440452196,53.30189162
+columbus-ii-b,Columbus-II b,columbus-ii-b-0,1,10,-70.42061125,26.51210266
+columbus-iii-azores-portugal,Columbus-III Azores-Portugal,columbus-iii-azores-portugal-0,1,7,-17.42222804,36.99311992
+comoros-domestic-cable-system,Comoros Domestic Cable System,comoros-domestic-cable-system-0,1,7,44.3834808,-12.15973224
+corse-continent-4-cc4,Corse-Continent 4 (CC4),corse-continent-4-cc4-0,1,4,7.949098709,43.03637757
+corse-continent-5-cc5,Corse-Continent 5 (CC5),corse-continent-5-cc5-0,1,6,7.185488437,42.2511811
+danica-north,Danica North,danica-north-0,1,3,12.7452543,55.7788427
+danice,DANICE,danice-0,1,17,-5.447045243,62.69688342
+denmark-sweden-17,Denmark-Sweden 17,denmark-sweden-17-0,1,3,12.5627603,56.10501725
+denmark-sweden-18,Denmark-Sweden 18,denmark-sweden-18-0,1,3,12.64396028,56.0372787
+dhiraagu-cable-network,Dhiraagu Cable Network,dhiraagu-cable-network-0,1,17,73.05517257,3.089878923
+dhiraagu-slt-submarine-cable-network,Dhiraagu-SLT Submarine Cable Network,dhiraagu-slt-submarine-cable-network-0,1,4,76.8426088,5.221141038
+east-west-cable-ewc,East-West Cable (EWC),east-west-cable-ewc-0,2,14,-70.67175259,17.38805574
+eastern-caribbean-fiber-system-ecfs,Eastern Caribbean Fiber System (ECFS),eastern-caribbean-fiber-system-ecfs-0,2,45,-61.19988241,14.32813494
+ec-link,EC Link,ec-link-0,1,6,-65.19034679,11.27803592
+elektra-globalconnect-1-gc1,Elektra-GlobalConnect 1 (GC1),elektra-globalconnect-1-gc1-0,1,4,11.93155806,54.29065287
+emerald-bridge-fibres,Emerald Bridge Fibres,emerald-bridge-fibres-0,1,4,-5.393337381,53.54170334
+aec-1,AEC-1,aec-1-0,1,12,-40.70500452,46.90174912
+esat-2,ESAT-2,esat-2-0,1,4,-4.615319758,53.53513602
+est-tet,Est-Tet,est-tet-0,1,4,-5.174922098,35.95304732
+farice-1,FARICE-1,farice-1-0,2,17,-6.556732613,63.17947175
+fehmarn-blt,Fehmarn Bält,fehmarn-blt-0,1,3,11.26063499,54.59984452
+fiber-optic-gulf-fog,Fiber Optic Gulf (FOG),fiber-optic-gulf-fog-0,3,16,51.61900754,27.17547715
+fibralink,Fibralink,fibralink-0,4,19,-74.90047467,18.15122966
+finland-estonia-2-eesf-2,Finland-Estonia 2 (EESF-2),finland-estonia-2-eesf-2-0,1,5,25.13024863,59.78697022
+flag-atlantic-1-fa-1,FLAG Atlantic-1 (FA-1),flag-atlantic-1-fa-1-0,2,29,-37.8925019,41.76949763
+flag-north-asia-loopreach-north-asia-loop,FLAG North Asia Loop/REACH North Asia Loop,flag-north-asia-loopreach-north-asia-loop-0,1,56,139.602373,30.68931736
+flores-corvo-cable-system,Flores-Corvo Cable System,flores-corvo-cable-system-0,1,11,-30.99558175,39.63909968
+gemini-bermuda,Gemini Bermuda,gemini-bermuda-0,1,8,-67.43705389,37.5979619
+geo-eirgrid,Geo-Eirgrid,geo-eirgrid-0,1,4,-4.565546675,53.58672243
+georgia-russia,Georgia-Russia,georgia-russia-0,1,8,39.98809262,43.24234194
+germany-denmark-3,Germany-Denmark 3,germany-denmark-3-0,1,4,12.03756571,54.38254334
+glo-1,Glo-1,glo-1-0,2,27,-18.74483769,20.28942597
+southern-caribbean-fiber,Southern Caribbean Fiber,southern-caribbean-fiber-0,16,83,-63.10618703,16.26777849
+globalconnect-2-gc2,GlobalConnect 2 (GC2),globalconnect-2-gc2-0,1,4,11.2847225,57.48360342
+globalconnect-3-gc3,GlobalConnect 3 (GC3),globalconnect-3-gc3-0,1,3,10.97466908,55.33230862
+globalconnect-kpn,GlobalConnect-KPN,globalconnect-kpn-0,1,4,11.82818939,54.28682469
+globenet,GlobeNet,globenet-0,3,74,-39.36208377,2.199479154
+go-1-mediterranean-cable-system,GO-1 Mediterranean Cable System,go-1-mediterranean-cable-system-0,1,5,13.33698206,36.64248237
+gondwana-1,Gondwana-1,gondwana-1-0,1,6,158.5462182,-27.9587512
+oteglobe-kokkini-bari,OTEGLOBE Kokkini-Bari,oteglobe-kokkini-bari-0,1,11,19.37472434,39.98581587
+greenland-connect-north,Greenland Connect North,greenland-connect-north-0,1,16,-53.99988751,66.40121849
+greenland-connect,Greenland Connect,greenland-connect-0,2,27,-47.19126135,59.82634572
+guam-okinawa-kyushu-incheon-goki,Guam Okinawa Kyushu Incheon (GOKI),guam-okinawa-kyushu-incheon-goki-0,2,19,131.4448329,21.90230428
+guernsey-jersey-4,Guernsey-Jersey-4,guernsey-jersey-4-0,1,3,-2.38998581,49.31280629
+gulf-bridge-international-cable-systemmiddle-east-north-africa-cable-system-gbicsmena,Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA),gulf-bridge-international-cable-systemmiddle-east-north-africa-cable-system-gbicsmena-0,8,55,64.40630097,22.11624871
+hantru1-cable-system,HANTRU1 Cable System,hantru1-cable-system-0,3,17,155.9672298,9.858433595
+hawaiki,Hawaiki,hawaiki-0,6,44,-169.4062919,-1.196005656
+hawk,Hawk,hawk-0,2,22,15.62148302,34.38069365
+exa-north-and-south,EXA North and South,exa-north-and-south-0,2,35,-5.771782406,55.07280446
+exa-express,EXA Express,exa-express-0,2,14,-33.53541429,49.62945046
+high-capacity-undersea-guernsey-optical-fibre-hugo,High-capacity Undersea Guernsey Optical-fibre (HUGO),high-capacity-undersea-guernsey-optical-fibre-hugo-0,2,9,-4.141858114,49.67498806
+hokkaido-sakhalin-cable-system-hscs,Hokkaido-Sakhalin Cable System (HSCS),hokkaido-sakhalin-cable-system-hscs-0,1,6,141.2325732,44.94776833
+honotua,Honotua,honotua-0,4,24,-153.6747523,1.043334882
+i2i-cable-network-i2icn,i2i Cable Network (i2icn),i2i-cable-network-i2icn-0,1,16,92.97396524,8.794167243
+ingrid,INGRID,ingrid-0,2,6,-2.370277513,49.34057362
+interchange-cable-network-1-icn1,Interchange Cable Network 1 (ICN1),interchange-cable-network-1-icn1-0,1,6,173.4391172,-18.35690857
+globalconnect-denmark-sweden,GlobalConnect Denmark-Sweden,globalconnect-denmark-sweden-0,1,5,12.64214869,55.52608019
+italy-albania,Italy-Albania,italy-albania-0,1,4,18.1608393,41.23875233
+italy-croatia,Italy-Croatia,italy-croatia-0,1,4,12.86304545,45.33107107
+italy-greece-1-ig-1,Italy-Greece 1 (IG-1),italy-greece-1-ig-1-0,1,6,19.28268662,39.95054066
+italy-libya,Italy-Libya,italy-libya-0,1,6,12.84847405,35.26510368
+italy-monaco,Italy-Monaco,italy-monaco-0,1,4,8.098609573,43.80787484
+jaka2ladema,JaKa2LaDeMa,jaka2ladema-0,6,29,109.588196,-2.606828943
+jakabare,JAKABARE,jakabare-0,3,18,107.0591063,-1.522079248
+janna,Janna,janna-0,2,9,10.71286798,38.11928818
+chi,CHI,chi-0,1,11,-139.9445677,28.71699099
+jerry-newton,Jerry Newton,jerry-newton-0,1,3,-68.59059222,12.15831208
+jonah,Jonah,jonah-0,1,12,24.5442878,34.85279297
+kattegat-2,Kattegat 2,kattegat-2-0,2,7,11.91479474,56.93701516
+kodiak-kenai-fiber-link-kkfl,Kodiak Kenai Fiber Link (KKFL),kodiak-kenai-fiber-link-kkfl-0,1,27,-151.6498183,58.40126735
+korea-japan-cable-network-kjcn,Korea-Japan Cable Network (KJCN),korea-japan-cable-network-kjcn-0,1,5,129.1205985,35.10111056
+kuwait-iran,Kuwait-Iran,kuwait-iran-0,3,9,49.26005253,29.34456699
+lanis-1,Lanis-1,lanis-1-0,1,4,-3.829989327,53.89757264
+lanis-2,Lanis-2,lanis-2-0,1,4,-5.080617265,54.40869079
+latvia-sweden-1-lv-se-1,Latvia-Sweden 1 (LV-SE 1),latvia-sweden-1-lv-se-1-0,1,6,19.65951854,58.01912632
+lfon-libyan-fiber-optic-network,LFON (Libyan Fiber Optic Network),lfon-libyan-fiber-optic-network-0,1,39,18.62786938,30.68640876
+libreville-port-gentil-cable,Libreville-Port Gentil Cable,libreville-port-gentil-cable-0,1,4,8.909768729,-0.0033775
+lower-indian-ocean-network-lion,Lower Indian Ocean Network (LION),lower-indian-ocean-network-lion-0,1,8,53.69753767,-19.68559567
+lower-indian-ocean-network-2-lion2,Lower Indian Ocean Network 2 (LION2),lower-indian-ocean-network-2-lion2-0,2,12,46.24740802,-11.94394493
+mainone,MainOne,mainone-0,4,33,-19.28007836,10.54197682
+malaysia-cambodia-thailand-mct-cable,Malaysia-Cambodia-Thailand (MCT) Cable,malaysia-cambodia-thailand-mct-cable-0,2,11,103.6480648,7.308585029
+mariana-guam-cable,Mariana-Guam Cable,mariana-guam-cable-0,1,9,145.40516,14.36231616
+mataram-kupang-cable-system-mkcs,Mataram Kupang Cable System (MKCS),mataram-kupang-cable-system-mkcs-0,4,27,121.4464479,-9.068306004
+matrix-cable-system,Matrix Cable System,matrix-cable-system-0,3,19,107.1165145,-2.275052062
+maya-1-2,Maya-1.2,maya-1-2-0,3,15,-83.44944324,23.58022794
+med-cable-network,Med Cable Network,med-cable-network-0,2,13,2.922309023,36.90995315
+melita-1,Melita 1,melita-1-0,1,4,14.70602568,36.31282968
+mid-atlantic-crossing-mac,Mid-Atlantic Crossing (MAC),mid-atlantic-crossing-mac-0,1,27,-65.34523376,19.10121213
+moratelindo-international-cable-system-1-mic-1,Moratelindo International Cable System-1 (MIC-1),moratelindo-international-cable-system-1-mic-1-0,1,3,103.9798452,1.224873986
+northstar,NorthStar,northstar-0,3,75,-135.945231,54.36598434
+oran-valencia-orval,Oran-Valencia (ORVAL),oran-valencia-orval-0,2,9,0.710868428,37.75874154
+pacific-caribbean-cable-system-pccs,Pacific Caribbean Cable System (PCCS),pacific-caribbean-cable-system-pccs-0,6,40,-64.74486945,20.48586065
+pacific-crossing-1-pc-1,Pacific Crossing-1 (PC-1),pacific-crossing-1-pc-1-0,2,49,-126.7332875,39.94054028
+palawan-iloilo-cable-system,Palawan-Iloilo Cable System,palawan-iloilo-cable-system-0,1,5,120.7480554,10.99987724
+pan-american-crossing-pac,Pan-American Crossing (PAC),pan-american-crossing-pac-0,4,26,-102.9199951,16.30597725
+penbal-5,Penbal-5,penbal-5-0,1,6,1.868359991,39.83352744
+pencan-8,Pencan-8,pencan-8-0,1,9,-11.86299887,33.22377026
+persona,Persona,persona-0,2,8,-59.2668507,46.76418242
+picot-1,Picot-1,picot-1-0,2,9,166.2639884,-20.98014509
+pipe-pacific-cable-1-ppc-1,PIPE Pacific Cable-1 (PPC-1),pipe-pacific-cable-1-ppc-1-0,2,26,153.6577919,-9.050310916
+poseidon,POSEIDON,poseidon-0,1,4,33.05448156,34.49779087
+qatar-u-a-e-submarine-cable-system,Qatar-U.A.E. Submarine Cable System,qatar-u-a-e-submarine-cable-system-0,1,7,52.88528016,25.14206926
+fos-quellon-chacabuco,FOS Quellon-Chacabuco,fos-quellon-chacabuco-0,1,10,-73.56565434,-44.64949314
+russia-japan-cable-network-rjcn,Russia-Japan Cable Network (RJCN),russia-japan-cable-network-rjcn-0,1,9,137.9806709,37.46501437
+safe,SAFE,safe-0,4,54,76.96880056,-2.879808671
+sint-maarten-puerto-rico-network-one-smpr-1,Sint Maarten Puerto Rico Network One (SMPR-1),sint-maarten-puerto-rico-network-one-smpr-1-0,1,7,-64.49579046,18.77267487
+samoa-american-samoa-sas,Samoa-American Samoa (SAS),samoa-american-samoa-sas-0,1,4,-171.1504644,-13.88091663
+sat-3wasc,SAT-3/WASC,sat-3wasc-0,11,69,-19.0789832,11.11352668
+scandinavian-ring-north,Scandinavian Ring North,scandinavian-ring-north-0,1,9,12.67600821,56.01418278
+scandinavian-ring-south,Scandinavian Ring South,scandinavian-ring-south-0,1,5,12.86961023,55.57406748
+seabras-1,Seabras-1,seabras-1-0,2,23,-39.41007172,7.492620318
+seychelles-to-east-africa-system-seas,Seychelles to East Africa System (SEAS),seychelles-to-east-africa-system-seas-0,1,6,47.36066943,-5.742847166
+shefa-2,SHEFA-2,shefa-2-0,2,21,-2.382888266,60.1925981
+silphium,Silphium,silphium-0,1,6,23.07387014,34.5858635
+sirius-south,Sirius South,sirius-south-0,1,4,-4.65860272,53.64527817
+sirius-north,Sirius North,sirius-north-0,1,4,-5.22419291,55.06951974
+south-america-1-sam-1,South America-1 (SAm-1),south-america-1-sam-1-0,10,95,-44.93013097,6.7744354
+south-american-crossing-sac,South American Crossing (SAC),south-american-crossing-sac-0,4,66,-36.75596651,-3.392629888
+south-atlantic-cable-system-sacs,South Atlantic Cable System (SACS),south-atlantic-cable-system-sacs-0,1,10,-13.01818358,-7.457062048
+southern-cross-cable-network-sccn,Southern Cross Cable Network (SCCN),southern-cross-cable-network-sccn-0,6,70,-161.2759853,9.859637127
+st-thomas-st-croix-system,St. Thomas-St. Croix System,st-thomas-st-croix-system-0,2,23,-64.84149599,17.801342
+subcan-link-1,Subcan Link 1,subcan-link-1-0,1,5,-15.49229796,28.38645921
+subcan-link-2,Subcan Link 2,subcan-link-2-0,1,5,-15.33872948,28.47908983
+suriname-guyana-submarine-cable-system-sg-scs,Suriname-Guyana Submarine Cable System (SG-SCS),suriname-guyana-submarine-cable-system-sg-scs-0,2,12,-58.38011229,9.029604482
+svalbard-undersea-cable-system,Svalbard Undersea Cable System,svalbard-undersea-cable-system-0,1,19,16.71377672,69.25576166
+sweden-estonia-ee-s-1,Sweden-Estonia (EE-S 1),sweden-estonia-ee-s-1-0,1,9,21.77240224,59.13355735
+taino-carib,Taino-Carib,taino-carib-0,1,5,-65.50997996,18.44236799
+taiwan-strait-express-1-tse-1,Taiwan Strait Express-1 (TSE-1),taiwan-strait-express-1-tse-1-0,1,5,120.5804164,25.62076329
+exelera-north,Exelera North,exelera-north-0,1,5,33.55564613,33.53991473
+tangerine,Tangerine,tangerine-0,1,4,2.166842499,51.2359918
+tasman-global-access-tga-cable,Tasman Global Access (TGA) Cable,tasman-global-access-tga-cable-0,1,8,162.8033859,-36.73645635
+tata-tgn-atlantic-south,Tata TGN-Atlantic South,tata-tgn-atlantic-south-0,1,13,-38.55065554,45.901776
+tata-tgn-gulf,Tata TGN-Gulf,tata-tgn-gulf-0,4,26,60.37630288,22.88465411
+tata-tgn-pacific,Tata TGN-Pacific,tata-tgn-pacific-0,4,49,-141.9847863,47.36074649
+tata-tgn-tata-indicom,Tata TGN-Tata Indicom,tata-tgn-tata-indicom-0,2,18,92.85399912,8.559494834
+tata-tgn-western-europe,Tata TGN-Western Europe,tata-tgn-western-europe-0,1,17,-9.124737407,49.58530705
+te-northtgn-eurasiaseacomalexandrosmedex,TE North/TGN-Eurasia/SEACOM/Alexandros/Medex,te-northtgn-eurasiaseacomalexandrosmedex-0,3,26,15.32641727,33.97740194
+telstra-endeavour,Telstra Endeavour,telstra-endeavour-0,2,17,168.2915687,-24.2307203
+thailand-indonesia-singapore-tis,Thailand-Indonesia-Singapore (TIS),thailand-indonesia-singapore-tis-0,1,11,104.3997229,5.241436026
+the-east-african-marine-system-teams,The East African Marine System (TEAMS),the-east-african-marine-system-teams-0,1,13,57.17435522,8.258620152
+tobrok-emasaed-cable-system,Tobrok-Emasaed Cable System,tobrok-emasaed-cable-system-0,1,4,24.60638292,32.15675708
+tonga-cable,Tonga Cable,tonga-cable-0,2,6,-177.6228248,-20.29710944
+trans-pacific-express-tpe-cable-system,Trans-Pacific Express (TPE) Cable System,trans-pacific-express-tpe-cable-system-0,6,59,-151.7250789,46.58235508
+transworld-tw1,Transworld (TW1),transworld-tw1-0,2,10,61.67200214,24.6655656
+tt1,TT1,tt1-0,1,3,-60.97052064,11.02163859
+turcyos-1,Turcyos-1,turcyos-1-0,1,4,33.03347659,35.67693164
+turcyos-2,Turcyos-2,turcyos-2-0,1,5,35.01639267,35.49639512
+uae-iran,UAE-Iran,uae-iran-0,1,4,57.21294434,25.15368102
+ugarit,UGARIT,ugarit-0,1,4,34.75274295,34.8210785
+uk-channel-islands-8,UK-Channel Islands-8,uk-channel-islands-8-0,1,5,-3.756824036,49.46667101
+unity,Unity,unity-0,2,16,-148.1827272,44.06640928
+west-africa-cable-system-wacs,West Africa Cable System (WACS),west-africa-cable-system-wacs-0,12,72,-6.066778132,-0.781386636
+cross-straits-cable-network-cscn,Cross-Straits Cable Network (CSCN),cross-straits-cable-network-cscn-0,2,6,118.2394905,24.47471753
+yellow,Yellow,yellow-0,1,12,-38.71942514,44.59321517
+baltic-sea-submarine-cable,Baltic Sea Submarine Cable,baltic-sea-submarine-cable-0,1,17,20.74983052,59.55948019
+solas,Solas,solas-0,1,4,-5.483009535,51.4726722
+pan-european-crossing-uk-ireland,Pan European Crossing (UK-Ireland),pan-european-crossing-uk-ireland-0,2,8,-5.446351912,51.64417594
+alaska-united-southeast-au-se,Alaska United Southeast (AU-SE),alaska-united-southeast-au-se-0,1,73,-133.687727,57.5329653
+america-movil-submarine-cable-system-1-amx-1,America Movil Submarine Cable System-1 (AMX-1),america-movil-submarine-cable-system-1-amx-1-0,10,81,-45.6828349,8.348070686
+america-movil-submarine-cable-system-1-amx-1,America Movil Submarine Cable System-1 (AMX-1),america-movil-submarine-cable-system-1-amx-1-1,2,12,-70.80240523,17.16804013
+avassa,Avassa,avassa-0,2,10,44.85531831,-12.13911157
+indigo-central,INDIGO-Central,indigo-central-0,1,17,132.6072804,-36.48563289
+eastern-africa-submarine-system-eassy,Eastern Africa Submarine System (EASSy),eastern-africa-submarine-system-eassy-0,8,53,55.41741011,10.44999116
+dumai-melaka-cable-system-dmcs,Dumai-Melaka Cable System (DMCS),dumai-melaka-cable-system-dmcs-0,1,4,101.5821093,2.189726195
+aden-djibouti,Aden-Djibouti,aden-djibouti-0,1,3,44.07775302,12.21716755
+chuuk-pohnpei-cable,Chuuk-Pohnpei Cable,chuuk-pohnpei-cable-0,1,4,155.444711,7.744889053
+pacific-light-cable-network-plcn,Pacific Light Cable Network (PLCN),pacific-light-cable-network-plcn-0,4,26,-148.3929839,42.80372553
+colombia-florida-express-cfx-1,Colombia-Florida Express (CFX-1),colombia-florida-express-cfx-1-0,2,22,-74.14918274,19.81212625
+imewe,IMEWE,imewe-0,8,77,48.42281651,12.90128873
+seacomtata-tgn-eurasia,SEACOM/Tata TGN-Eurasia,seacomtata-tgn-eurasia-0,7,57,48.78650625,12.89857028
+middle-east-north-africa-mena-cable-systemgulf-bridge-international,Middle East North Africa (MENA) Cable System/Gulf Bridge International,middle-east-north-africa-mena-cable-systemgulf-bridge-international-0,6,56,45.40529572,12.59354402
+saudi-arabia-sudan-2-sas-2,Saudi Arabia-Sudan-2 (SAS-2),saudi-arabia-sudan-2-sas-2-0,1,4,38.03315213,20.72293228
+eac-c2c,EAC-C2C,eac-c2c-0,10,201,124.2237454,20.72881744
+asia-submarine-cable-express-asecahaya-malaysia,Asia Submarine-cable Express (ASE)/Cahaya Malaysia,asia-submarine-cable-express-asecahaya-malaysia-0,5,49,115.6914076,11.34208025
+pldt-domestic-fiber-optic-network-dfon,PLDT Domestic Fiber Optic Network (DFON),pldt-domestic-fiber-optic-network-dfon-0,3,59,122.7565736,11.59134054
+tata-tgn-intra-asia-tgn-ia,Tata TGN-Intra Asia (TGN-IA),tata-tgn-intra-asia-tgn-ia-0,4,38,118.5291,16.56618506
+asia-pacific-gateway-apg,Asia Pacific Gateway (APG),asia-pacific-gateway-apg-0,10,71,121.3880914,20.6648377
+seamewe-4,SeaMeWe-4,seamewe-4-0,13,123,80.33804118,12.90715041
+batam-rengit-cable-system-brcs,Batam-Rengit Cable System (BRCS),batam-rengit-cable-system-brcs-0,1,6,103.5245115,1.242762197
+southeast-asia-japan-cable-sjc,Southeast Asia-Japan Cable (SJC),southeast-asia-japan-cable-sjc-0,5,47,120.6155391,20.15077387
+europe-india-gateway-eig,Europe India Gateway (EIG),europe-india-gateway-eig-0,10,96,2.564408352,37.80327438
+asia-africa-europe-1-aae-1,Asia Africa Europe-1 (AAE-1),asia-africa-europe-1-aae-1-0,16,192,50.24738943,13.09571817
+pishgaman-oman-iran-poi-network,Pishgaman Oman Iran (POI) Network,pishgaman-oman-iran-poi-network-0,2,9,59.01149515,24.8532397
+omranepeg,OMRAN/EPEG,omranepeg-0,4,18,59.06870617,24.76856986
+bay-of-bengal-gateway-bbg,Bay of Bengal Gateway (BBG),bay-of-bengal-gateway-bbg-0,5,36,73.99739965,9.217315451
+jasuka,JaSuKa,jasuka-0,2,30,108.8610846,0.124533181
+indonesia-global-gateway-igg-system,Indonesia Global Gateway (IGG) System,indonesia-global-gateway-igg-system-0,9,54,113.4351033,-5.562666119
+global-caribbean-network-gcn,Global Caribbean Network (GCN),global-caribbean-network-gcn-0,3,24,-62.5965537,16.77751655
+jakarta-bangka-bintan-batam-singapore-b3js,Jakarta-Bangka-Bintan-Batam-Singapore (B3JS),jakarta-bangka-bintan-batam-singapore-b3js-0,1,22,105.6250458,-1.643006346
+seamewe-5,SeaMeWe-5,seamewe-5-0,1,3,42.65760708,14.75953262
+seamewe-5,SeaMeWe-5,seamewe-5-1,15,126,41.37831145,16.76191187
+italy-malta,Italy-Malta,italy-malta-0,1,6,15.73354023,36.53285729
+epic-malta-sicily-cable-system-emscs,Epic Malta-Sicily Cable System (EMSCS),epic-malta-sicily-cable-system-emscs-0,1,6,15.53815732,36.53259125
+hannibal-system,HANNIBAL System,hannibal-system-0,1,4,11.86924705,37.15682289
+didon,Didon,didon-0,1,4,11.8465525,37.23066082
+mednautilus-submarine-system,MedNautilus Submarine System,mednautilus-submarine-system-0,7,84,25.33424362,34.44940589
+channel-islands-9-liberty-submarine-cable,Channel Islands-9 Liberty Submarine Cable,channel-islands-9-liberty-submarine-cable-0,1,5,-2.863547267,50.11697655
+circe-south,Circe South,circe-south-0,1,4,0.917874515,50.47986575
+uk-channel-islands-7,UK-Channel Islands-7,uk-channel-islands-7-0,1,5,-2.764530267,50.19480861
+pan-european-crossing-uk-belgium,Pan European Crossing (UK-Belgium),pan-european-crossing-uk-belgium-0,1,4,2.201398555,51.30637568
+concerto,Concerto,concerto-0,1,103,3.077421403,52.2175503
+farland-north,Farland North,farland-north-0,1,4,2.52547285,51.77218715
+circe-north,Circe North,circe-north-0,1,4,3.126835438,52.41790126
+e-llan,E-LLAN,e-llan-0,1,4,-3.771466811,53.95209895
+lanis-3,Lanis-3,lanis-3-0,1,4,-5.219973633,55.20510576
+finland-estonia-3-eesf-3,Finland-Estonia 3 (EESF-3),finland-estonia-3-eesf-3-0,1,4,24.56844683,59.81027316
+bcs-east,BCS East,bcs-east-0,1,4,20.81255949,56.24404102
+batam-dumai-melaka-bdm,Batam Dumai Melaka (BDM),batam-dumai-melaka-bdm-0,2,11,102.7466065,1.47150896
+pgascom,PGASCOM,pgascom-0,2,9,103.8354838,0.235117748
+boracay-palawan-submarine-cable-system-bpscs,Boracay-Palawan Submarine Cable System (BPSCS),boracay-palawan-submarine-cable-system-bpscs-0,3,11,120.4054262,11.40713241
+saudi-arabia-sudan-1-sas-1,Saudi Arabia-Sudan-1 (SAS-1),saudi-arabia-sudan-1-sas-1-0,1,4,38.0983476,20.65426509
+falcon,FALCON,falcon-0,9,108,57.68145496,24.43557975

@@ -1,0 +1,29 @@
+﻿Corridor,Corridor Start,Corridor End,Country,Energy Grid,Subsea Cable,Maritime Route,Digital Infrastructure,Critical Supply Chain,Landing Point,Latitude,Longitude
+North Sea Corridor,"51.9, 4.5","57.7, 11.9",Belgium,Nemo Link; Belgian offshore grid,Pan European Crossing,Dover Strait; Scheldt-Antwerp,PROBA; QARMAN; OUFTI-1,Antwerp logistics; chemicals; telecoms,Bredene,51.2464,2.9619
+North Sea Corridor,"51.9, 4.5","57.7, 11.9",Netherlands,BritNed; NorNed; COBRAcable,Circe North,Rotterdam approach,BRIK-II; Huygens; Delfi,Port logistics; semiconductors,Zandvoort,52.3704,4.5272
+North Sea Corridor,"51.9, 4.5","57.7, 11.9",Germany,NordLink; Kontek,Germany-Denmark 3,German Bight,SARah; TerraSAR-X,Automotive; chemicals,Markgrafenheide,54.1914,12.1495
+North Sea Corridor,"51.9, 4.5","57.7, 11.9",Norway,North Sea Link; NorNed,Havfrue/AEC-2,North Sea offshore routes,NorSat; AISSat,Oil and gas; hydropower,Kristiansand,58.151,7.9963
+North Sea Corridor,"51.9, 4.5","57.7, 11.9",Denmark,Viking Link; COBRAcable,Havfrue/AEC-2,Skagerrak; Kattegat,GomX; AAUSAT,Offshore wind; shipping,Blaabjerg,55.7517,8.3292
+North Sea Corridor,"51.9, 4.5","57.7, 11.9",United Kingdom,Nemo Link; Viking Link,Pan European Crossing,Dover Strait; Channel,Skynet; NovaSAR-1,Ports; finance; defence,Dumpton Gap,51.3586,1.4393
+Baltic Sea Corridor,"54.5, 13.5","59.4, 24.8",Germany,Kontek; Baltic Cable,C-Lion1,Rostock-Finland route,SATCOMBw; SARah,Energy; industrial exports,Rostock,54.0789,12.1324
+Baltic Sea Corridor,"54.5, 13.5","59.4, 24.8",Lithuania,NordBalt; Litgrid,NordBalt,Klaipėda-Sweden route,Baltic communications backbone,Energy trade; freight,Klaipėda,55.7033,21.1443
+Baltic Sea Corridor,"54.5, 13.5","59.4, 24.8",Latvia,Baltic synchronized grid,Sweden-Latvia,Central Baltic route,Latvian national fibre,Port freight; forestry,Riga,56.9496,24.1052
+Baltic Sea Corridor,"54.5, 13.5","59.4, 24.8",Estonia,EstLink 1; EstLink 2,E-FINEST,Gulf of Finland,Estonian digital backbone,ICT; port logistics,Tallinn,59.437,24.7536
+Baltic Sea Corridor,"54.5, 13.5","59.4, 24.8",Finland,Fingrid,C-Lion1; FEC-1,Helsinki-Tallinn route,Finnish national backbone,Technology; cloud services,Helsinki,60.1699,24.9384
+Baltic Sea Corridor,"54.5, 13.5","59.4, 24.8",Sweden,Sweden-Denmark links,Denmark-Sweden 17,Øresund; Kattegat,Esrange; MATS,Manufacturing; pharmaceuticals,Helsingborg,56.0438,12.6959
+GIUK Gap,"64.15, -21.94","58.97, -3.30",Iceland,Iceland national grid,FARICE-1,GIUK maritime route,Iceland IADS,Data centres; telecoms,Keflavík,63.985,-22.605
+GIUK Gap,"64.15, -21.94","58.97, -3.30",Iceland,Iceland national grid,DANICE,North Atlantic route,Farice network,International connectivity,Reykjavík,64.1466,-21.9426
+GIUK Gap,"64.15, -21.94","58.97, -3.30",United Kingdom,UK National Grid,SHEFA-2,Scotland-Iceland route,Skynet architecture,North Atlantic logistics,Thurso,58.593,-3.525
+Ireland-Atlantic Gateway,"53.35, -6.26","64.15, -21.94",Ireland,EirGrid,IRIS,Ireland-Iceland route,Irish data-centre backbone,Pharma; cloud services,Galway,53.2707,-9.0568
+Ireland-Atlantic Gateway,"53.35, -6.26","64.15, -21.94",Ireland,EirGrid,Havfrue/AEC-2,North Atlantic route,Atlantic fibre network,Digital services,Galway,53.2707,-9.0568
+Ireland-Atlantic Gateway,"53.35, -6.26","64.15, -21.94",Ireland,EirGrid,CeltixConnect,Irish Sea route,National telecom backbone,Finance; telecoms,Dublin,53.3498,-6.2603
+Suwalki Corridor,"53.93, 22.93","54.25, 23.65",Poland,LitPol Link,Terrestrial fibre,Via Baltica; Rail Baltica,Grid control systems,Military mobility; freight,Suwałki,54.1027,22.93
+Suwalki Corridor,"53.93, 22.93","54.25, 23.65",Poland,Harmony Link,Harmony Link telecoms,Ełk-Suwałki route,SCADA; telecoms,Energy transfer,Wigry area,54.068,23.087
+Suwalki Corridor,"53.93, 22.93","54.25, 23.65",Lithuania,LitPol Link,Lithuanian backbone,Kalvarija-Kaunas route,Railway and fibre networks,Freight; electricity,Kalvarija,54.417,23.223
+Suwalki Corridor,"53.93, 22.93","54.25, 23.65",Lithuania,Alytus Converter,LitPol Link,Alytus-border route,Grid control infrastructure,Grid balancing,Alytus,54.3964,24.0414
+Arctic-Barents Corridor,"69.65, 18.96","69.73, 30.05",Norway,Northern transmission grid,Svalbard Cable,Arctic route,SvalSat; NorSat,Arctic logistics; research,Longyearbyen,78.2232,15.6469
+Arctic-Barents Corridor,"69.65, 18.96","69.73, 30.05",Norway,Northern grid,Fibre backbone,Narvik-Sweden route,Rail-control systems,Iron ore; fuel,Narvik,68.4385,17.4273
+Arctic-Barents Corridor,"69.65, 18.96","69.73, 30.05",Sweden,Northern hydropower grid,Terrestrial fibre,Iron Ore Line,Esrange systems,Mining; steel,Kiruna,67.8558,20.2253
+Arctic-Barents Corridor,"69.65, 18.96","69.73, 30.05",Sweden,National grid,Fibre backbone,Bothnian Corridor,Railway signalling,Forestry; industrial exports,Luleå,65.5848,22.1567
+Arctic-Barents Corridor,"69.65, 18.96","69.73, 30.05",Finland,Northern transmission grid,Cross-border fibre,Tornio-Haparanda route,Finnish backbone,Chemicals; steel,Tornio,65.8481,24.1466
+Arctic-Barents Corridor,"69.65, 18.96","69.73, 30.05",Finland,Northern transmission grid,Terrestrial fibre,Oulu-Rovaniemi route,Arctic communications,Forestry; logistics,Rovaniemi,66.5039,25.7294

@@ -1,0 +1,832 @@
+﻿event_id,date,iso3,theater_code,domain,incident_type,description,severity,fatalities,lat,lon,source_dataset
+EUREPOC-11,1/1/2003,GBR,T-BN,Cyber,Data theft,Titan Rain,2.0,,,,eurepoc
+EUREPOC-2402,6/1/2003,GBR,T-BN,Cyber,Hijacking without Misuse,Unknown foreign government spies targeted British government in June 2003,1.0,,,,eurepoc
+EUREPOC-19,1/1/2005,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,PoseidonGroup: The Boutique,4.0,,,,eurepoc
+EUREPOC-26,1/1/2006,DEU,T-BA,Cyber,Data theft,APT 10/Technology Theft Campaign,2.0,,,,eurepoc
+EUREPOC-27,1/1/2006,BEL,T-BN,Cyber,Data theft,NSA vs. SWIFT,2.0,,,,eurepoc
+EUREPOC-34,1/1/2006,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse,APT  1 Campaign 2006-2013,4.0,,,,eurepoc
+EUREPOC-22,1/1/2006,RUS,T-BA,Cyber,Data theft,NSA vs. Aeroflot,2.0,,,,eurepoc
+EUREPOC-25,1/1/2006,DEU,T-BA,Cyber,Data theft,Operation Shady RAT,2.0,,,,eurepoc
+EUREPOC-28,3/1/2006,DNK,T-BA,Cyber,Disruption,Denmark Cartoon Hack,1.0,,,,eurepoc
+EUREPOC-30,6/8/2006,DEU,T-BA,Cyber,Data theft,BND vs. Spiegel & Afghan Minister,1.0,,,,eurepoc
+EUREPOC-50,1/1/2007,POL,T-BA,Cyber,Data theft,Operation Pawn Storm 2007,1.0,,,,eurepoc
+EUREPOC-48,1/1/2007,FRA,T-BN,Cyber,Data theft,Perdido,2.0,,,,eurepoc
+EUREPOC-51,1/1/2007,RUS,T-BA,Cyber,Disruption,Russian Anti-Kasparov Campaign,1.0,,,,eurepoc
+EUREPOC-39,1/1/2007,DNK,T-BA,Cyber,Data theft,Infy/Prince of Persia,1.0,,,,eurepoc
+EUREPOC-35,1/1/2007,BEL,T-BN,Cyber,Data theft,Operation RedOctober,2.0,,,,eurepoc
+EUREPOC-37,1/1/2007,SWE,T-BA,Cyber,Disruption,Turkish Hacker vs. Sweden,1.0,,,,eurepoc
+EUREPOC-43,1/1/2007,GBR,T-BN,Cyber,Data theft,Careto aka The Mask,2.0,,,,eurepoc
+EUREPOC-56,4/27/2007,EST,T-BA,Cyber,Disruption,Estonia 2007,2.0,,,,eurepoc
+EUREPOC-58,8/1/2007,DEU,T-BA,Cyber,Data theft,Chinese Espionage in Germany,1.0,,,,eurepoc
+EUREPOC-59,8/12/2007,GBR,T-BN,Cyber,Disruption,UN website Defacement,1.0,,,,eurepoc
+EUREPOC-61,9/1/2007,FRA,T-BN,Cyber,Data theft,Chinese Attack on french systems,1.0,,,,eurepoc
+EUREPOC-65,11/1/2007,GBR,T-BN,Cyber,Data theft,Chinese Espionage in GB 2007,2.0,,,,eurepoc
+EUREPOC-67,1/1/2008,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Regin,4.0,,,,eurepoc
+EUREPOC-72,1/1/2008,GBR,T-BN,Cyber,Data theft,GCHQ vs. Journalists,2.0,,,,eurepoc
+EUREPOC-80,4/1/2008,BEL,T-BN,Cyber,Data theft,Belgium State Department Hack 2008,1.0,,,,eurepoc
+EUREPOC-82,4/26/2008,RUS,T-BA,Cyber,Disruption,DDOS on RFE - 2008,1.0,,,,eurepoc
+EUREPOC-84,6/1/2008,LTU,T-BA,Cyber,Disruption,Anti-Lithuanian Defacement 2008,1.0,,,,eurepoc
+EUREPOC-88,8/10/2008,RUS,T-BA,Cyber,Disruption,Georgia vs. Russian Media 2008,1.0,,,,eurepoc
+EUREPOC-95,12/1/2008,FRA,T-BN,Cyber,Disruption,French embassy in Beijing Hack,1.0,,,,eurepoc
+EUREPOC-107,1/1/2009,NOR,T-BN,Cyber,Data theft,"Operation ""Snowglobe""",2.0,,,,eurepoc
+EUREPOC-106,1/1/2009,POL,T-BA,Cyber,Data theft,"Campaign ""Sandworm"" - 2009",2.0,,,,eurepoc
+EUREPOC-105,1/1/2009,NLD,T-BN,Cyber,Data theft;Hijacking without Misuse,Duqu,3.0,,,,eurepoc
+EUREPOC-102,1/1/2009,RUS,T-BA,Cyber,Data theft,DarkUniverse,1.0,,,,eurepoc
+EUREPOC-123,9/1/2009,SWE,T-BA,Cyber,Data theft;Hijacking with Misuse,Longterm Proxy Hacking Campaign,4.0,,,,eurepoc
+EUREPOC-124,11/1/2009,GBR,T-BN,Cyber,Data theft & Doxing,Climategate: Russia's security service presumably leaked University of East Anglia emails about climate change data manipulation in November 2009,1.0,,,,eurepoc
+EUREPOC-139,1/1/2010,NOR,T-BN,Cyber,Data theft,Operation Hangover,1.0,,,,eurepoc
+EUREPOC-3388,1/1/2010,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"Chinese State-Affiliated Hacker Group Presumably Compromised 19,000 Confidential Files Of German Manufacturing Company Volkswagen Between 2010 And 2015",4.0,,,,eurepoc
+EUREPOC-136,1/1/2010,RUS,T-BA,Cyber,Data theft,ElMachete,1.0,,,,eurepoc
+EUREPOC-133,1/1/2010,DEU,T-BA,Cyber,Data theft,TurbinePanda,2.0,,,,eurepoc
+EUREPOC-137,1/1/2010,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse,Belgacom-Hack,3.0,,,,eurepoc
+EUREPOC-142,3/1/2010,GBR,T-BN,Cyber,Data theft,RioTinto hacks,2.0,,,,eurepoc
+EUREPOC-143,3/1/2010,LVA,T-BA,Cyber,Data theft & Doxing,Government Income Leak,1.0,,,,eurepoc
+EUREPOC-145,4/1/2010,NLD,T-BN,Cyber,Data theft;Hijacking with Misuse,The great SIM Heist,4.0,,,,eurepoc
+EUREPOC-151,9/1/2010,DEU,T-BA,Cyber,Data theft & Doxing,BKA Doxxing,2.0,,,,eurepoc
+EUREPOC-152,9/1/2010,GBR,T-BN,Cyber,Disruption,Anonymous Copyright Operation,1.0,,,,eurepoc
+EUREPOC-155,11/30/2010,SWE,T-BA,Cyber,Disruption,Wikileaks DDoS,1.0,,,,eurepoc
+EUREPOC-156,12/1/2010,FRA,T-BN,Cyber,Data theft,[EU] Unknown threat actors targeted French Ministry of Finance in December 2010,2.0,,,,eurepoc
+EUREPOC-157,12/1/2010,GBR,T-BN,Cyber,Data theft,Infiltration of British Foreign Office,1.0,,,,eurepoc
+EUREPOC-174,1/1/2011,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Operation Newscaster (aka CharmingKitten),3.0,,,,eurepoc
+EUREPOC-176,1/1/2011,NOR,T-BN,Cyber,Data theft,Phishing Norways National Security Authority,2.0,,,,eurepoc
+EUREPOC-299,1/1/2011,NOR,T-BN,Cyber,Data theft;Hijacking with Misuse,Leviathan vs. Maritime & Defense Targets,4.0,,,,eurepoc
+EUREPOC-185,1/9/2011,IRL,T-GI,Cyber,Data theft;Disruption;Hijacking with Misuse,Fine Gael defacement of Anonymous,2.0,,,,eurepoc
+EUREPOC-186,1/24/2011,FRA,T-BN,Cyber,Disruption,Breach of Sarkozys Facebook,1.0,,,,eurepoc
+EUREPOC-196,3/2/2011,SWE,T-BA,Cyber,Disruption,PakCyber Combat Squad vs. Western Sites,1.0,,,,eurepoc
+EUREPOC-198,3/25/2011,NOR,T-BN,Cyber,Data theft,Attack on Norway after Lybia Bombing,1.0,,,,eurepoc
+EUREPOC-211,6/1/2011,SWE,T-BA,Cyber,Data theft;Hijacking with Misuse,Strider attack against various countries through Remsec malware,4.0,,,,eurepoc
+EUREPOC-221,6/20/2011,GBR,T-BN,Cyber,Disruption,Operation AntiSec,1.0,,,,eurepoc
+EUREPOC-222,6/20/2011,GBR,T-BN,Cyber,Disruption,Operation AntiSec,1.0,,,,eurepoc
+EUREPOC-224,6/24/2011,GBR,T-BN,Cyber,Data theft & Doxing,Team P0ison leaks Tony Blairs AdressBook,1.0,,,,eurepoc
+EUREPOC-226,7/1/2011,NLD,T-BN,Cyber,Data theft,Operation BlackTulip,1.0,,,,eurepoc
+EUREPOC-230,7/8/2011,DEU,T-BA,Cyber,Data theft & Doxing,NN-Crew,2.0,,,,eurepoc
+EUREPOC-233,7/13/2011,DEU,T-BA,Cyber,Data theft & Doxing;Disruption,Anonymous vs. GEMA,2.0,,,,eurepoc
+EUREPOC-244,7/28/2011,FRA,T-BN,Cyber,Disruption,Get Him Outgame,1.0,,,,eurepoc
+EUREPOC-261,9/4/2011,BEL,T-BN,Cyber,Data theft & Doxing;Disruption,Inj3ct0r Team vs. European Comission,2.0,,,,eurepoc
+EUREPOC-266,9/12/2011,RUS,T-BA,Cyber,Disruption,Protest vs. David Camerons visit to Russia,1.0,,,,eurepoc
+EUREPOC-269,9/19/2011,FRA,T-BN,Cyber,Disruption,Trick(ing) the City of Rennes,1.0,,,,eurepoc
+EUREPOC-284,11/8/2011,FIN,T-BA,Cyber,Data theft & Doxing,Anonymous leaks finish Neo-Nazi site data,1.0,,,,eurepoc
+EUREPOC-285,11/8/2011,RUS,T-BA,Cyber,Disruption,DDOS in the preceding days of the russian parliament election,1.0,,,,eurepoc
+EUREPOC-290,11/29/2011,FRA,T-BN,Cyber,Data theft & Doxing,TeamP0ison leaks UN login data,1.0,,,,eurepoc
+EUREPOC-297,12/26/2011,FRA,T-BN,Cyber,Disruption,Hack of french MP,1.0,,,,eurepoc
+EUREPOC-322,1/1/2012,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Volatile Cedar,3.0,,,,eurepoc
+EUREPOC-316,1/1/2012,DEU,T-BA,Cyber,Data theft;Hijacking without Misuse,OperationCleaver/CuttingKitten,3.0,,,,eurepoc
+EUREPOC-323,1/1/2012,BEL,T-BN,Cyber,Data theft,Belgian MFA hacked,2.0,,,,eurepoc
+EUREPOC-304,1/1/2012,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,StealthFalcon aka FruityArmor,3.0,,,,eurepoc
+EUREPOC-301,1/1/2012,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Molerats aka Gaza Cybergang 2012,3.0,,,,eurepoc
+EUREPOC-309,1/1/2012,RUS,T-BA,Cyber,Hijacking without Misuse,US Recon on Russian Power Grids,1.0,,,,eurepoc
+EUREPOC-317,1/1/2012,DEU,T-BA,Cyber,Data theft,"PLA vs. SolarWorld, ATI & USW",2.0,,,,eurepoc
+EUREPOC-337,2/1/2012,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Mofang_ShimRat,3.0,,,,eurepoc
+EUREPOC-338,2/3/2012,GBR,T-BN,Cyber,Data theft & Doxing,Anonmyous leaks Conversation between FBI and Scotland Yard,2.0,,,,eurepoc
+EUREPOC-350,3/2/2012,GBR,T-BN,Cyber,Disruption,Guardian on Iranian cyber-attack,1.0,,,,eurepoc
+EUREPOC-685,4/19/2012,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,The Ukraine-based hacking group Bad Magic aka Red Stinger compromised individuals of the separatist organizations as well as government officials in eastern Ukraine beginning in April 2012,3.0,,,,eurepoc
+EUREPOC-362,5/1/2012,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Mofang_ShimRat Reporter,3.0,,,,eurepoc
+EUREPOC-366,6/1/2012,DNK,T-BA,Cyber,Data theft,Danish Car Register Hacked,2.0,,,,eurepoc
+EUREPOC-376,8/1/2012,GBR,T-BN,Cyber,Disruption,OP Free Assange Part II,1.0,,,,eurepoc
+EUREPOC-378,8/3/2012,GBR,T-BN,Cyber,Disruption,SEA vs. Reuters Round I 2012,1.0,,,,eurepoc
+EUREPOC-380,8/25/2012,GBR,T-BN,Cyber,Disruption,Anonymous defaces Page of Pritish Prime Minister,1.0,,,,eurepoc
+EUREPOC-386,9/1/2012,GBR,T-BN,Cyber,Disruption,Bangladesh Cyber Army attacks Israeli and Bangladeshi Sites,1.0,,,,eurepoc
+EUREPOC-430,1/1/2013,DNK,T-BA,Cyber,Data theft,Cobalt Dickens (Mabna Institute),2.0,,,,eurepoc
+EUREPOC-425,1/1/2013,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Attor Spyplatform,3.0,,,,eurepoc
+EUREPOC-426,1/1/2013,FIN,T-BA,Cyber,Data theft,Finnish MFA Hacked by Turla,2.0,,,,eurepoc
+EUREPOC-418,1/1/2013,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Operation WiltedTulip,3.0,,,,eurepoc
+EUREPOC-455,3/21/2013,GBR,T-BN,Cyber,Disruption,Syrian Electronic Army vs. BBCs Twitter,1.0,,,,eurepoc
+EUREPOC-463,4/30/2013,GBR,T-BN,Cyber,Disruption,Syrian Electronic Army vs. Guardian,1.0,,,,eurepoc
+EUREPOC-490,7/16/2013,SWE,T-BA,Cyber,Data theft,"SyrianElectronicArmy vs. Truecaller, Tango & Viber",2.0,,,,eurepoc
+EUREPOC-505,8/25/2013,DEU,T-BA,Cyber,Disruption,DDOS vs. Pirate Party,1.0,,,,eurepoc
+EUREPOC-535,11/1/2013,EST,T-BA,Cyber,Disruption,Anonymous Ukraine vs. Estonia,1.0,,,,eurepoc
+EUREPOC-545,11/18/2013,RUS,T-BA,Cyber,Disruption,Op GreenRights,1.0,,,,eurepoc
+EUREPOC-2032,1/1/2014,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Russian systems integrator company SOFCOM was targeted in hack-and-leak operation by Main Intelligence Directorate of the Ministry of Defense of Ukraine (GURMO),3.0,,,,eurepoc
+EUREPOC-589,1/1/2014,DEU,T-BA,Cyber,Data theft,APT32/Ocean Lotus Group,1.0,,,,eurepoc
+EUREPOC-587,1/1/2014,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,ELMachete-PartII,3.0,,,,eurepoc
+EUREPOC-593,1/1/2014,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Nemesis Gemina,3.0,,,,eurepoc
+EUREPOC-582,1/1/2014,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Dutch agency hacked CozyBear,4.0,,,,eurepoc
+EUREPOC-578,1/1/2014,SWE,T-BA,Cyber,Data theft;Hijacking with Misuse,Chinese hacking group APT suspected of MSP Theft Campaign Operation Cloud Hopper between 2014-2018,4.0,,,,eurepoc
+EUREPOC-572,1/1/2014,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Duqu 2.0,3.0,,,,eurepoc
+EUREPOC-585,1/1/2014,RUS,T-BA,Cyber,Disruption,ISIS vs. Russia,1.0,,,,eurepoc
+EUREPOC-663,1/1/2014,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"Perennial espionage-campaign by Chinese Winnti/WickedPanda vs. Various German Companies in the Chemical, Pharma and Technology Sector.",3.0,,,,eurepoc
+EUREPOC-603,2/12/2014,GBR,T-BN,Cyber,Disruption,DDOS vs. British Ministry of Justice,1.0,,,,eurepoc
+EUREPOC-605,3/1/2014,RUS,T-BA,Cyber,Data theft & Doxing,Rucyborg vs. Russian Investment Fond,2.0,,,,eurepoc
+EUREPOC-610,3/14/2014,RUS,T-BA,Cyber,Disruption,Anonymous DDOS on Kremlin,1.0,,,,eurepoc
+EUREPOC-611,3/14/2014,RUS,T-BA,Cyber,Disruption,Anonymous DDOS on Kremlin Round 2,1.0,,,,eurepoc
+EUREPOC-619,5/1/2014,BEL,T-BN,Cyber,Data theft,Belgium Data Leak,1.0,,,,eurepoc
+EUREPOC-620,5/1/2014,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse,Red October aka Inception Framework: Cloud Atlas,3.0,,,,eurepoc
+EUREPOC-626,6/22/2014,GBR,T-BN,Cyber,Disruption,SEA vs. mediasites,1.0,,,,eurepoc
+EUREPOC-639,7/14/2014,RUS,T-BA,Cyber,Disruption,Hack of Russian Prime Ministers Twitter,1.0,,,,eurepoc
+EUREPOC-640,7/14/2014,POL,T-BA,Cyber,Disruption,CyberBerkut vs. Poland,1.0,,,,eurepoc
+EUREPOC-635,8/1/2014,GBR,T-BN,Cyber,Data theft,Monitoring of Exil-Bahraini Activists,2.0,,,,eurepoc
+EUREPOC-636,8/1/2014,GBR,T-BN,Cyber,Data theft & Doxing,Gamma International Hack 2014,2.0,,,,eurepoc
+EUREPOC-646,10/1/2014,DEU,T-BA,Cyber,Disruption,German Website Defacement,1.0,,,,eurepoc
+EUREPOC-658,11/27/2014,GBR,T-BN,Cyber,Disruption,US/GB/CAN-Media-HackSEA,1.0,,,,eurepoc
+EUREPOC-659,11/28/2014,FRA,T-BN,Cyber,Disruption,UMPDDPS,2.0,,,,eurepoc
+EUREPOC-1267,1/1/2015,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Volatile / Lebanese Cedar II,4.0,,,,eurepoc
+EUREPOC-686,1/1/2015,RUS,T-BA,Cyber,Data theft & Doxing,Open Society Foundation Tainted Leaks,1.0,,,,eurepoc
+EUREPOC-667,1/1/2015,POL,T-BA,Cyber,Data theft;Hijacking with Misuse,Grey Energy,3.0,,,,eurepoc
+EUREPOC-1862,1/1/2015,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Russia-based SEABORGIUM targeted a variety of targets in the UK and other regions with spear-phishing campaign,3.0,,,,eurepoc
+EUREPOC-671,1/1/2015,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Inception aka RedOctober 2015,3.0,,,,eurepoc
+EUREPOC-673,1/1/2015,LTU,T-BA,Cyber,Data theft;Hijacking with Misuse,Russia vs. Lithuanian Government,3.0,,,,eurepoc
+EUREPOC-690,1/10/2015,FRA,T-BN,Cyber,Disruption,Post-Charlie Hebdo Islamist CyberAttack,2.0,,,,eurepoc
+EUREPOC-692,1/21/2015,FRA,T-BN,Cyber,Disruption,Le Monde-SEA-Hack,1.0,,,,eurepoc
+EUREPOC-695,2/1/2015,GBR,T-BN,Cyber,Data theft,Fancy Bear vs. Bellingcat,1.0,,,,eurepoc
+EUREPOC-696,2/10/2015,NLD,T-BN,Cyber,Disruption,Attack on Dutch Government,1.0,,,,eurepoc
+EUREPOC-697,3/1/2015,RUS,T-BA,Cyber,Disruption,Cyber Caliphate leak of Russian Data,2.0,,,,eurepoc
+EUREPOC-699,3/1/2015,DNK,T-BA,Cyber,Data theft,Fancy Bear vs. Denmark,1.0,,,,eurepoc
+EUREPOC-706,4/1/2015,GBR,T-BN,Cyber,Disruption,Yemen CyberArmy vs. Al-hayat,1.0,,,,eurepoc
+EUREPOC-712,4/13/2015,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Russian hacker group APT 28 suspected of hacking into the German Bundestag system in May 2015,4.0,,,,eurepoc
+EUREPOC-716,5/1/2015,GBR,T-BN,Cyber,Disruption,Unknown hackers vs. ChiOnwurahs,1.0,,,,eurepoc
+EUREPOC-722,6/1/2015,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Iran vs. Satellite Companies,4.0,,,,eurepoc
+EUREPOC-725,6/8/2015,GBR,T-BN,Cyber,Disruption,IS Hackers vs. SyriaHumanRights,1.0,,,,eurepoc
+EUREPOC-734,7/1/2015,DEU,T-BA,Cyber,Disruption,Cyberberkut vs. Germany,1.0,,,,eurepoc
+EUREPOC-738,7/1/2015,GBR,T-BN,Cyber,Hijacking without Misuse,British Television Station Hack,1.0,,,,eurepoc
+EUREPOC-745,9/1/2015,GBR,T-BN,Cyber,Disruption,British National Crime Agency Website Hack 2015,1.0,,,,eurepoc
+EUREPOC-747,9/4/2015,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Russsian hacker group APT 28 distrupted French TV network TV 5Monde and took control over their social media accounts in April 205,3.0,,,,eurepoc
+EUREPOC-758,10/1/2015,GBR,T-BN,Cyber,Data theft,Talk-Talk-Hack,2.0,,,,eurepoc
+EUREPOC-768,11/11/2015,GBR,T-BN,Cyber,Disruption,Tunisian Fallaga Team vs. Jewish School,1.0,,,,eurepoc
+EUREPOC-770,11/25/2015,RUS,T-BA,Cyber,Disruption,TurkHackTeam vs. Central Bank of Russia,1.0,,,,eurepoc
+EUREPOC-774,11/27/2015,ISL,T-GI,Cyber,Disruption,Anonymous vs. Iceland OPWhales,1.0,,,,eurepoc
+EUREPOC-784,12/13/2015,FRA,T-BN,Cyber,Data theft,CyberCaliphate leak of Stratcom data,2.0,,,,eurepoc
+EUREPOC-787,12/25/2015,RUS,T-BA,Cyber,Disruption,TurkHackTeam vs. Russian and Iranian Sites,1.0,,,,eurepoc
+EUREPOC-801,1/1/2016,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Charming kitten aka Flying Kitten against targets worldwide,3.0,,,,eurepoc
+EUREPOC-808,1/1/2016,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse,Chinese state-sponsored group Buckeye (aka APT3) used NSA Tools to gain persistent access to target organizations since at least 2016,3.0,,,,eurepoc
+EUREPOC-800,1/1/2016,NOR,T-BN,Cyber,Data theft;Hijacking with Misuse,Ethiopian Government vs. Targets worldwide,3.0,,,,eurepoc
+EUREPOC-796,1/1/2016,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,APT 33 aka Holmium,3.0,,,,eurepoc
+EUREPOC-798,1/1/2016,RUS,T-BA,Cyber,Data theft & Doxing,Tainted Leaks 2016,2.0,,,,eurepoc
+EUREPOC-795,1/1/2016,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Project Raven,4.0,,,,eurepoc
+EUREPOC-824,1/3/2016,RUS,T-BA,Cyber,Disruption,Turkish Activists vs Russias Ministry of Communication,1.0,,,,eurepoc
+EUREPOC-832,1/22/2016,IRL,T-GI,Cyber,Disruption,DDOS against north-irish pages,1.0,,,,eurepoc
+EUREPOC-837,2/1/2016,GBR,T-BN,Cyber,Data theft & Doxing;Disruption,Bellingcat-Hack 2016,2.0,,,,eurepoc
+EUREPOC-839,2/1/2016,RUS,T-BA,Cyber,Data theft,DarkBasin vs. American Enviromentalists,1.0,,,,eurepoc
+EUREPOC-840,2/1/2016,FRA,T-BN,Cyber,Data theft & Doxing,Anonymous vs. French Ministry of Defense,2.0,,,,eurepoc
+EUREPOC-949,2/1/2016,NLD,T-BN,Cyber,Hijacking without Misuse,Chinese Ministry of State Security campaign,1.0,,,,eurepoc
+EUREPOC-844,2/6/2016,GBR,T-BN,Cyber,Disruption,LSETack down,1.0,,,,eurepoc
+EUREPOC-855,3/18/2016,SWE,T-BA,Cyber,Disruption,Swedish newspapers down,1.0,,,,eurepoc
+EUREPOC-861,4/1/2016,GBR,T-BN,Cyber,Data theft,Niteworks hack,1.0,,,,eurepoc
+EUREPOC-866,4/14/2016,GBR,T-BN,Cyber,Disruption,TeamSystemDz defacement of western websites,2.0,,,,eurepoc
+EUREPOC-873,5/1/2016,NLD,T-BN,Cyber,Disruption,#OpIcarus,1.0,,,,eurepoc
+EUREPOC-871,5/1/2016,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,APT 15 aka Ke3chang,3.0,,,,eurepoc
+EUREPOC-953,6/1/2016,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Chinese espionage campaign,3.0,,,,eurepoc
+EUREPOC-880,6/23/2016,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Ukraine-based hacking group Bad Magic aka Red Stinger stole data from at least 70 organizations from various sectors in Ukraine beginning in June 2016,3.0,,,,eurepoc
+EUREPOC-887,7/1/2016,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Russia/Belarus-Aerospace Chinese Hack,3.0,,,,eurepoc
+EUREPOC-889,7/1/2016,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Russia economic espionage,4.0,,,,eurepoc
+EUREPOC-892,7/11/2016,SWE,T-BA,Cyber,Disruption,Wikileaks-Turkey-attack,1.0,,,,eurepoc
+EUREPOC-911,10/1/2016,DNK,T-BA,Cyber,Data theft;Hijacking with Misuse,Lazarus vs. Polish Banks,3.0,,,,eurepoc
+EUREPOC-914,10/1/2016,RUS,T-BA,Cyber,Data theft & Doxing,Surkov Leaks,2.0,,,,eurepoc
+EUREPOC-916,10/24/2016,BEL,T-BN,Cyber,Disruption,SEA vs. Belgian Media,1.0,,,,eurepoc
+EUREPOC-921,11/7/2016,GBR,T-BN,Cyber,Disruption,Shutdown of ScotlandYard,1.0,,,,eurepoc
+EUREPOC-923,11/8/2016,RUS,T-BA,Cyber,Disruption,Russian-Banks-DDoS,1.0,,,,eurepoc
+EUREPOC-933,11/27/2016,DEU,T-BA,Cyber,Disruption,Telekom-Hack,2.0,,,,eurepoc
+EUREPOC-944,12/13/2016,RUS,T-BA,Cyber,Data theft & Doxing,Kaputskiy vs. Russian Consulate,1.0,,,,eurepoc
+EUREPOC-945,12/14/2016,RUS,T-BA,Cyber,Data theft & Doxing,Cryptolulz vs. RussianEmbassy in Armenia,1.0,,,,eurepoc
+EUREPOC-946,12/16/2016,RUS,T-BA,Cyber,Disruption,Cryptolulz DDOS vs. Italian Governments,1.0,,,,eurepoc
+EUREPOC-955,12/25/2016,RUS,T-BA,Cyber,Data theft & Doxing,Kaputskiy vs. Russian Visa Centre in USA,2.0,,,,eurepoc
+EUREPOC-1075,1/1/2017,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Domestic Kitten,3.0,,,,eurepoc
+EUREPOC-980,1/1/2017,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"""Bundeshack""",4.0,,,,eurepoc
+EUREPOC-2842,1/1/2017,NLD,T-BN,Cyber,Data theft;Hijacking with Misuse,Chinese hacker group Chimera accessed IT system of Dutch semiconductor manufacturer NXP during 2017-2020,4.0,,,,eurepoc
+EUREPOC-967,1/1/2017,SWE,T-BA,Cyber,Data theft;Hijacking with Misuse,MSS 2020 Indictment Case 2017,4.0,,,,eurepoc
+EUREPOC-1078,1/1/2017,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Patchwork/ Dropping Elephant espionage campaign,3.0,,,,eurepoc
+EUREPOC-960,1/1/2017,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Operation Wocao,3.0,,,,eurepoc
+EUREPOC-959,1/1/2017,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Darkpulsar,3.0,,,,eurepoc
+EUREPOC-964,1/1/2017,FRA,T-BN,Cyber,Data theft & Doxing,Russian APT Fancy Bear targeted Emmanuel Macron`s presidential campaign with a hack-and-leak operation between 2017 and 2018,1.0,,,,eurepoc
+EUREPOC-989,2/3/2017,NOR,T-BN,Cyber,Data theft,Russian hackergroup CozyBear vs. Norway,1.0,,,,eurepoc
+EUREPOC-992,2/7/2017,GBR,T-BN,Cyber,Disruption,Hackergroup linked to ISIS attacks NHS websites,1.0,,,,eurepoc
+EUREPOC-1076,3/1/2017,SWE,T-BA,Cyber,Data theft;Hijacking with Misuse,Chinese Ministry of State Security campaign,4.0,,,,eurepoc
+EUREPOC-1274,3/1/2017,LVA,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,"Operation Ghostwriter: a Belarusian/Russian APT UNC1151 with links to the secret services stole and leaked information of various targets in Germany, Lithuania, Latvia and Poland until 2021",4.0,,,,eurepoc
+EUREPOC-1003,3/11/2017,NLD,T-BN,Cyber,Disruption,Turkish hackers attack several Dutch websites,2.0,,,,eurepoc
+EUREPOC-1005,3/28/2017,NLD,T-BN,Cyber,Disruption;Ransomware,Ransomware found in the systems of the Tweede Kamer(NLD),1.0,,,,eurepoc
+EUREPOC-1011,4/1/2017,GBR,T-BN,Cyber,Data theft,Chinese hackers attack UK think tanks,1.0,,,,eurepoc
+EUREPOC-1529,4/1/2017,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Russian hacker Nikolaj Kozachek of the state-sponsored hacker group APT28 compromised two computers of the NATO Joint Air Power Competence Centre in Germany in April 2017,3.0,,,,eurepoc
+EUREPOC-1007,4/1/2017,GBR,T-BN,Cyber,Disruption,Unknown hacker attacks Britain First,1.0,,,,eurepoc
+EUREPOC-1017,5/1/2017,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Berserker Bear,3.0,,,,eurepoc
+EUREPOC-1016,5/1/2017,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,"North Korean State-Sponsored Hacking Group Lazarus Launched WannaCry Ransomware Attack Infecting Over 200,000 Computers in 150 Countries, Including Major Corporations and the UK National Health Service in May 2017",4.0,,,,eurepoc
+EUREPOC-1030,6/23/2017,GBR,T-BN,Cyber,Data theft,Iran hacks UK parliament.,2.0,,,,eurepoc
+EUREPOC-1038,8/1/2017,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Sandworm vs. GermanMedia - 2017,3.0,,,,eurepoc
+EUREPOC-1271,9/1/2017,NLD,T-BN,Cyber,Hijacking without Misuse,Russian state-sponsored hacked the internal network of Dutch police,1.0,,,,eurepoc
+EUREPOC-1052,9/27/2017,DNK,T-BA,Cyber,Disruption;Disruption,Aslan Neferler Tim,1.0,,,,eurepoc
+EUREPOC-1065,10/24/2017,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,BadRabbit - 2017,4.0,,,,eurepoc
+EUREPOC-1101,1/1/2018,RUS,T-BA,Cyber,Hijacking without Misuse,Yandex Hack FiveEyes,1.0,,,,eurepoc
+EUREPOC-1102,1/1/2018,BLR,T-BA,Cyber,Data theft;Hijacking with Misuse,MSS 2020 Indictment Case 2018,4.0,,,,eurepoc
+EUREPOC-1176,1/1/2018,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse,Chinese Ministry of State Security campaign,4.0,,,,eurepoc
+EUREPOC-1194,1/1/2018,NOR,T-BN,Cyber,Data theft;Hijacking with Misuse,Visma hack,3.0,,,,eurepoc
+EUREPOC-1193,1/1/2018,NOR,T-BN,Cyber,Data theft;Hijacking with Misuse,Norway government hack,3.0,,,,eurepoc
+EUREPOC-1185,1/1/2018,DEU,T-BA,Cyber,Hijacking without Misuse,"Pharmaceutical Company ""Bayer"" hack",1.0,,,,eurepoc
+EUREPOC-1092,1/1/2018,GBR,T-BN,Cyber,Data theft,Cobalt Dickens,1.0,,,,eurepoc
+EUREPOC-1277,1/1/2018,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Operation GhostShell,4.0,,,,eurepoc
+EUREPOC-1105,2/1/2018,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,The GorgonGroup,3.0,,,,eurepoc
+EUREPOC-1112,3/2/2018,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Operation Ghost Secret (Lazarus),3.0,,,,eurepoc
+EUREPOC-1114,4/1/2018,POL,T-BA,Cyber,Data theft;Hijacking with Misuse,Lazarus goes HakunaMATA,3.0,,,,eurepoc
+EUREPOC-1120,5/1/2018,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"Russian-based APT(?)Hades attacks targets in Ukraine, Europe and Russia",3.0,,,,eurepoc
+EUREPOC-1125,5/10/2018,RUS,T-BA,Cyber,Disruption,Anonymous defaces website of Russia’s Federal Agency for International Cooperation (Rossotrudnichestvo),1.0,,,,eurepoc
+EUREPOC-1126,5/13/2018,RUS,T-BA,Cyber,Disruption,Attack on Russian Central Election Commission,1.0,,,,eurepoc
+EUREPOC-1084,6/1/2018,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Saudi-Arabia hacks the phones of its critics,3.0,,,,eurepoc
+EUREPOC-1137,7/1/2018,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,TEMP. Periscope aka APT 40 aka Leviathan targeted UK-based engineering company,3.0,,,,eurepoc
+EUREPOC-1143,8/4/2018,GBR,T-BN,Cyber,Data theft,Tinder profile of RAF airwoman got hacked,1.0,,,,eurepoc
+EUREPOC-1147,9/1/2018,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Seedworm,3.0,,,,eurepoc
+EUREPOC-1162,11/1/2018,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,US Attack on Internet Reseach Internet Agency,4.0,,,,eurepoc
+EUREPOC-2022,11/1/2018,POL,T-BA,Cyber,Data theft;Hijacking with Misuse,"Mayor of the Polish city of Sopot, Jacek Karnowski, targeted by Pegasus spyware during 2018-2019 at alleged direction of Poland`s Central Anticorruption Bureau",3.0,,,,eurepoc
+EUREPOC-1164,11/30/2018,RUS,T-BA,Cyber,Data theft & Doxing,The Digital Revolution group hacks the Kvant Scientific Research Institute,2.0,,,,eurepoc
+EUREPOC-1171,12/23/2018,GBR,T-BN,Cyber,Data theft,IranRev. Guard vs. UKGovernment,1.0,,,,eurepoc
+EUREPOC-1281,1/1/2019,DEU,T-BA,Cyber,Hijacking without Misuse,Dark Caracal II,1.0,,,,eurepoc
+EUREPOC-1258,1/1/2019,NLD,T-BN,Cyber,Data theft;Hijacking with Misuse,Chinese MSS campaign,4.0,,,,eurepoc
+EUREPOC-1255,1/1/2019,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,CactusPete vs. Russia and Mongolia,3.0,,,,eurepoc
+EUREPOC-1219,1/1/2019,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Cloud Atlas 2018/19,3.0,,,,eurepoc
+EUREPOC-1211,1/1/2019,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Lazarus turns against Russia,3.0,,,,eurepoc
+EUREPOC-1819,4/1/2019,RUS,T-BA,Cyber,Data theft & Doxing,Russian hacktivist group Digital Revolution breached documents from a contractor for the Russian FSB in 2019 and leaked them in 2020,1.0,,,,eurepoc
+EUREPOC-1283,4/1/2019,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse,Belgian interior ministry hack,3.0,,,,eurepoc
+EUREPOC-1790,5/1/2019,RUS,T-BA,Cyber,Hijacking without Misuse,Cyber-espionage group Cloud Atlas gained acess to various sectors in Europe and Southeast Asia beginning in May 2019,1.0,,,,eurepoc
+EUREPOC-1220,7/1/2019,FRA,T-BN,Cyber,Data theft,Charming Kitten Election Interference,1.0,,,,eurepoc
+EUREPOC-1248,7/12/2019,GBR,T-BN,Cyber,Data theft & Doxing,Russia interference in Britains general election 2019,2.0,,,,eurepoc
+EUREPOC-1202,7/13/2019,RUS,T-BA,Cyber,Data theft & Doxing;Disruption,FSB data breach,2.0,,,,eurepoc
+EUREPOC-1285,8/1/2019,LTU,T-BA,Cyber,Data theft;Hijacking with Misuse,"APT FamousSparrow spied on hotels, but also government organizations and other targets worldwide since 2019",3.0,,,,eurepoc
+EUREPOC-1286,8/1/2019,GBR,T-BN,Cyber,Hijacking without Misuse,Exim Mail Transfer Agent - May 2020,1.0,,,,eurepoc
+EUREPOC-1254,9/1/2019,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Russian APT29 targeted entities worldwide during the supply-chain cyber espionage campaign Solarwinds starting in 2019,4.0,,,,eurepoc
+EUREPOC-1259,10/1/2019,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,KISMET,3.0,,,,eurepoc
+EUREPOC-1231,11/1/2019,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Fake Interview,3.0,,,,eurepoc
+EUREPOC-1309,1/1/2020,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Chinese Malware against Russian Goverment - 2020,3.0,,,,eurepoc
+EUREPOC-1307,1/1/2020,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Wellmess/WellMail - 2020,3.0,,,,eurepoc
+EUREPOC-1314,1/1/2020,DEU,T-BA,Cyber,Hijacking without Misuse,TinyTurla,1.0,,,,eurepoc
+EUREPOC-1289,1/1/2020,RUS,T-BA,Cyber,Disruption,GCHQ disrupts russian anti-vaccine propaganda,1.0,,,,eurepoc
+EUREPOC-1302,1/1/2020,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Foreign hack on Russian federal executive,4.0,,,,eurepoc
+EUREPOC-1313,1/1/2020,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Phishing campaign against EMEA and APAC governments,3.0,,,,eurepoc
+EUREPOC-1871,2/8/2020,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown attackers disrupted the network of the British Redcar and Cleveland Borough in a ransomware attack on 8 February 2020,4.0,,,,eurepoc
+EUREPOC-2535,5/1/2020,POL,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Hacker group 'CosmicBeetle' gained access to networks of various targets in different countries and deployed Scarab ransomware beginning in May 2020,4.0,,,,eurepoc
+EUREPOC-2554,6/4/2020,DNK,T-BA,Cyber,Data theft;Hijacking with Misuse,Chinese state-sponsored hacking group GREF accessed backup data of unspecified Android users and exfiltrated unspecified data through malicious FlyGram app beginning in June 2020,3.0,,,,eurepoc
+EUREPOC-1890,9/1/2020,NLD,T-BN,Cyber,Data theft;Hijacking with Misuse,Dutch law enforcement agencies gained access to and disrupted the encrypted messaging platform Exclu starting both in 2020 and 2022 ,4.0,,,,eurepoc
+EUREPOC-1493,10/1/2020,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,"Ten Iranians and two Iranian companies engaged in a scheme to gain unauthorized access to the computer systems of hundreds of victims in the United States, the United Kingdom, Israel, Iran, and elsewhere, causing damage and losses to the victims since October 2020",3.0,,,,eurepoc
+EUREPOC-1311,11/1/2020,LTU,T-BA,Cyber,Data theft & Doxing,Emails from Lithuanian Ministry for sale,2.0,,,,eurepoc
+EUREPOC-1546,1/1/2021,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Emails involving Labour Party councillors in Croydon and journalist Steven Downes hacked in early 2021,4.0,,,,eurepoc
+EUREPOC-1331,1/1/2021,GBR,T-BN,Cyber,Data theft,"Conflict, Security and Stabilisation Fund (CSSF)",2.0,,,,eurepoc
+EUREPOC-2559,1/1/2021,DEU,T-BA,Cyber,Hijacking without Misuse,Chinese hacking group APT15 targeted German Federal Agency for Cartography and Geodesy in 2021,1.0,,,,eurepoc
+EUREPOC-1334,1/1/2021,DEU,T-BA,Cyber,Hijacking without Misuse,Microsoft Exchange Hack: Germany,1.0,,,,eurepoc
+EUREPOC-2074,1/1/2021,LTU,T-BA,Cyber,Hijacking without Misuse,Russia-linked hacker group Winter Vivern carried out cyber espionage campaigns against government and private-sector targets in Europe and India beginning in 2021,1.0,,,,eurepoc
+EUREPOC-3423,1/1/2021,BEL,T-BN,Cyber,Hijacking without Misuse,Chinese threat actor APT31 suspected of targeting Belgian MPs in 2021 by compromising their email systems,1.0,,,,eurepoc
+EUREPOC-1351,1/1/2021,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Operation SpoofedScholars,3.0,,,,eurepoc
+EUREPOC-1354,1/1/2021,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,APT31 targeting French organizations,4.0,,,,eurepoc
+EUREPOC-1359,1/1/2021,BLR,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Belarusian Cyber Partisans: Data hacked and leaked - 2021,4.0,,,,eurepoc
+EUREPOC-1683,1/1/2021,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,TA428 used Windows malware to target Eastern European governments and entities and departments in Afghanistan since 2021,3.0,,,,eurepoc
+EUREPOC-3184,1/1/2021,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,"UK, US and other law enforcement agencies infiltrated LockBit ransomware group as early as 2021 eventually seizing public websites and servers in 2024",6.0,,,,eurepoc
+EUREPOC-1414,2/1/2021,FIN,T-BA,Cyber,Data theft;Hijacking with Misuse,ColunmTK (Supply Chain),3.0,,,,eurepoc
+EUREPOC-1374,3/1/2021,LTU,T-BA,Cyber,Data theft;Hijacking with Misuse,ChamelGang,3.0,,,,eurepoc
+EUREPOC-1827,3/1/2021,DEU,T-BA,Cyber,Hijacking without Misuse,APT41 gains access to the systems of a German company from the financial sector in March 2021 by exploiting ProxyLogon,1.0,,,,eurepoc
+EUREPOC-1407,3/1/2021,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,UK Ministry of Defence training academy,3.0,,,,eurepoc
+EUREPOC-1958,3/1/2021,NLD,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,Three hackers target a variety of Dutch and international organizations with ransomware attacks since March 2021,3.0,,,,eurepoc
+EUREPOC-1332,3/1/2021,NOR,T-BN,Cyber,Hijacking without Misuse,Microsoft Exchange Hack: European Banking Authority (EBA) and Norwegian Parliament,1.0,,,,eurepoc
+EUREPOC-1333,3/10/2021,NOR,T-BN,Cyber,Data theft;Hijacking with Misuse,Microsoft Exchange Hack: Norwegian Parliament,3.0,,,,eurepoc
+EUREPOC-1336,3/17/2021,POL,T-BA,Cyber,Disruption,Russian disinformation: Nuclear Waste Spill,1.0,,,,eurepoc
+EUREPOC-3575,5/1/2021,FRA,T-BN,Cyber,Hijacking with Misuse,"Russia-linked APT Nobelium targeted French diplomatic entities as part of ""Diplomatic Orbiter"" campaign since 2021",2.0,,,,eurepoc
+EUREPOC-1382,5/1/2021,LVA,T-BA,Cyber,Hijacking without Misuse,DeathNote cluster,1.0,,,,eurepoc
+EUREPOC-1834,6/1/2021,BEL,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,Dark Pink APT targeted state and corporate organizations in the Asia-Pacific and Europe since mid-2021,3.0,,,,eurepoc
+EUREPOC-1782,7/1/2021,RUS,T-BA,Cyber,Hijacking without Misuse,Chinese threat actor Twisted Panda targets Russian Defense Data with backdoor SPINNER since July 2021,1.0,,,,eurepoc
+EUREPOC-1360,7/1/2021,RUS,T-BA,Cyber,Hijacking without Misuse,Konni RAT malware vs. Russia,1.0,,,,eurepoc
+EUREPOC-1371,8/1/2021,DEU,T-BA,Cyber,Disruption,DDoS attack German election commission,1.0,,,,eurepoc
+EUREPOC-2481,8/1/2021,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Chinese state-affiliated actors gained access to UK Electoral Commission and personal election data between 2021 and 2022,3.0,,,,eurepoc
+EUREPOC-1408,8/1/2021,RUS,T-BA,Cyber,Hijacking without Misuse,“KONNI” Targets the Russian Diplomatic Sector,1.0,,,,eurepoc
+EUREPOC-1361,8/10/2021,FRA,T-BN,Cyber,Data theft,French government visa website cyberattack,1.0,,,,eurepoc
+EUREPOC-1366,9/2/2021,RUS,T-BA,Cyber,Disruption,Bitcoin Scam,1.0,,,,eurepoc
+EUREPOC-1553,10/1/2021,NLD,T-BN,Cyber,Hijacking with Misuse,North Korean state-sponsored hacker group Lazarus gained access to the corporate network of an aerospace company in the Netherlands in October 2021,2.0,,,,eurepoc
+EUREPOC-1384,11/1/2021,BLR,T-BA,Cyber,Data theft & Doxing,Border crossings database hack - 2021,2.0,,,,eurepoc
+EUREPOC-1391,11/1/2021,POL,T-BA,Cyber,Hijacking with Misuse,BlueNoroff hackers steal crypto using fake MetaMask extension,2.0,,,,eurepoc
+EUREPOC-1555,11/24/2021,GBR,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Russian hackers attacked Gloucester City Council's website using malware in December 2021,5.0,,,,eurepoc
+EUREPOC-1406,12/16/2021,BEL,T-BN,Cyber,Disruption,Log4j Belgian Defence Ministry,1.0,,,,eurepoc
+EUREPOC-2033,1/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,"Russia`s Rostelecom's Information and Communications Design Company ""PJSC Giprosvyaz"" was targeted in hack-and-leak operation by Main Intelligence Directorate of the Ministry of Defense of Ukraine (GURMO) ",3.0,,,,eurepoc
+EUREPOC-1615,1/1/2022,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,National Republican Army (NRA) steals data from Russian government contractors and disrupts government websites,4.0,,,,eurepoc
+EUREPOC-3976,1/1/2022,DEU,T-BA,Cyber,Hijacking with Misuse,The Hacking Group TA866 (Also Known as Asylum Ambuscade) Gained Access to the Networks of Private and Public Targets in Various Countries Beginning in 2022,1.0,,,,eurepoc
+EUREPOC-1543,1/1/2022,RUS,T-BA,Cyber,Data theft;Ransomware,Russian hacker group National Republican Army (NRA) attacked Russian software developer Unisoftware with ransomware and stole information,0.0,,,,eurepoc
+EUREPOC-1639,1/1/2022,GBR,T-BN,Cyber,Data theft,Russian spies are suspected of hacking into the personal phone of former british prime minister Liz Truss,4.0,,,,eurepoc
+EUREPOC-1981,1/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,The Russian Beloyarsk Nuclear Power Plant was targeted by the Main Intelligence Department of the Ministry of Defense of Ukraine (GURMO) in 2022 with a hack-and-leak operation,3.0,,,,eurepoc
+EUREPOC-2027,1/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Russian VTB bank targeted with a hack-and-leak operation by Main Intelligence Directorate of the Ministry of Defense of Ukraine (GURMO),3.0,,,,eurepoc
+EUREPOC-2028,1/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Russia`s Joint Institute for Nuclear Research (JINR) was targeted in hack-and-leak operation by Main Intelligence Directorate of the Ministry of Defense of Ukraine (GURMO),3.0,,,,eurepoc
+EUREPOC-2357,1/1/2022,BEL,T-BN,Cyber,Hijacking without Misuse,Unknown actors infected mobile phones of Belgian police officers and judges with spyware since at least 2022,1.0,,,,eurepoc
+EUREPOC-2031,1/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,"Russian oil concern Gazprom was targeted in hack-and-leak operation by Main Intelligence Directorate of the Ministry of Defense of Ukraine, as potential preparatory act for purported cyber sabotage operation on April 1, 2022",3.0,,,,eurepoc
+EUREPOC-2878,1/1/2022,POL,T-BA,Cyber,Disruption;Hijacking with Misuse,Polish train manufacturer Newag SA suspected of installing programming errors in its own trains since 2022,6.0,,,,eurepoc
+EUREPOC-3124,1/1/2022,NLD,T-BN,Cyber,Data theft;Hijacking with Misuse,"Chinese state-sponsored threat actor infiltrated 20,000 FortiGate appliances and infiltrated network of Dutch Ministry of Defence, stealing user data in 2022-2023",3.0,,,,eurepoc
+EUREPOC-1653,1/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Ukrainian IT Army targeted the Central Bank of Russia in November 2022 with hack-and-leak operation,3.0,,,,eurepoc
+EUREPOC-3708,1/1/2022,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"Chinese state-affiliated APT Earth Baku targeted public and private organizations in Italy, Germany, UAE, Qatar and Thailand with data theft since late 2022",3.0,,,,eurepoc
+EUREPOC-3276,1/1/2022,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Chinese APT Earth Krahang breached 70 organizations in 23 countries since at least 2022,3.0,,,,eurepoc
+EUREPOC-1676,1/1/2022,DEU,T-BA,Cyber,Hijacking without Misuse,Lazarus APT Attacks European and Latin American Organizations using DTrack backdoor in 2022,1.0,,,,eurepoc
+EUREPOC-2421,1/1/2022,GBR,T-BN,Cyber,Hijacking with Misuse;Hijacking with Misuse,Unnamed Cyber Criminals Exploited Flaw in Revolut's Payment Systems Resulting in $20 Million Theft in Early 2022,2.0,,,,eurepoc
+EUREPOC-2029,1/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Russian JSC BIFIT was targeted in hack-and-leak operation by Main Intelligence Directorate of the Ministry of Defense of Ukraine (GURMO),3.0,,,,eurepoc
+EUREPOC-1864,1/1/2022,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Iran-based TA453 targeted a variety of targets in the UK and other regions with spearphishing campaign,3.0,,,,eurepoc
+EUREPOC-1733,1/1/2022,RUS,T-BA,Cyber,Hijacking without Misuse,"Chinese APT Curious Gorge compromised various targets in Ukraine, Russia and Central Asia since 2022",1.0,,,,eurepoc
+EUREPOC-1583,2/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous hacked and leaked the database of the Russian Ministry of Defense in February 2022,1.0,,,,eurepoc
+EUREPOC-1454,2/1/2022,FRA,T-BN,Cyber,Data theft & Doxing,France`s Ministry of Justice targeted by LockBit 2.0 in February 2022,1.0,,,,eurepoc
+EUREPOC-2260,2/1/2022,RUS,T-BA,Cyber,Disruption,Russian IT worker Yevgeny Kotikov disrupted website of Russian Ministry of Defense and the President in February 2022,1.0,,,,eurepoc
+EUREPOC-1439,2/1/2022,RUS,T-BA,Cyber,Data theft;Disruption,China hacks Ukraine in Run-Up To Invasion - 2022,6.0,,,,eurepoc
+EUREPOC-1648,2/1/2022,BLR,T-BA,Cyber,Disruption;Hijacking with Misuse,Hacktivist group Belarusian Cyber-Partisans disrupted the Belarusian railway network in February 2022,3.0,,,,eurepoc
+EUREPOC-1432,2/1/2022,DEU,T-BA,Cyber,Disruption;Hijacking without Misuse,Hackers Target German Branch of Russian Oil Giant Rosneft,2.0,,,,eurepoc
+EUREPOC-2041,2/17/2022,NLD,T-BN,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,Qilin ransomware group targeted elderly care facility in the Netherlands on 17 February 2022,6.0,,,,eurepoc
+EUREPOC-1571,2/23/2022,LTU,T-BA,Cyber,Disruption;Hijacking without Misuse,"Several hours before the Russian invasion in February 2022, IRIDIUM attacked more than a dozen organizations in Ukraine using FoxBlade malware",4.0,,,,eurepoc
+EUREPOC-1514,2/24/2022,POL,T-BA,Cyber,Disruption;Hijacking with Misuse,Viasat Hack: Russian Military Intelligence disrupted Ukrainian satellite broadband services in February 2022,4.0,,,,eurepoc
+EUREPOC-2356,2/26/2022,RUS,T-BA,Cyber,Hijacking with Misuse,Hacktivist group Anonymous gained access to the Selyatino Agrohub near Moscow on 26 February 2022,2.0,,,,eurepoc
+EUREPOC-1426,2/27/2022,RUS,T-BA,Cyber,Disruption,The IT Army of Ukraine targeted Russian entities from the finance sector with DDoS attacks at the end of February 2022,1.0,,,,eurepoc
+EUREPOC-1520,2/27/2022,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Anonymous disrupted Russian TV networks broadcast in February and March 2022,4.0,,,,eurepoc
+EUREPOC-1440,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targeted Russian Orthodox Church with hack-and-leak operation in March / April 2022,1.0,,,,eurepoc
+EUREPOC-1438,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,The hacktivist collective Anonymous targeted the Russian companies MashOil and FID Group with hack-and-leak operation in March 2022,1.0,,,,eurepoc
+EUREPOC-1659,3/1/2022,POL,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Russian state-sponsored hacking group IRIDIUM used new Prestige ransomware to attack transport and logistics companies in Ukraine and Poland beginning in March 2022,4.0,,,,eurepoc
+EUREPOC-1435,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targets Russian oil company Transneft in Hack-and-Leak Operation in March 2022,1.0,,,,eurepoc
+EUREPOC-1441,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targets Russian military personnel stationed in Bucha after massacre in April 2022 Military Unit Bucha Massacre,1.0,,,,eurepoc
+EUREPOC-1519,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Disruption,Anonymous-linked group v0g3lSec targeted Russian space agency Roscosmos in hack-and-leak operation and defaced the Space Research Institute in March 2022,2.0,,,,eurepoc
+EUREPOC-1823,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous-linked group AgainstTheWest hacks Russian energy company Gazprom and leaks its database in March 2022,1.0,,,,eurepoc
+EUREPOC-1431,3/1/2022,RUS,T-BA,Cyber,Data theft,Anonymous hacked Russian security cameras and shared the live feed online in March 2022,1.0,,,,eurepoc
+EUREPOC-1791,3/1/2022,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Cyber-espionage group Cloud Atlas gained acess to various sectors across countries in Eastern Europe beginning in March 2022,3.0,,,,eurepoc
+EUREPOC-1523,3/1/2022,RUS,T-BA,Cyber,Hijacking with Misuse,"Anonymous-affiliated group GhostSec hacked Russian printers for InfoOp to defend Ukraine on March 20, 2022",2.0,,,,eurepoc
+EUREPOC-1533,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous-linked group NB65 targeted Russian firms with hack-and-leak operation in March / April 2022,1.0,,,,eurepoc
+EUREPOC-2006,3/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,Anonymous-linked group NB65 targeted various Russian entities with modified Conti Ransomware in order to hack-and-leak their data in March 2022,5.0,,,,eurepoc
+EUREPOC-1429,3/3/2022,RUS,T-BA,Cyber,Disruption,"Hacktivist group v0g3lSec defaced the Russian Space Research Institute website on March 3, 2022",1.0,,,,eurepoc
+EUREPOC-1570,3/7/2022,NOR,T-BN,Cyber,Disruption,Unknown actors used JavaScript-code BrownFlood to target mainly Ukrainian websites with DDoS since March 2022,1.0,,,,eurepoc
+EUREPOC-1650,3/8/2022,RUS,T-BA,Cyber,Hijacking with Misuse,The websites of several Russian ministries and agencies were defaced with reference to the Russian-Ukrainian war on March 8th 2022,2.0,,,,eurepoc
+EUREPOC-1651,3/11/2022,RUS,T-BA,Cyber,Disruption,The IT Army of Ukraine disrupted the website of Russian defense company Rostec on March 11th 2022,1.0,,,,eurepoc
+EUREPOC-1980,3/15/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Anonymous targets Russian nuclear energy operator Rosatom and its subsidiaries in Hack-and-Leak Operation in mid-march 2022,3.0,,,,eurepoc
+EUREPOC-1679,3/15/2022,RUS,T-BA,Cyber,Data theft & Doxing,Pro-Ukraine hacktivist group AnonGhost targeted the russian Global Navigation Satellite System (GLONASS) and leaked information about it beginning on March 15th 2022,1.0,,,,eurepoc
+EUREPOC-1657,3/16/2022,RUS,T-BA,Cyber,Hijacking with Misuse,The websites of several Russian arbitration courts defaced on March 16th 2022,2.0,,,,eurepoc
+EUREPOC-1436,3/21/2022,FRA,T-BN,Cyber,Disruption,"Anonymous targets Western Companies (Decathlon, Auchan, Leroy Merlin) with DDoS attacks in late March 2022",1.0,,,,eurepoc
+EUREPOC-1437,3/24/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targets the Central Bank of Russia in March 2022 with Hack-and-Leak-Operation,1.0,,,,eurepoc
+EUREPOC-1984,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,The IT Army of Ukraine targeted the Russian company Aerogas in hack-and-leak operation in April 2022,3.0,,,,eurepoc
+EUREPOC-1986,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,The IT Army of Ukraine targeted the Russian company Petrofort in hack-and-leak operation in April 2022,3.0,,,,eurepoc
+EUREPOC-1987,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,The IT Army of Ukraine hacked Russian Rossgram with fake app and leaked data of users in April 2022,3.0,,,,eurepoc
+EUREPOC-1983,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,The IT Army of Ukraine targeted the Russian company Forest with hack-and-leak operation in April 2022,3.0,,,,eurepoc
+EUREPOC-2013,4/1/2022,RUS,T-BA,Cyber,Hijacking without Misuse,"Anonymous-linked group GhostSec hacked Russian metro safety systems provider Metrospetstekhnika in April, 2022",1.0,,,,eurepoc
+EUREPOC-1443,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targets Russian companies with hack-and-leak operation in April 2022,1.0,,,,eurepoc
+EUREPOC-2016,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Anonymous-linked group NB65 targeted Russian power construction/engineering company Elektrocentromontazh with hack-and-leak operation in April 2022,3.0,,,,eurepoc
+EUREPOC-2015,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,Anonymous-linked group NB65 targeted Russian Petersburg Social Commercial Bank with modified Conti ransomware in April 2022,5.0,,,,eurepoc
+EUREPOC-1446,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,"Anonymous targets Russian oil companies Gazprom Linde, Gazregion, and Technotec in April 2022 with hack-and-leak campaign",1.0,,,,eurepoc
+EUREPOC-1445,4/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targeted Russias Ministry of Culture and municipal entities with hack-and-leak operation in April 2022,1.0,,,,eurepoc
+EUREPOC-1993,4/1/2022,ISL,T-GI,Cyber,Disruption,Icelandic websites have been targeted in politically motivated DDoS attack in April 2022,1.0,,,,eurepoc
+EUREPOC-2030,4/1/2022,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Russian oil depot in Belgorod allegedly target of offensive cyber-sabotage operation by Main Intelligence Directorate of the Ministry of Defense of Ukraine (GURMO) on 1 April 2022,6.0,,,,eurepoc
+EUREPOC-1444,4/8/2022,FIN,T-BA,Cyber,Disruption,DDoS Attack on Finnish government during speech of Zelenskyy,1.0,,,,eurepoc
+EUREPOC-1995,4/18/2022,EST,T-BA,Cyber,Disruption,"Estonian state websites have been hit by DDoS attacks from April 18. - 21, 2022",1.0,,,,eurepoc
+EUREPOC-1979,4/21/2022,RUS,T-BA,Cyber,Disruption,The IT Army of Ukraine targeted the Russian software company 1C in DDoS attack in April 2022,1.0,,,,eurepoc
+EUREPOC-2085,4/28/2022,RUS,T-BA,Cyber,Hijacking without Misuse,"New APT group Bad Magic used PowerMagic backdoor to gain access to organizations in Donesk, Lugansk and Crimea regions beginning in 2022",1.0,,,,eurepoc
+EUREPOC-2236,5/1/2022,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Suspected state-directed hacking group stole a large amount of email communication from German IT companies Adesso and Init since May 2022,3.0,,,,eurepoc
+EUREPOC-1642,5/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targeted the Achinsk city government with hack-and-leak operation in May 2022,1.0,,,,eurepoc
+EUREPOC-1822,5/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous declares war on the pro-Russian hacker group Killnet and leaks their user database in May 2022,1.0,,,,eurepoc
+EUREPOC-1641,5/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targeted the Polar Department of the Russian Federal Research Institute of Fisheries and Oceanography with a hack-and-leak operation in May 2022,1.0,,,,eurepoc
+EUREPOC-1640,5/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,"Anonymous hacked and leaked 77,500 emails from the Russian Port and Railway Projects Service of JSC UMMC in May 2022",1.0,,,,eurepoc
+EUREPOC-2478,5/1/2022,RUS,T-BA,Cyber,Hijacking without Misuse,North Korean threat actors compromised computer networks of Russian missile engeneering firm NPO Mashinostroyeniya in May 2022,1.0,,,,eurepoc
+EUREPOC-1599,5/1/2022,DEU,T-BA,Cyber,Disruption,Pro-Russian group Killnet targets German authorities and ministries with DDoS attacks in early May,1.0,,,,eurepoc
+EUREPOC-1988,5/1/2022,RUS,T-BA,Cyber,Disruption,Several Russian Airlines have been targeted with DDoS attacks in May 2022,1.0,,,,eurepoc
+EUREPOC-1609,5/1/2022,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Anonymous-linked group CaucasNet claims a hack of patrol robots of the Russian company SMP Robotics in May 2022,4.0,,,,eurepoc
+EUREPOC-1982,5/2/2022,RUS,T-BA,Cyber,Disruption,The IT Army of Ukraine targeted Russias state portal EGAIS with DDoS attack in May 2022,0.0,,,,eurepoc
+EUREPOC-1594,5/3/2022,RUS,T-BA,Cyber,Disruption,Anonymous -linked group v0g3lSec defaces a Russian drug dealing website on the dark web in May 2022,1.0,,,,eurepoc
+EUREPOC-1996,5/9/2022,EST,T-BA,Cyber,Disruption,"Estonian Ministry of Foreign Affairs was hit by DDoS attack on May 9, 2022",1.0,,,,eurepoc
+EUREPOC-1604,5/9/2022,RUS,T-BA,Cyber,Disruption,"Anonymous claims to have hacked RuTube on Russian Victory Day, May 9, 2022",2.0,,,,eurepoc
+EUREPOC-1785,5/13/2022,RUS,T-BA,Cyber,Disruption,Anonymous defaced the Russian locomotive manufacturing website in May 2022,1.0,,,,eurepoc
+EUREPOC-1646,5/14/2022,RUS,T-BA,Cyber,Disruption,Anonymous defaces Russian psychological and consulting website in May 2022,1.0,,,,eurepoc
+EUREPOC-1427,5/29/2022,BLR,T-BA,Cyber,Disruption,Anonymous-linked hacker group Spid3r targeted Belarusian state websites with DDoS attacks  on,2.0,,,,eurepoc
+EUREPOC-2067,6/1/2022,BLR,T-BA,Cyber,Data theft;Hijacking with Misuse,YoroTrooper targeted European countries and organizations in several cyber espionage campaigns since June 2022,3.0,,,,eurepoc
+EUREPOC-2513,6/1/2022,GBR,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,'Play' ransomware group comromised Managed Service Providers to gain access to targets from various sectors since June 2022,5.0,,,,eurepoc
+EUREPOC-1946,6/1/2022,LTU,T-BA,Cyber,Disruption,Pro-Russian groups Killnet and NoName057(16) targeted Lithuanian company and government websites in June 2022,2.0,,,,eurepoc
+EUREPOC-2445,6/1/2022,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Chinese cyber-crime group 'Space Pirates' targeted Russian and Serbian public and private entities from June 2022 until July 2023,3.0,,,,eurepoc
+EUREPOC-1945,6/7/2022,EST,T-BA,Cyber,Disruption,Pro-Russian hacktivists NoName057(16) targeted the Estonian Central Bank with DDoS attack in June 2022,1.0,,,,eurepoc
+EUREPOC-1663,6/17/2022,RUS,T-BA,Cyber,Disruption,Ukrainian IT Army disrupts St. Petersburg Economic Forum with DDoS attack in June 2022,1.0,,,,eurepoc
+EUREPOC-1704,6/29/2022,NOR,T-BN,Cyber,Data theft & Doxing;Disruption,Pro-Russian hacktivist group Killnet targets Norway entities with DDoS Attack at the end of June 2022,2.0,,,,eurepoc
+EUREPOC-2040,7/1/2022,RUS,T-BA,Cyber,Data theft;Hijacking without Misuse,Pakistani state-sponsored hacking group Transparent Tribe gained access to the Android mobile phones of 150 targeted people and stole information using the CapraRAT backdoor beginning in July 2022,3.0,,,,eurepoc
+EUREPOC-2555,7/7/2022,DNK,T-BA,Cyber,Data theft;Hijacking with Misuse,Chinese state-sponsored hacking group GREF spied on unspecified Android users using malicious Signal plus Messenger app beginning in June 2022,3.0,,,,eurepoc
+EUREPOC-1950,7/7/2022,POL,T-BA,Cyber,Disruption,Pro-Russian hacktivists NoName057(16) targeted Poland's Ministry of Defence with DDoS attack on 7 July 2022,1.0,,,,eurepoc
+EUREPOC-1952,7/8/2022,LTU,T-BA,Cyber,Disruption,Pro-Russian group Killnet claimed DDoS attack against state-controlled energy holding company Ignitis grupė from Lithuania on 8 July 2022,1.0,,,,eurepoc
+EUREPOC-1953,7/11/2022,LTU,T-BA,Cyber,Disruption,Pro-Russian hacktivists NoName057(16) targeted a property bank in Lithuania with DDoS on 11 July 2022,1.0,,,,eurepoc
+EUREPOC-1703,8/1/2022,EST,T-BA,Cyber,Disruption,Pro-Russian group Killnet targets Estonian entities in DDoS attack in August 2022,0.0,,,,eurepoc
+EUREPOC-1738,8/2/2022,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Pro-Ukrainian Team OneFist attacks Novosibirsk transportation system in Operation Yellow Submarine in September 2022,4.0,,,,eurepoc
+EUREPOC-1690,8/11/2022,LVA,T-BA,Cyber,Disruption,Pro-Russian group Killnet targets Latvia's parliament in DDoS attack in August 2022,0.0,,,,eurepoc
+EUREPOC-1797,8/29/2022,RUS,T-BA,Cyber,Disruption,Anonymous and IT Army of Ukraine target Russian Banks in September 2022,2.0,,,,eurepoc
+EUREPOC-1740,8/29/2022,RUS,T-BA,Cyber,Disruption,"Pro Ukrainian hacktivist Team OneFist attacks Russian Rostelecom in Operation Sidewinder, starting August 29, 2022",2.0,,,,eurepoc
+EUREPOC-1732,9/1/2022,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown hackers destroyed data in networks of Russian city halls and courts using new malware CryWiper in the fall of 2022,3.0,,,,eurepoc
+EUREPOC-1858,9/1/2022,RUS,T-BA,Cyber,Hijacking without Misuse,Hacker group Kasablanka targeted various Russian state institutions from September to December 2022,2.0,,,,eurepoc
+EUREPOC-1631,9/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targeted the Russian Ministry of Defense in a hack-and-leak operation including mobilization data in September 2022,1.0,,,,eurepoc
+EUREPOC-1508,9/1/2022,RUS,T-BA,Cyber,Data theft & Doxing,Anonymous targeted the Russian Ministry of Defense in a hack-and-leak operation in April 2022,1.0,,,,eurepoc
+EUREPOC-1781,9/9/2022,RUS,T-BA,Cyber,Disruption,"Pro-Ukrainian hacktivists ""hdr0"" claim hack of Russian TV Channel One in Crimea TV to air Pro-Ukrainian Propaganda on September 9, 2022",1.0,,,,eurepoc
+EUREPOC-1943,9/11/2022,RUS,T-BA,Cyber,Disruption,"Pro-Ukrainian hacktivists ""hdr0"" hacked Russian TV broadcasts on 11 September 2022",1.0,,,,eurepoc
+EUREPOC-1804,9/19/2022,RUS,T-BA,Cyber,Data theft;Disruption,Ukrainian IT Army hacked the website of Russian mercenary Wagner group and claimed to have stolen data in September 2022,2.0,,,,eurepoc
+EUREPOC-2579,10/1/2022,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Tools of cybercriminal group 'W3LL' leveraged to compromise corporate Microsoft 365 accounts in phishing operation beginning In October 2022,3.0,,,,eurepoc
+EUREPOC-1917,10/1/2022,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,New threat actor TA866 targeted US and German organizations since October 2022 with WasabiSeed and Screenshotter toolsets,3.0,,,,eurepoc
+EUREPOC-2519,10/1/2022,DEU,T-BA,Cyber,Hijacking without Misuse,Iranian state-sponsored hacking group 'Charming Kitten' gained access to emails of Iranian expat Dr. Mansour Sohrabi beginning in October 2022,1.0,,,,eurepoc
+EUREPOC-1680,10/1/2022,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,The hacktivists group Belarusian Cyber-Partisans disrupted the computer systems of and stole information from the Russian General Radio Frequency Center (GRFC) in 2022,5.0,,,,eurepoc
+EUREPOC-1581,10/7/2022,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Ukrainian IT Army defaced the website of the Collective Security Treaty Organisation (CSTO) on 7 October 2022,3.0,,,,eurepoc
+EUREPOC-2353,10/10/2022,DNK,T-BA,Cyber,Data theft;Hijacking with Misuse,Suspected Chinese threat actor UNC4841 exploited zero-day vulnerability in Barracuda Email Security Gateway to conduct espionage against victim organisations in at least 16 countries since 10 October 2022,3.0,,,,eurepoc
+EUREPOC-2590,11/1/2022,DEU,T-BA,Cyber,Hijacking without Misuse,North Korean state-sponsored APT groups 'Ruby Sleet' and 'Diamond Sleet' compromised two arms manufacturers in Germany and Israel beginning in November 2022,1.0,,,,eurepoc
+EUREPOC-1818,11/7/2022,RUS,T-BA,Cyber,Disruption,Ukrainian IT Army disrupted Alfa Bank and Raiffeisenbank in Russia in November 2022,0.0,,,,eurepoc
+EUREPOC-1893,11/15/2022,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown hackers crippled the IT systems of German pipeline and plant manufacturer Friedrich Vorwerk in a ransomware attack in mid-November 2022,4.0,,,,eurepoc
+EUREPOC-1688,11/22/2022,GBR,T-BN,Cyber,Disruption,Pro-Russian hacktivist group Killnet disrupted the website of Prince William on 22 November 2022,1.0,,,,eurepoc
+EUREPOC-1789,11/30/2022,NLD,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,A suspected individual hacker published the membership database of the Dutch party Forum for Democracy on 30 November 2022,3.0,,,,eurepoc
+EUREPOC-1911,12/1/2022,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown actors deployed GootLoader malware against the healthcare as well as the financial sector in English-speaking countries in December 2022,3.0,,,,eurepoc
+EUREPOC-2787,12/1/2022,NOR,T-BN,Cyber,Hijacking with Misuse,Unknown actors spread XorDDoS Trojan to build botnet spanning 21 countries beginning December 2022,2.0,,,,eurepoc
+EUREPOC-1753,12/1/2022,RUS,T-BA,Cyber,Disruption,IT Army of Ukraine disrupted the network of Russian VTB Bank in December 2022,3.0,,,,eurepoc
+EUREPOC-2076,12/1/2022,DEU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Unknown actors compromised networks across various industry sectors and several countries using Trigona ransomware beginning in December 2022,5.0,,,,eurepoc
+EUREPOC-2017,12/1/2022,DEU,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,German University of Applied Sciences Hamburg (HAW Hamburg) was attacked by Vice Society ransomware group in late December 2022,5.0,,,,eurepoc
+EUREPOC-1735,12/3/2022,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,The Centre of Versailles hospital complex near Paris was hit by a ransomware attack on 3 December 2022,4.0,,,,eurepoc
+EUREPOC-1813,12/5/2022,BEL,T-BN,Cyber,Data theft;Ransomware,Hacker group PLAY carried out a ransomware attack on the Belgian city of Antwerp on 6 December 2022,1.0,,,,eurepoc
+EUREPOC-1788,12/8/2022,DNK,T-BA,Cyber,Disruption,The Danish Ministry of Defence was hit by a DDoS attack on 8 December 2022,1.0,,,,eurepoc
+EUREPOC-1825,12/29/2022,DEU,T-BA,Cyber,Hijacking without Misuse,Suspected cyberattack against the public administration and utilities of the German city of Potsdam December 2022,1.0,,,,eurepoc
+EUREPOC-2725,1/1/2023,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Pro-Ukrainian hacker groups KibOrg and NLB collaborated with Ukrainian security services (SBU) in compromise of Russian private bank Alfa,3.0,,,,eurepoc
+EUREPOC-3938,1/1/2023,POL,T-BA,Cyber,Hijacking without Misuse,Russia-linked threat actor RomCom targeted Ukrainian government agencies and Polish entities since late 2023,1.0,,,,eurepoc
+EUREPOC-2816,1/1/2023,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Ukrainian hacktivist group Cyber Resistance gained access to email account of former air force officer Maxim Okss containing sensitive data on arms deliveries to Russia,4.0,,,,eurepoc
+EUREPOC-2034,1/1/2023,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,IT Army of Ukraine targeted Russian energy concern Gazprom in hack-and-leak operation in January 2023,3.0,,,,eurepoc
+EUREPOC-2841,1/1/2023,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Ukraine's military intelligence service compromised and published data from Russia's Federal Air Transport Agency Rosaviatsia in 2023,4.0,,,,eurepoc
+EUREPOC-2898,1/1/2023,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,Ukrainian Defence Intelligence compromised Russian Federal Taxation Service and wiped tax data in December 2023,9.0,,,,eurepoc
+EUREPOC-2986,1/1/2023,NLD,T-BN,Cyber,Data theft;Hijacking with Misuse,Turkey-aligned Sea Turtle APT targeted Dutch companies in IT service and telecommunication sector in 2023,4.0,,,,eurepoc
+EUREPOC-2591,1/1/2023,FIN,T-BA,Cyber,Hijacking without Misuse,North Korean state-sponsored APT group 'Diamond Sleet' compromised defence companies in several countries in January 2023,1.0,,,,eurepoc
+EUREPOC-2574,1/1/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown hackers targeted Maiden Erlegh Trust Schools in UK with ransomware,4.0,,,,eurepoc
+EUREPOC-2541,1/1/2023,NLD,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown ransomware group disrupted computer systems of Dutch food wholesaler Heuschen & Schrouff,4.0,,,,eurepoc
+EUREPOC-2556,1/1/2023,DEU,T-BA,Cyber,Hijacking without Misuse,Cybercriminal hacking group Earth Estries compromised networks of governments and technology companies in several countries beginning as early as 2023,1.0,,,,eurepoc
+EUREPOC-2415,1/1/2023,RUS,T-BA,Cyber,Disruption,Pro-Ukrainian IT Army of Ukraine disrupted website and mobile app of Russian Railways (RZD),1.0,,,,eurepoc
+EUREPOC-2472,1/1/2023,DEU,T-BA,Cyber,Hijacking without Misuse,"Unknown hackers gained access to email inboxes of Heinrich Heine University (HHU) in Düsseldorf, Germany",1.0,,,,eurepoc
+EUREPOC-3424,1/1/2023,BLR,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,"Hacktivist collective Belarusian Cyber Partisans claimed to have compromised systems of Belarusian National Intelligence Agency (KGB) to steal data of over 8,600 employees starting in Autumn 2023",4.0,,,,eurepoc
+EUREPOC-2388,1/1/2023,DEU,T-BA,Cyber,Data theft;Hijacking without Misuse,Russian state hackers from APT28 gained access to a single-digit number of email inboxes of board members of the Social Democratic Party of Germany (SPD) in January 2023 in the context of a campaign against multiple EU member states,2.0,,,,eurepoc
+EUREPOC-2542,1/1/2023,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,Personnel data from the London Metropolitan Police and Manchester Greater Police has been stolen after the systems of the third-party supplier Digital ID were compromised in August 2023,4.0,,,,eurepoc
+EUREPOC-2437,1/1/2023,FRA,T-BN,Cyber,Hijacking without Misuse,Unknown actor gained access to Zimbra and Roundcube email servers of private and public institutions targeting government entities of different countries beginning in January 2023,1.0,,,,eurepoc
+EUREPOC-1835,1/10/2023,DNK,T-BA,Cyber,Disruption,"Denmark`s central bank and seven other private banks have been targeted with a DDoS attack on January 10, 2023 by pro-Russian hacktivist group NoName057(16)",1.0,,,,eurepoc
+EUREPOC-2141,1/17/2023,GBR,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,UK Criminal Records Office (ACRO) targeted by ransomware attack between 17 January and 21 March 2023,6.0,,,,eurepoc
+EUREPOC-1902,1/19/2023,EST,T-BA,Cyber,Disruption,Unknown actors temporarily disrupted access to the website of Estonia's Ministry of Foreign Affairs in a DDoS attack during 19-20 January 2023,1.0,,,,eurepoc
+EUREPOC-1863,1/25/2023,DEU,T-BA,Cyber,Disruption,Pro-Russian hacktivists group Killnet disrupted the websites of German private and state entitites on 25 January 2023,1.0,,,,eurepoc
+EUREPOC-1867,1/28/2023,POL,T-BA,Cyber,Disruption,Pro-Russian hacktivist group Killnet disrupted several hospital websites in Europe in January 2023,1.0,,,,eurepoc
+EUREPOC-2007,1/28/2023,GBR,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse;Ransomware,"Clop ransomware group exploited a zero-day vulnerability on Fortra's GoAnywhere MFT Secure File Transfer platform to gain access and, in some cases, steal data from various organisations in early 2023",4.0,,,,eurepoc
+EUREPOC-1898,1/31/2023,POL,T-BA,Cyber,Data theft;Hijacking with Misuse,Russian-speaking hacker group WinterVivern gained access to and stole data from the computer systems of the Polish and Ukrainian governments beginning on 31 January 2023,3.0,,,,eurepoc
+EUREPOC-1883,1/31/2023,DEU,T-BA,Cyber,Disruption,"Websites of several clinics in Franconia, Germany, were taken down with DDoS attacks in January 2023",1.0,,,,eurepoc
+EUREPOC-1951,2/1/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,"Nevada ransomware group targeted nearly 5,000 victims in the US and Europe using the ESXiArgs vulnerability in VMWare servers since February 2023",4.0,,,,eurepoc
+EUREPOC-2618,2/10/2023,LVA,T-BA,Cyber,Hijacking without Misuse,Unknown government infected mobile phone of Russian journalist Galina Timchenko with Pegasus spyware on 10 February 2023,1.0,,,,eurepoc
+EUREPOC-3150,2/11/2023,FRA,T-BN,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,Blackout claims ransomware attack on French hospital in Armentières around 11 February 2024,5.0,,,,eurepoc
+EUREPOC-1925,2/14/2023,SWE,T-BA,Cyber,Disruption;Hijacking with Misuse,Anonymous Sudan disrupted the website of Scandinavian Airlines (SAS) and leaked customer information on 14 February 2023,3.0,,,,eurepoc
+EUREPOC-1927,2/16/2023,DEU,T-BA,Cyber,Disruption,Unknown Hackers disrupted the Websites of various German airports on 16 February 2023,1.0,,,,eurepoc
+EUREPOC-1934,2/19/2023,SWE,T-BA,Cyber,Disruption,Anonymous Sudan targeted the websites of several Swedish authorities and companies on 19 February 2023,1.0,,,,eurepoc
+EUREPOC-1936,2/21/2023,RUS,T-BA,Cyber,Disruption,Ukrainian hacktivist group Ukrainian IT Army disrupts online live-streams of two Russian TV channels during Russian President Putin's address to Federal Assembly on 21 February 2023,1.0,,,,eurepoc
+EUREPOC-1942,2/22/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Suspected Ukrainian hackers disrupted a Russian satellite operator and played fake air raid alerts on several Russian radio stations on 22 February 2023,3.0,,,,eurepoc
+EUREPOC-1971,2/23/2023,DEU,T-BA,Cyber,Disruption;Hijacking without Misuse,Service systems of the Rodgau city administration and municipal utilities were shut down due to a cyber attack in February 2023,3.0,,,,eurepoc
+EUREPOC-1957,2/24/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Pro-Ukrainian hacktivists CH01 defaced 32 Russian websites on 24 February 2023,3.0,,,,eurepoc
+EUREPOC-1966,2/26/2023,DNK,T-BA,Cyber,Disruption,Anonymous Sudan hit websites of Danish hospitals with DDoS attacks on 26 February 2023,1.0,,,,eurepoc
+EUREPOC-2012,2/28/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown actors disrupted the website of the French town of Chantilly on 28 February 2023,4.0,,,,eurepoc
+EUREPOC-2005,2/28/2023,RUS,T-BA,Cyber,Disruption,IT Army of Ukraine disrupted the services of the Russian Customs Service for several hours with DDoS attacks on 28 February 2023,1.0,,,,eurepoc
+EUREPOC-2000,2/28/2023,POL,T-BA,Cyber,Disruption,Suspected Russian hackers conducted DDoS attack against Polish tax portal in February 2023,1.0,,,,eurepoc
+EUREPOC-2112,3/1/2023,FRA,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,"Alleged Russian false-flag operation ""Anonymous Sudan"" stole data from French airline Air France in March 2023",3.0,,,,eurepoc
+EUREPOC-2073,3/1/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Vice Society suspected to have targeted Wymondham College in the UK with ransomware in March 2023,3.0,,,,eurepoc
+EUREPOC-2115,3/1/2023,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Ukrainian group Cyber Resistance aka the Ukrainian Cyber Alliance hacked into the Russian Ministry of Defence in order to obtain data from a Russian Colonel,3.0,,,,eurepoc
+EUREPOC-2125,3/1/2023,RUS,T-BA,Cyber,Hijacking with Misuse,The Ukrainian hacking collective Cyber Resistance hacked into the AliExpress account of pro-Russian military blogger Mikhail Luchin,2.0,,,,eurepoc
+EUREPOC-2584,3/1/2023,RUS,T-BA,Cyber,Hijacking without Misuse,North-Korean APT group 'Ruby Sleet' targeted Russian aerospace research institute in March 2023,1.0,,,,eurepoc
+EUREPOC-2585,3/1/2023,RUS,T-BA,Cyber,Hijacking without Misuse,North Korean APT group 'Onyx Sleet' targeted Russian University in March 2023,1.0,,,,eurepoc
+EUREPOC-2143,3/1/2023,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Ukrainian hacktivist group Cyber Resistance stole information of Russian Lieutnant Colonel Sergey Alexandrovich Morgachev in March 2023,3.0,,,,eurepoc
+EUREPOC-2083,3/6/2023,NLD,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Play ransomware group hit Dutch maritime logistics company Royal Dirkzwager ,6.0,,,,eurepoc
+EUREPOC-2043,3/7/2023,DEU,T-BA,Cyber,Disruption,Website of German defence company Rheinmetall targeted by DDoS attack on 7 March 2022,1.0,,,,eurepoc
+EUREPOC-2108,3/8/2023,DEU,T-BA,Cyber,Hijacking with Misuse,North Korean state-sponsored hacking group LABYRINTH CHOLLIMA trojanized voice and video conferencing software 3CXDesktopApp in March 2023,2.0,,,,eurepoc
+EUREPOC-2057,3/10/2023,BEL,T-BN,Cyber,Disruption;Hijacking with Misuse,Saint-Pierre Hospital in Brussels hit by cyberattack in March 2023,3.0,,,,eurepoc
+EUREPOC-2107,3/13/2023,GBR,T-BN,Cyber,Data theft;Hijacking without Misuse,Unknown hacker stole cryptocurrencies worth 197 million USD from Euler Finance,4.0,,,,eurepoc
+EUREPOC-2163,3/22/2023,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,International business process outsourcing and professional services company Capita admitted breach of its systems in April 2023,3.0,,,,eurepoc
+EUREPOC-2100,3/26/2023,FRA,T-BN,Cyber,Disruption,Pro-Russian hacker group NoName057(16) disrupted the website of French National Assembly on 26 March 2023,1.0,,,,eurepoc
+EUREPOC-2117,3/29/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,"A fire at Yambur gas pipeline (Elets-1) on March 29, 2023, allegedly caused by hackers from the Main Intelligence Directorate of the Ministry of Defense of Ukraine (GURMO)",6.0,,,,eurepoc
+EUREPOC-2156,3/30/2023,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,Unknown actors gained access to the Northern Irish data management company Evide and stole information from their customers,3.0,,,,eurepoc
+EUREPOC-2128,3/31/2023,DEU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,"Transportation company in German city Hanover has been hit by ransomware attack on March 31, 2023",5.0,,,,eurepoc
+EUREPOC-2514,4/1/2023,POL,T-BA,Cyber,Hijacking with Misuse,Unknown actors targeted Zimbra-using organizations worldwide with phishing campaign since April 2023,2.0,,,,eurepoc
+EUREPOC-2262,4/1/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse;Ransomware,BlackBasta ransomware group stole data from German arms manufacturer Rheinmetall beginning in April 2023,4.0,,,,eurepoc
+EUREPOC-2453,4/1/2023,NOR,T-BN,Cyber,Hijacking without Misuse,Unknown threat actor exploited zero-day vulnerability in Ivanti Endpoint Manager Mobile to compromise ICT platform used by Norwegian ministries in July 2023,1.0,,,,eurepoc
+EUREPOC-2254,4/1/2023,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown actors gained access to customer data of Hyundai France and Hyundai Italy in April 2023,3.0,,,,eurepoc
+EUREPOC-2137,4/1/2023,DEU,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse,Pro-Russian hacktivist group Killnet claimed to have targeted NATO online resources with DDoS attacks in April 2023,4.0,,,,eurepoc
+EUREPOC-2145,4/1/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown actors carried out a ransomware attack over Easter 2023 against the German shipbuilding company Lürssen,4.0,,,,eurepoc
+EUREPOC-2126,4/4/2023,DEU,T-BA,Cyber,Disruption,Pro-Russian hacker group NoName057(16) suspected of having disrupted websites of public German state institutions on 4 April 2023,1.0,,,,eurepoc
+EUREPOC-2142,4/4/2023,FIN,T-BA,Cyber,Disruption,Pro-Russian NoName057(16) hacktivist group targeted the Finnish parliament and Sanna Marin's websites in the wake of Finland`s NATO accession in the beginning of April 2023,1.0,,,,eurepoc
+EUREPOC-2220,4/6/2023,DEU,T-BA,Cyber,Hijacking without Misuse,Unknown actors attacked German drug discovery and development company Evotec in April 2023,1.0,,,,eurepoc
+EUREPOC-2150,4/10/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,"Ukrainian armed forces targeted Russia's Federal Customs Service on 10 April 2023, causing disruptions",4.0,,,,eurepoc
+EUREPOC-2189,4/22/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown actors attacked Hardenhuish School in the UK using ransomware in April 2023,4.0,,,,eurepoc
+EUREPOC-2313,4/25/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown actors targeted school fund of the city of Le Robert in Martinique with ransomware on 25 April 2023,4.0,,,,eurepoc
+EUREPOC-2433,5/1/2023,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Russian-language cybercriminal group RedCurl gained access to shared network drive of major Russian bank beginning in November 2022,3.0,,,,eurepoc
+EUREPOC-2284,5/1/2023,FRA,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse;Ransomware,Vice Society Ransomware Group targeted French Lender CAFPI With Hack-And-Leak Operation In May 2023,4.0,,,,eurepoc
+EUREPOC-2209,5/2/2023,SWE,T-BA,Cyber,Disruption,Unknown actors disrupted the website of the Swedish Parliament on 2 May 2023,1.0,,,,eurepoc
+EUREPOC-2216,5/4/2023,NLD,T-BN,Cyber,Disruption,Suspected Russian hackers carried out DDoS attacks against Dutch government websites in early May 2023,1.0,,,,eurepoc
+EUREPOC-2215,5/5/2023,FRA,T-BN,Cyber,Disruption,Pro-Russian hacktivist group NoName057(16) took down the website of the French senate with a DDoS attack on 5 May 2023,1.0,,,,eurepoc
+EUREPOC-2319,5/10/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"Unnamed hackers stole patient and employee data from Geno-hospitals in Bremen, Germany, in May 2023 ",4.0,,,,eurepoc
+EUREPOC-2265,5/12/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown actors encrypted local systems at three manufacturing sites of French electronics supplier Lacroix starting on 12 May 2023,4.0,,,,eurepoc
+EUREPOC-2243,5/12/2023,DNK,T-BA,Cyber,Disruption,Several websites of the Danish Ministry of Defence and affiliated entities hit by DDOS attacks on 12 May 2023 ,1.0,,,,eurepoc
+EUREPOC-2337,5/16/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Unknown actor stole personal information of Vodafone customers via its distribution partner Vertriebswerk on 16 May 2023,3.0,,,,eurepoc
+EUREPOC-2282,5/20/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,German digital service provider United Hoster hit by ransomware attack in May 2023,4.0,,,,eurepoc
+EUREPOC-2270,5/21/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,"Unknown ransomware group disrupted the network of Thomas Hardye School in Dorchester, UK, on 21 May 2023",4.0,,,,eurepoc
+EUREPOC-2295,5/26/2023,BEL,T-BN,Cyber,Data theft;Disruption,Unidentified hackers launched targeted attacks against Belgian CHRSM hospitals in May 2023,3.0,,,,eurepoc
+EUREPOC-2298,5/27/2023,RUS,T-BA,Cyber,Disruption,"Unknown presumably pro-Ukrainian hackers defaced the website of the residence in Peredelkino of Patriarch Kirill of Moscow on May 27, 2023",1.0,,,,eurepoc
+EUREPOC-2318,5/27/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse;Ransomware,Clop ransomware group exploited a zero-day in software developer Ipswitch's MOVEit Managed File Transfer and stole data from over 100 organisations beginning on 27 May 2023,3.0,,,,eurepoc
+EUREPOC-2301,5/27/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown actors disrupted computer systems of the German municipality of Bad Langensalza in Thuringia beginning on 27 May 2023 ,4.0,,,,eurepoc
+EUREPOC-2312,5/28/2023,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Ukrainian hacktivists gained partial access to information systems of Russia's Skolkovo Foundation on the night of 28-29 May 2023,3.0,,,,eurepoc
+EUREPOC-2308,5/29/2023,FRA,T-BN,Cyber,Disruption,Bangladeshi hacktivist group Mysterious Team disrupted the website of French state-owned postal service La Poste 29 May 2023,1.0,,,,eurepoc
+EUREPOC-2324,5/31/2023,SWE,T-BA,Cyber,Disruption,Alleged Russian false-flag group Anonymous Sudan disrupted online services of Scandinavian Airlines (SAS) on 24 May 2023,1.0,,,,eurepoc
+EUREPOC-2331,5/31/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown actor blocked communication systems and access to the single central record of Leytonstone School in London around late May 2023,4.0,,,,eurepoc
+EUREPOC-3576,6/1/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Unknown actors targeted German DG Immobilien Management in June 2024,4.0,,,,eurepoc
+EUREPOC-3368,6/1/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,The state-affiliated Ukrainian group Blackjack claimed to have disrupted IT-infrastructure of the Moscow sewage network communication company Moscollector since June 2023 with ICS malware Fuxnet,4.0,,,,eurepoc
+EUREPOC-2474,6/1/2023,GBR,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Rhysida Ransomware Group targeted University of the West of Scotland  In July 2023,5.0,,,,eurepoc
+EUREPOC-2336,6/1/2023,EST,T-BA,Cyber,Hijacking with Misuse,North Korean state-sponsored hacking group Lazarus potentially responsible for stealing $100 million by compromising cryptocurrency wallet platform Atomic Wallet in June 2023,2.0,,,,eurepoc
+EUREPOC-2561,6/3/2023,DEU,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Unknown actors stole personal data from leasing company Deutsche Leasing in 2023,3.0,,,,eurepoc
+EUREPOC-2487,6/6/2023,NLD,T-BN,Cyber,Disruption,"Pro-Russian hacktivist group 'NoName057(16)' disrupted websites of three Dutch ports in Rotterdam, Amsterdam and Den Helder on 6 June 2023",1.0,,,,eurepoc
+EUREPOC-2369,6/7/2023,DEU,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,Rhysida ransomware group gained access to the IT infrastructure of Kaiserslautern College in Germany on 7 June 2023,5.0,,,,eurepoc
+EUREPOC-2340,6/8/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Pro-Ukrainian hacker group Cyber Anarchy Squad disrupted operations of Russian telecommunications company Infotel JSC and defaced other Russian websites in June 2023,6.0,,,,eurepoc
+EUREPOC-2339,6/9/2023,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown threat actor gained access to data from the University of Manchester in June 2023,4.0,,,,eurepoc
+EUREPOC-2489,6/10/2023,NLD,T-BN,Cyber,Disruption,Pro-Russian hacktivist group 'NoName057(16)' disrupted website of Dutch port of Groningen on 10 June 2023,1.0,,,,eurepoc
+EUREPOC-3375,6/15/2023,POL,T-BA,Cyber,Data theft;Hijacking with Misuse,The TA558 cybercrime group stole data from over 300 computer systems in various countries and sectors since at least 2018,3.0,,,,eurepoc
+EUREPOC-2387,6/17/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,French municipality Bouchemaine hit by cyber attack in June 2023,4.0,,,,eurepoc
+EUREPOC-2392,6/19/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown actors disrupted unspecified services of French veterinary pharmaceutical manufacturer Visac Group on the night of 19-20 June 2023,4.0,,,,eurepoc
+EUREPOC-2386,6/21/2023,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,"Unknown actors exfiltrated patient data from Rennes University Hospital in France on June 21, 2023",3.0,,,,eurepoc
+EUREPOC-2395,6/23/2023,DEU,T-BA,Cyber,Hijacking without Misuse,Unknown actors gained access to instagram account of the German city administration of Kaufbeuren on 23 June 2023,1.0,,,,eurepoc
+EUREPOC-2390,6/26/2023,BEL,T-BN,Cyber,Disruption,Unknown actors conducted DDoS attack against government websites in Belgium on 26 June 2023,1.0,,,,eurepoc
+EUREPOC-2398,6/28/2023,RUS,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse,Unnamed hackers attack Russian satellite telecommunications provider Dozor in support of Wagner Group,6.0,,,,eurepoc
+EUREPOC-2458,7/1/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown hackers disrupted the services of the French commune of Chevilly-Larue in the south of Paris,4.0,,,,eurepoc
+EUREPOC-2407,7/1/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown actors disrupted the internal systems of Montpellier Airport during the night of 1-2 July 2023,3.0,,,,eurepoc
+EUREPOC-2431,7/14/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown actors disrupted information system of a dispensary of the Russian pharmacy JSC in the Primorsky Krai region on 14 July 2023,4.0,,,,eurepoc
+EUREPOC-2446,7/18/2023,SWE,T-BA,Cyber,Disruption;Hijacking with Misuse,Swedish e-health provider Ortivus affected by cyber attack since 18 July 2023,4.0,,,,eurepoc
+EUREPOC-2488,7/19/2023,GBR,T-BN,Cyber,Disruption,Alleged Russian false-flag operation 'Anonymous Sudan' targeted OnlyFans with DDoS on 19 July 2023 ,1.0,,,,eurepoc
+EUREPOC-2459,7/22/2023,EST,T-BA,Cyber,Disruption;Hijacking with Misuse,North Korean hacking group 'Lazarus' targeted cryptocurrency payments platform CoinsPaid on 22 July 2023,2.0,,,,eurepoc
+EUREPOC-2454,7/24/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown actors gained access to IT services of the city of Angoulême and the Greater Angoulême agglomeration on 24 July 2023,3.0,,,,eurepoc
+EUREPOC-2621,8/1/2023,NLD,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,"Threat actor identifiying as USDoD gained access to account of Turkish Airline employee to steal personal information on 3,200 sensitive Airbus vendors in August 2023",3.0,,,,eurepoc
+EUREPOC-3839,8/1/2023,SWE,T-BA,Cyber,Hijacking with Misuse,"Iranian state-sponsored Islamic Revolutionary Guard Corps (IRGC) intercepted data and sent 15,000 text messages to Swedish telecommunications network in Sweden on August 1, 2023",2.0,,,,eurepoc
+EUREPOC-2544,8/1/2023,FRA,T-BN,Cyber,Data theft & Doxing;Disruption;Ransomware,Lockbit hit French regional agency Île-de-France Nature with ransomware attack and leaked data in August 2023 ,3.0,,,,eurepoc
+EUREPOC-2566,8/1/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown threat actors targeted British Highgate Wood School in London in August 2023,4.0,,,,eurepoc
+EUREPOC-2563,8/1/2023,NLD,T-BN,Cyber,Disruption;Hijacking with Misuse,Unnamed threat actor gained access to internal systems of Dutch industrial company Kendrion in August 2023,3.0,,,,eurepoc
+EUREPOC-2899,8/1/2023,LVA,T-BA,Cyber,Hijacking without Misuse,Russian ITG05 ( aka APT28 / Fancy Bear) compromised targets from 13 countries with Headlace backdoor between August and December 2023,1.0,,,,eurepoc
+EUREPOC-2581,8/5/2023,GBR,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse;Ransomware,Russia-linked ransomware group 'Lockbit' stole 10 GB worth of information from UK security fence manufacturer Zaun beginning on 5 August 2023,4.0,,,,eurepoc
+EUREPOC-2491,8/6/2023,RUS,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse,Ukrainian hacktivists gained access to the Moscow Register of Deeds (MosgorBTI) website and defaced it overnight beginning on 6 August 2023,4.0,,,,eurepoc
+EUREPOC-2521,8/17/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Ransomware group 'Medusa' encrypted work and backup servers of French municipality of Sartrouville beginning on 17 August 2023,4.0,,,,eurepoc
+EUREPOC-2534,8/18/2023,DNK,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown ransomware group disrupted entire IT system of two Danish cloud computing service providers CloudNordic and AzeroCloud on 18 August 2023,4.0,,,,eurepoc
+EUREPOC-2528,8/21/2023,BEL,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown ransomware group disrupted computer system of the Public Centre for Social Welfare (OCMW/CPAS) in the Belgian municipality of Charleroi,4.0,,,,eurepoc
+EUREPOC-2578,8/23/2023,FRA,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,"Hacktivist 'HommedeLombre' compromised French energy company Engie and leaked personal data of 110,000 customers on 23 August 2023",3.0,,,,eurepoc
+EUREPOC-2567,8/27/2023,NLD,T-BN,Cyber,Disruption,Pro-Russia Net-Worker Alliance targets website of Groningen Airport Eelde with DDoS attack,1.0,,,,eurepoc
+EUREPOC-2571,8/30/2023,FRA,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Medusa Ransomware Group encrypted servers of French commune of Betton starting on 30 August 2023,5.0,,,,eurepoc
+EUREPOC-2669,9/1/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown threat actors disrupted services of the international mobile virtual network operator Lyca Mobile,4.0,,,,eurepoc
+EUREPOC-2767,9/1/2023,FRA,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse;Ransomware,"French cloud computing service provider Shadow PC suffered theft of user data affectign 500,000 customers in late September 2023",3.0,,,,eurepoc
+EUREPOC-2668,9/1/2023,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,European Telecommunications Standards Institute (ETSI) disclosed breach of user database on 27 September 2023,3.0,,,,eurepoc
+EUREPOC-2805,9/1/2023,POL,T-BA,Cyber,Hijacking without Misuse,Russian APT-Gamaredon infected unspecified targets in Ukraine and other countries worldwide since autumn 2023 with USB propagating worm LitterDrifter,1.0,,,,eurepoc
+EUREPOC-2801,9/1/2023,NLD,T-BN,Cyber,Hijacking without Misuse,Unknown hackers breached systems of International Criminal Court in September 2023,1.0,,,,eurepoc
+EUREPOC-2648,9/1/2023,BEL,T-BN,Cyber,Disruption,Unknown actors disrupted website of 'Thomas More-hogeschool' in Belgium with DDoS-attack,1.0,,,,eurepoc
+EUREPOC-2572,9/1/2023,DEU,T-BA,Cyber,Disruption,Unknown actor hit German financial regulator's website with DDoS attack on 1 September 2023,2.0,,,,eurepoc
+EUREPOC-2577,9/1/2023,DEU,T-BA,Cyber,Hijacking with Misuse,Unknown actors broke into email account of Helmholtz Gymnasium in Zweibrücken on 1 September 2023,2.0,,,,eurepoc
+EUREPOC-2596,9/4/2023,NLD,T-BN,Cyber,Hijacking with Misuse,North Korean state-sponsored hacking group APT38 stole $41 million worth of cryptocurrencies from online casino and betting platform Stake.com on or about 4 September 2023,2.0,,,,eurepoc
+EUREPOC-2587,9/6/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Criminal group encrypted internal data of St. Augustine Academy (UK) on 6 September 2023,4.0,,,,eurepoc
+EUREPOC-2634,9/17/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown actors disrupted IT systems of Furtwangen University in Germany during 17-18 September 2023,4.0,,,,eurepoc
+EUREPOC-2630,9/19/2023,DEU,T-BA,Cyber,Disruption,Unknown actors disrupted online portal of Germany's capital Berlin through DDoS attack on 19 September 2023,1.0,,,,eurepoc
+EUREPOC-2650,9/20/2023,EST,T-BA,Cyber,Disruption,Suspected pro-Russia hacking group attacked Estonian railroad company Elron and its provider Ridango with DDoS attack on 20 September 2023,1.0,,,,eurepoc
+EUREPOC-2649,9/21/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown actors attacked systems of French commune of Morlaix on 21 September 2023,4.0,,,,eurepoc
+EUREPOC-2646,9/23/2023,FIN,T-BA,Cyber,Disruption,Unknown hackers disrupted access to electronic services of Finnish Transport and Communications Authority Traficom on 23 September 2023,1.0,,,,eurepoc
+EUREPOC-3386,9/28/2023,DEU,T-BA,Cyber,Disruption,Unknown Threat Actors Disrupted The Website Of The German Police Of Saxony Through A DDoS Attack On 28 September 2023,0.0,,,,eurepoc
+EUREPOC-2660,9/28/2023,RUS,T-BA,Cyber,Disruption,IT Army of Ukraine targeted Russian flight booking system with DDoS attack on 28 September 2023,1.0,,,,eurepoc
+EUREPOC-2771,10/1/2023,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,DumpForums group and Ukrainian Cyber Alliance defaced website of Russian National Payment Card System (NSPK) in October 2023,5.0,,,,eurepoc
+EUREPOC-2666,10/1/2023,GBR,T-BN,Cyber,Disruption,'KillNet' conducted DDoS attack against official website of UK royal family on 1 October 2023,1.0,,,,eurepoc
+EUREPOC-2692,10/1/2023,DEU,T-BA,Cyber,Hijacking with Misuse,Unknown hackers gained access to systems of Grasellenbach municipal administration and sent phishing mails in October 2023,2.0,,,,eurepoc
+EUREPOC-3283,10/1/2023,GBR,T-BN,Cyber,Hijacking without Misuse,"China-based threat actor UNC5174 facilitated compromise of organisations across Hong Kong, Southeast Asia, UK, and US beginning in late October 2023",1.0,,,,eurepoc
+EUREPOC-2690,10/1/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,French hospital center of western Vosges targeted in October 2023,4.0,,,,eurepoc
+EUREPOC-3175,10/1/2023,POL,T-BA,Cyber,Data theft;Hijacking with Misuse,Russian-aligned threat actor TAG-70 targeted various governmental entities in Europe and Central Asia using Roundcube vulnerability in October 2023,3.0,,,,eurepoc
+EUREPOC-3635,10/2/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,French IT consulting company Capgemini was subject to a ransomware attack by an employee beginning 2 October 2023,4.0,,,,eurepoc
+EUREPOC-2672,10/4/2023,RUS,T-BA,Cyber,Hijacking with Misuse,Pro-Ukrainian hacktivist group 'Hdr0' defaced website of Russian Red Cross on 4 October 2023,2.0,,,,eurepoc
+EUREPOC-2706,10/12/2023,BEL,T-BN,Cyber,Disruption,Unknown threat actors defaced websites of several Belgian public institutions on 12 October 2023,1.0,,,,eurepoc
+EUREPOC-2697,10/12/2023,DEU,T-BA,Cyber,Disruption,Unknown Threat Actors Shut Down City Websites of Multiple German Cities On 12 October 2023,1.0,,,,eurepoc
+EUREPOC-2703,10/14/2023,BEL,T-BN,Cyber,Disruption,Unknown threat actor interfered with access to online services of Belgian Finance ministry on 14 October 2023,1.0,,,,eurepoc
+EUREPOC-2710,10/17/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,German elderly and health care provider Maternus-Kliniken AG disclosed data breach on 17 October 2023,3.0,,,,eurepoc
+EUREPOC-2735,10/18/2023,RUS,T-BA,Cyber,Disruption,Alleged Ukrainian hacktivist group Hassle Bros gained access to Spotify accounts of several Russian musicians spreading pro-Ukrainian messages beginning in October 2023,1.0,,,,eurepoc
+EUREPOC-2726,10/19/2023,FIN,T-BA,Cyber,Disruption,European Shipping companies hit by DDoS attack since 19 October 2023,2.0,,,,eurepoc
+EUREPOC-2755,10/26/2023,GBR,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Ransomware group Rhysida targeted British Library on 26 October 2023,5.0,,,,eurepoc
+EUREPOC-2740,10/27/2023,RUS,T-BA,Cyber,Disruption,IT Army of Ukraine disrupted internet services in territories occupied by Russia on 27 October 2023,2.0,,,,eurepoc
+EUREPOC-2747,10/27/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown hackers disrupted servers of Franco-Italian ferry operator Corsica Ferries on 27 October 2023,4.0,,,,eurepoc
+EUREPOC-2749,10/29/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,'Akira' Ransomware Group targeted German IT service provider Südwestfalen-IT via ransomware on 29 October 2023,4.0,,,,eurepoc
+EUREPOC-2751,10/30/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown hackers encrypted data at university of Hannover on 30 October 2023,4.0,,,,eurepoc
+EUREPOC-2752,10/30/2023,GBR,T-BN,Cyber,Disruption,Alleged Russian hacker group UserSec disrupted access to Manchester Airport website on 30 October 2023,1.0,,,,eurepoc
+EUREPOC-2828,11/1/2023,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown actors obtained confidential medical information from network intrusion at British Edward VII's hospital in November 2023,4.0,,,,eurepoc
+EUREPOC-3033,11/1/2023,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse,Unspecified Subgroup Of Iranian APT Mint Sandstorm (Also Known As APT35 / Charming Kitten) conducted Espionage Campaign Against International High-Level Targets In Academia Since At Least November 2023,3.0,,,,eurepoc
+EUREPOC-2798,11/1/2023,DEU,T-BA,Cyber,Hijacking without Misuse,Unknown Threat Actors Targeted Telecommunications Infrastructure of German City Council of Neuss in November 2023,1.0,,,,eurepoc
+EUREPOC-2935,11/1/2023,EST,T-BA,Cyber,Data theft;Hijacking with Misuse;Ransomware,"Estonian genetic analysis company Asper Biogene suffers data breach affecting 10,000 people during ransomware incident in mid-November 2023",4.0,,,,eurepoc
+EUREPOC-3166,11/1/2023,POL,T-BA,Cyber,Data theft;Hijacking with Misuse,APT group Turla targeted Polish NGOs during December 2023 and January 2024,3.0,,,,eurepoc
+EUREPOC-2779,11/3/2023,DEU,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,Russian cyber-crime group PLAY disrupted store KaDeWe in Berlin on 3 November 2023,6.0,,,,eurepoc
+EUREPOC-2760,11/3/2023,NLD,T-BN,Cyber,Disruption,Pro-Russian hacking group 'NoName057(16)' suspected of disrupting various websites of Dutch transport sector on 3 November 2023,2.0,,,,eurepoc
+EUREPOC-2772,11/7/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown actors targeted council computer systems of Western Isles Council in Scotland on 7 November 2023,4.0,,,,eurepoc
+EUREPOC-2784,11/9/2023,BEL,T-BN,Cyber,Disruption,Pro-Russian Hacking Group 'NoName057(16)' Suspected Of Disrupting Numerous Belgian Government Websites On 9 November 2023,1.0,,,,eurepoc
+EUREPOC-2791,11/10/2023,FIN,T-BA,Cyber,Hijacking with Misuse,Unknown hacker stole $3.3 million from decentralized finance platform Raft on 10 November 2023,2.0,,,,eurepoc
+EUREPOC-2795,11/11/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown actor targeted server infrastructure of German Energy Agency (dena) on 11 November 2023,4.0,,,,eurepoc
+EUREPOC-2797,11/12/2023,NLD,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse,Unknown actor interfered with emergency signal network of health technology provider Tunstall Nederland in mid-November 2023,5.0,,,,eurepoc
+EUREPOC-2810,11/18/2023,DEU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,"Unknown Threat Actor Caused Disruptions to German Public Transport Company in Rostock, Mecklenburg-Vorpommern, Starting on 18 November 2023",5.0,,,,eurepoc
+EUREPOC-2864,11/20/2023,GBR,T-BN,Cyber,Hijacking without Misuse,English Weald of Kent Grammar School hit by cyberincident in November 2023,1.0,,,,eurepoc
+EUREPOC-2823,11/23/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown ransomware group paralysed shared data centre of eleven municipalities in the Neu-Ulm district in Germany since at least 21 November 2023,4.0,,,,eurepoc
+EUREPOC-2826,11/24/2023,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown threat actors disrupted services of infrastructure service provider CTS to UK law firms on 24 November 2023,4.0,,,,eurepoc
+EUREPOC-2850,11/28/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,"Unknown actor disrupted diagnostic systems and deleted administrative data at Hospital in Esslingen, Germany, on 28 November 2023",4.0,,,,eurepoc
+EUREPOC-2859,11/30/2023,IRL,T-GI,Cyber,Disruption;Hijacking with Misuse,Unknown threat actors targeted Irish water utility Drum/Binghamstown Group Water Scheme causing disruptions on 30 November 2023 ,4.0,,,,eurepoc
+EUREPOC-2874,12/1/2023,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,"Unknown threat actors targeted website of French Service National Universel (SNU) and accessed data of almost 150,000 citizens in early December 2023",3.0,,,,eurepoc
+EUREPOC-2865,12/1/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Unknown Threat Actors Gained Unauthorised Access to Systems and Parts of Databases of German Gräbener Maschinentechnik GmbH in early December 2023,3.0,,,,eurepoc
+EUREPOC-2980,12/1/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Website and services of French courier service Colipays disrupted following network intrusion in December 2023,6.0,,,,eurepoc
+EUREPOC-2989,12/8/2023,LTU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,Kaunas University of Technology in Lithuania subjected to network disruptions and data breach on 8 December 2023,5.0,,,,eurepoc
+EUREPOC-3038,12/13/2023,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,Russian Ransomware Group Medusa Suspected of Compromising Belgian Waste Management Organisation Limburg.Net on 13 December 2023,3.0,,,,eurepoc
+EUREPOC-3248,12/14/2023,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,French catering service Dupont Restauration hit by disruptive cyber incident on 14 December 2023,4.0,,,,eurepoc
+EUREPOC-3101,12/20/2023,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse;Data theft;Hijacking with Misuse;Data theft;Hijacking with Misuse,Unknown Threat Actor targeted German IT Service Provider AnyDesk on 20 December 2023,4.0,,,,eurepoc
+EUREPOC-3010,12/20/2023,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,Pro-Ukrainian hacktivist group Blackjack hit Russian water utility company Rosvodokanal on 20 December 2023,8.0,,,,eurepoc
+EUREPOC-2948,12/24/2023,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Lockbit ransomware deployed against German Health Network 'Katholische Hospitalvereinigung (KHO)' and Associated Hospitals on 24 December 2023,4.0,,,,eurepoc
+EUREPOC-2978,12/29/2023,SWE,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Ransomware Gang Cactus targeted Swedish Supermarket Chain Coop on 22 December 2023,5.0,,,,eurepoc
+EUREPOC-3051,12/30/2023,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,IT Army of Ukraine claimed disruption of Russian telecommunications company AKADO Telekom,6.0,,,,eurepoc
+EUREPOC-3766,1/1/2024,RUS,T-BA,Cyber,Hijacking without Misuse,New APT Librarian Ghoul targets Russian companies and research institutes from the defense sector with espionage operation in 2024,1.0,,,,eurepoc
+EUREPOC-3881,1/1/2024,NLD,T-BN,Cyber,Data theft;Hijacking with Misuse,Likely state-backed threat actors hacked a police account and stole data on all Dutch police officers in a data breach in 2024,3.0,,,,eurepoc
+EUREPOC-4018,1/1/2024,FRA,T-BN,Cyber,Data theft;Hijacking without Misuse;Ransomware,The Hellcat ransomware gang compromised Schneider Electric in France using Hellcat ransomware,3.0,,,,eurepoc
+EUREPOC-3324,1/1/2024,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Pro-Ukrainian hacktivist group One Fist stole 100GB of data from Russian defence company Special Technological Center LLC (STC) in January 2024,4.0,,,,eurepoc
+EUREPOC-4055,1/1/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown hackers gained access to and encrypted the network of the German municipality Bergen auf Rügen,3.0,,,,eurepoc
+EUREPOC-4099,1/1/2024,GBR,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,Suspected Russian hackers stole e-mail adresses and login credentials of nearly 600 employees of the UK Ministry of Defence in November 2024,6.0,,,,eurepoc
+EUREPOC-3138,1/1/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse;Ransomware, Black Basta Ransomware Group exfiltrated data from Hyundai Motor Europe In January 2024,3.0,,,,eurepoc
+EUREPOC-4118,1/1/2024,RUS,T-BA,Cyber,Disruption,Ukrainian intelligence agency HUR launched a DDoS attack against Gazprombank,2.0,,,,eurepoc
+EUREPOC-2991,1/1/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,"Unknown Ransomware Group Disrupted Computer System of French Commune of Saint-Philippe, Leading to Outages of Online Services on 1 January 2024",4.0,,,,eurepoc
+EUREPOC-3076,1/1/2024,GBR,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse;Ransomware,Black Basta Ransomware Group Hit Private UK Wastewater Utility Company Southern Water With Ransomware Attack In January 2024 ,3.0,,,,eurepoc
+EUREPOC-2987,1/4/2024,DEU,T-BA,Cyber,Hijacking without Misuse,Instagram Account of the Police Authority of the Germany city of Brunswick hijacked to push ads on 4 January 2024,1.0,,,,eurepoc
+EUREPOC-2996,1/5/2024,EST,T-BA,Cyber,Hijacking with Misuse,Lazarus Group suspected of having drained $7.5 million from crypto payment service provider CoinsPaid on 5 January 2024,2.0,,,,eurepoc
+EUREPOC-3003,1/9/2024,FIN,T-BA,Cyber,Disruption,Unknown actors targeted website of Finland's Ministry of Justice with DDoS attack on 9 January 2024,1.0,,,,eurepoc
+EUREPOC-3952,1/10/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,"Crypt Ghouls Launched Ransomware Attacks on Russian Energy, Mining, Finance, and Retail Companies Using LockBit 3.0 and Babuk in October 2024",4.0,,,,eurepoc
+EUREPOC-3022,1/14/2024,FRA,T-BN,Cyber,Disruption,Unknown actors disrupted access to the website of French hospital CHU Nantes on 14 January 2024,2.0,,,,eurepoc
+EUREPOC-3160,1/16/2024,POL,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat actors targeted Zambrów Co-operative Bank in Poland with ransomware on 16 January 2024 ,4.0,,,,eurepoc
+EUREPOC-3080,1/17/2024,FRA,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Cactus ransomware group targeted French electrical engineering company Schneider Electric on 17 January 2024,5.0,,,,eurepoc
+EUREPOC-3035,1/18/2024,BEL,T-BN,Cyber,Disruption,"Unknown actors disrupted website, app and information screens at the stations of the Belgian railroad company NMBS/SNCB through DDoS attack on 18 January 2024",1.0,,,,eurepoc
+EUREPOC-3037,1/19/2024,SWE,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Akira ransomware gang suspected of carrying out ransomware attack on Finnish IT service provider and cloud hosting provider Tietoevry in January 2024,4.0,,,,eurepoc
+EUREPOC-3047,1/19/2024,SWE,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown Actors Gained Access To Systems Of Swedish Municipality of Bjuv on 19 January 2024,4.0,,,,eurepoc
+EUREPOC-3058,1/22/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,"Unknown actors targeted the adult education center in Minden - Bad Oeynhausen, Germany, leading to a partial disruption of services on 22 January 2024,",4.0,,,,eurepoc
+EUREPOC-3079,1/22/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,"Unidentified Hackers Hit ICN Business School in Nancy, France, with Ransomware on 22 January 2024",3.0,,,,eurepoc
+EUREPOC-3070,1/23/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Pro-Ukrainian hacktivists BO Team targeted Russian State Research Center on Space Hydrometeorology 'Planeta' in January 2024,4.0,,,,eurepoc
+EUREPOC-3088,1/23/2024,GBR,T-BN,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,"Unknown hackers launched ransomware attack against Misbourne School in Great Missenden, UK, on 23 January 2024",6.0,,,,eurepoc
+EUREPOC-3073,1/27/2024,DEU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Unknown Hackers Encrypted and Stole Data from German District Hospitals in Middle Franconia on 27 January 2024,5.0,,,,eurepoc
+EUREPOC-3089,1/28/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,"IT architectuer of continuous adult education centre in Vaterstetten, Germany, disrupted on 28 January 2024",4.0,,,,eurepoc
+EUREPOC-3108,1/29/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown hackers stole data from French health insurance third-party payment service Viamedis in late Janaury 2024,3.0,,,,eurepoc
+EUREPOC-3348,2/1/2024,EST,T-BA,Cyber,Data theft;Hijacking with Misuse,"Unknown actors breached the customer card system of Estonian supplier of pharmacy and hospital supplies Allium UPI and obtained data of 700,000 Estonians in the beginning of February 2024",3.0,,,,eurepoc
+EUREPOC-3103,2/1/2024,FIN,T-BA,Cyber,Disruption;Disruption,Pro-Russian Group NoName057(16) carried out DDoS attack against multiple Finnish website on 1 February 2024,2.0,,,,eurepoc
+EUREPOC-3106,2/2/2024,DEU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,"Unknown Hacker Disrupted Three Hospitals in District of Soest, Germany encrypted and stole data, on 2 February 2024",5.0,,,,eurepoc
+EUREPOC-3129,2/2/2024,ISL,T-GI,Cyber,Data theft;Hijacking with Misuse;Ransomware,Russian ransomware group Akira suspected to have stolen personal data from Reykjavík University on 2 February 2024,4.0,,,,eurepoc
+EUREPOC-3265,2/6/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,French governmental employment agencies targeted in data theft affecting up to 43 million people,3.0,,,,eurepoc
+EUREPOC-3132,2/6/2024,SWE,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Ransomware group Akira targeted Swedish municipality Kalmar in February 2024,4.0,,,,eurepoc
+EUREPOC-3146,2/7/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Communication systems of German Town of Petersberg disrupted on 7 February 2024,4.0,,,,eurepoc
+EUREPOC-3134,2/7/2024,FRA,T-BN,Cyber,Disruption,Hacktivist Turk Hack Team claimed responsibility for DDoS attack on French bank Crédit Agricole and French postal service La Poste on February 6 and 7 2024,1.0,,,,eurepoc
+EUREPOC-3140,2/8/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,French Internet Service provider Free suffered data leak on or around 8 Feburary 2024,3.0,,,,eurepoc
+EUREPOC-3139,2/8/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Ukrainian Defence Intelligence Service Disrupted Russian Drone Control Program on 8 February 2024,4.0,,,,eurepoc
+EUREPOC-3475,2/8/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse;Ransomware,Unknown threat actors hacked the network of the Hessian University of Applied Sciences for Public Management and Security in February 2024,3.0,,,,eurepoc
+EUREPOC-3147,2/9/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,German health care provider Lindenbrunn compromised on 9 Feburary 2024,4.0,,,,eurepoc
+EUREPOC-3154,2/11/2024,LTU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,Lithuanian electric car charging service Ignitis ON disrupted on 11 February 2024,5.0,,,,eurepoc
+EUREPOC-3205,2/13/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown Threat Actors compromised French Software Provider Act21 on 13 February 2024,4.0,,,,eurepoc
+EUREPOC-3302,2/16/2024,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,"An Anti-Russian goverment hacktivist group hacked into the systems of state-owned online prison shop JSC Kaluzhskoe, defacing their website with a photo of opposition leader Navalny, stealing data of hundreds of thousands of prisoners as well as manipulating the prices of the goods in the shop on 18",3.0,,,,eurepoc
+EUREPOC-3180,2/19/2024,GBR,T-BN,Cyber,Disruption,Anonymous Sudan targeted Cambridge University and University of Manchester with DDoS attack on 19 February 2024 ,1.0,,,,eurepoc
+EUREPOC-3246,2/19/2024,NLD,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Unknown hackers disrupted systems of Dutch pharmaceutical company HAL Allergy on 19 February 2024,5.0,,,,eurepoc
+EUREPOC-3181,2/20/2024,BEL,T-BN,Cyber,Disruption,Pro-Russian hacktivist group NoName057(16) carried out DDoS attacks against Belgian govermental websites on 20 February 2024,1.0,,,,eurepoc
+EUREPOC-3190,2/20/2024,DEU,T-BA,Cyber,Hijacking with Misuse,Hacktivist Group hijacked X and Instagram social media accounts of German Car manufacturer BMW in Turkey on 20 February 2024,2.0,,,,eurepoc
+EUREPOC-3191,2/20/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat group targeted Berlin University of Technology in Germany on 20 February 2024,4.0,,,,eurepoc
+EUREPOC-3207,2/23/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown threat actor targeted German manufacturing company ThyssenKrupp on 23 February 2024,4.0,,,,eurepoc
+EUREPOC-3220,2/24/2024,DEU,T-BA,Cyber,Hijacking with Misuse,Unknown hackers hijacked official social media account of German Berlinale festival on 25 February 2024,2.0,,,,eurepoc
+EUREPOC-3200,2/25/2024,DNK,T-BA,Cyber,Disruption,The Pro-Russian Hacktivist group NoName057 targeted Danish websites with a DDoS Attack on 25 February 2024,1.0,,,,eurepoc
+EUREPOC-3242,2/26/2024,SWE,T-BA,Cyber,Data theft;Ransomware,Ransomware gang Medusa claimed responsibility for disruption of IT environment of Swedish hospital Sophiahemmet on 26 February 2024,1.0,,,,eurepoc
+EUREPOC-3216,2/27/2024,DEU,T-BA,Cyber,Hijacking without Misuse,Unknown hackers broke into IT infrastructure at University of Applied Sciences Kempten in Bavaria on 27 February 2024,1.0,,,,eurepoc
+EUREPOC-3213,2/27/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown hackers disrupted network of Neuburg-Schrobenhausen District Office in Bavaria on 27 February 2024,0.0,,,,eurepoc
+EUREPOC-3245,2/29/2024,DEU,T-BA,Cyber,Hijacking with Misuse,Unknown hackers gained access to email systems of Brandenburg an der Havel University Hospital in Germany on 29 February 2024,2.0,,,,eurepoc
+EUREPOC-3231,2/29/2024,SWE,T-BA,Cyber,Hijacking with Misuse,Unknown threat actor targeted Swedish blockchain platform Shido Network (SHIDO) on 29 February 2024,2.0,,,,eurepoc
+EUREPOC-3273,3/1/2024,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,INC Ransom Hit Scottish NHS Dumfries & Galloway With Cyber Attack In March  2024,3.0,,,,eurepoc
+EUREPOC-3374,3/1/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"Unknown hackers stole data from Heinrich Heine Universität (HHU) in Düsseldorf, Germany, in mid-March 2024",3.0,,,,eurepoc
+EUREPOC-3233,3/1/2024,RUS,T-BA,Cyber,Data theft;Hijacking with Misuse,Ukraine's Defense Intelligence obtained sensitive documents and encryption software from servers of the Russian Ministry of Defense in March 2024,4.0,,,,eurepoc
+EUREPOC-3356,3/1/2024,DNK,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat actors attack ASIAQ with ransomware in March 2024 ,4.0,,,,eurepoc
+EUREPOC-3524,3/1/2024,BEL,T-BN,Cyber,Hijacking with Misuse,Unknown hackers defaced the website of the (east) Belgian institute for democracy education (IDP) in March 2024,2.0,,,,eurepoc
+EUREPOC-3360,3/1/2024,NLD,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse;Ransomware,Dunghill Leak/Dark Angels ransomware gang claimed responsibility for ransomware attack and data theft on Dutch chip manufacturer Nexperia in March 2024,4.0,,,,eurepoc
+EUREPOC-3247,3/5/2024,SWE,T-BA,Cyber,Disruption,Pro-Russian hacktivist group NoName057 suspected of disrupting access to several websites of Swedish governmental institutions on 5 March 2024,1.0,,,,eurepoc
+EUREPOC-3256,3/5/2024,BEL,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware, Stormous Ransomware Group Allegedly Stole 88 GB of Data from Belgian Brewery Duvel Moortgart in Ransomware Attack Beginning on 5 March 2024,3.0,,,,eurepoc
+EUREPOC-3315,3/7/2024,GBR,T-BN,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,INC Ransom claimed responsibility for breach of Leicester City Council from 7 March 2024,6.0,,,,eurepoc
+EUREPOC-3261,3/9/2024,BEL,T-BN,Cyber,Hijacking without Misuse,Unknown threat actors breached administrative systems of Belgian telecom operator edpnet in March 2024,1.0,,,,eurepoc
+EUREPOC-3262,3/9/2024,EST,T-BA,Cyber,Disruption,Unknown threat actors targeted websites of Estonian state institutions with DDoS attacks on 9 and 10 March 2024,1.0,,,,eurepoc
+EUREPOC-3263,3/9/2024,DEU,T-BA,Cyber,Disruption,Unknown threat actors targeted website of German city of Fürth with DDoS attack during 9-10 March 2024,1.0,,,,eurepoc
+EUREPOC-3258,3/10/2024,FRA,T-BN,Cyber,Disruption,Anonymous Sudan claimed responsibility for suspected DDoS attack against Interministerial Digital Directorate of France affecting governmental institutions on 10 March 2024,1.0,,,,eurepoc
+EUREPOC-3281,3/15/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat actors attacked municipal administration of Nuit Saint Georges in France with ransomware on 15 March 2024,4.0,,,,eurepoc
+EUREPOC-3279,3/18/2024,BEL,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse,Unknown threat actor targeted Belgian pharmaceutical chain Goed on 18 March 2024,5.0,,,,eurepoc
+EUREPOC-3317,3/18/2024,DNK,T-BA,Cyber,Data theft;Hijacking with Misuse,Consumer services of Danish local water and wastewater company Fanø Vand disrupted on 18 March 2024,3.0,,,,eurepoc
+EUREPOC-3282,3/19/2024,DEU,T-BA,Cyber,Hijacking with Misuse,Unknown actor flooded website of German city of Rheinberg with spam on 19 March 2024,2.0,,,,eurepoc
+EUREPOC-3287,3/20/2024,FRA,T-BN,Cyber,Hijacking with Misuse,Self-proclaimed Islamic State affiliates hijacked digital workspaces of French high schools spreading violent messages on 20 March 2024,2.0,,,,eurepoc
+EUREPOC-3286,3/21/2024,DEU,T-BA,Cyber,Disruption,Website of German city of Fürth affected by DDoS for second time in ten days on 21 March 2024,1.0,,,,eurepoc
+EUREPOC-3295,3/22/2024,FRA,T-BN,Cyber,Hijacking with Misuse,Unknown hackers hijacked digital workspaces of Nancy-Metz education authority and Lille education authority (Nord) on 22 March 2024,2.0,,,,eurepoc
+EUREPOC-3300,3/24/2024,BEL,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown hackers disrupted systems of Intermarché-Mestdagh supermarkets in Belgium through ransomware attack on 24 March 2024,4.0,,,,eurepoc
+EUREPOC-3373,3/27/2024,DNK,T-BA,Cyber,Data theft;Hijacking with Misuse;Ransomware,"Unknown actor stole data from the United Nations Development Programme, 27 March 2024",3.0,,,,eurepoc
+EUREPOC-3425,4/1/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Ukrainian hacker group BO Team and Ukraine's Defense Intelligence (HUR) claimed to have concudcted cyber operation against Russian telecom provider MTS at end of April 2024,6.0,,,,eurepoc
+EUREPOC-3773,4/1/2024,RUS,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,Kremlin-Linked COLDRIVER aka Star Blizzard Launched Spear-Phishing Campaign Targeting Eastern European Civil Society and US-Based Free Russia Foundation Between April and September 2024,4.0,,,,eurepoc
+EUREPOC-3449,4/1/2024,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,"Likely China-linked hackers access payroll data from UK Ministry of Defence through intrusion into external contractor, April 2024",4.0,,,,eurepoc
+EUREPOC-3357,4/4/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown hacker compromised and encrypted systems of German Fertility Center in Bielefeld on 4 April 2024 ,4.0,,,,eurepoc
+EUREPOC-3343,4/7/2024,FRA,T-BN,Cyber,Hijacking with Misuse,"Turkish hacktivist group Bozkurtlar (aka Grey Wolves) hijacked website of French Council for Employment, Income and Social Cohesion (CERC) on 7 April 2024",2.0,,,,eurepoc
+EUREPOC-3355,4/9/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown threat actors disrupted the server network of the French city and agglomeration of Saint-Nazaire on April 9 ,4.0,,,,eurepoc
+EUREPOC-3448,4/13/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat actor targeted French University of Guyana with ransomware on 13 April 2024,4.0,,,,eurepoc
+EUREPOC-3430,4/17/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,LockBit Ransomware Group gained access to the IT infrastructure of the German Catholic Youth Welfare of the Diocese of Augsburg (KJF) on 17 April 2024,4.0,,,,eurepoc
+EUREPOC-3385,4/17/2024,BLR,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,Belarusian Cyberpartisans disrupted the heating system of the Belarusian chemical plant Hrodna Azot on 17 April 2024,6.0,,,,eurepoc
+EUREPOC-3395,4/18/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown hackers disrupted digital municipal services in the French town of Floirac in April 2024,4.0,,,,eurepoc
+EUREPOC-3406,4/22/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown hackers encrypted the network of the French municipality of Albi on 22 April 2024,4.0,,,,eurepoc
+EUREPOC-3435,4/25/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown hackers disrupted the digital services of the French municipality of Gravelines on 25 April 2024,4.0,,,,eurepoc
+EUREPOC-3464,4/30/2024,FIN,T-BA,Cyber,Data theft;Hijacking with Misuse;Data theft;Hijacking with Misuse,Unknown hackers gained access to the computer network of the city of helsinki's education department beginning on at least 30 April 2024,3.0,,,,eurepoc
+EUREPOC-3494,5/1/2024,BEL,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,Unknown threat actor targets city of Brussels and leaked personal data in May 2024,3.0,,,,eurepoc
+EUREPOC-3445,5/3/2024,RUS,T-BA,Cyber,Disruption,Ukraine's Main Intelligence Directorate (HUR) allegedly blocked internet access in Tatarstan with DDoS attack on 3 May 2024,1.0,,,,eurepoc
+EUREPOC-3446,5/5/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Lapsus$ Hacker Group Compromised Subsidiary Engie Home Services of French Energy Provider Engie on 5 May 2024,3.0,,,,eurepoc
+EUREPOC-3498,5/5/2024,NLD,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,"Unknown Cybercriminals Encrypt Systems of Dutch communications company AddComm in Ransomware Attack Beginning on 5 May 2024, stealing data from Dutch Bank ABN AMRO and regional tax authority",5.0,,,,eurepoc
+EUREPOC-3473,5/7/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,The Main Intelligence Directorate of the Ministry of Defence of Ukraine (HUR) disrupted the Russian software developer 1C and the cloud provider Cloud4y beginning on 7 May 2024,4.0,,,,eurepoc
+EUREPOC-3458,5/9/2024,LVA,T-BA,Cyber,Hijacking with Misuse,Russian hackers allegedly hacked an unknown partner company of the Latvian Internet and television provider Balticom and used it to broadcast the Russian Victory Day celebrations on Latvian television on 9 May 2024,2.0,,,,eurepoc
+EUREPOC-3456,5/9/2024,RUS,T-BA,Cyber,Hijacking with Misuse,The hacker group Anonymous is said to have disrupted smart TV in certain cities in Siberia during the broadcast of the Victory Day celebrations on 9 May 2024,2.0,,,,eurepoc
+EUREPOC-3468,5/10/2024,FRA,T-BN,Cyber,Hijacking with Misuse,Unknown hackers gained access to the X account of French sports minister Amélie Oudéa-Castéra on 10 May 2024,2.0,,,,eurepoc
+EUREPOC-3478,5/11/2024,DEU,T-BA,Cyber,Hijacking without Misuse,Unknown hackers gained access to the network of the German agricultural machinery manufacturer LEMKEN beginning on 11 May 2024,1.0,,,,eurepoc
+EUREPOC-3558,5/20/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,Unidentified Threat Actors Deployed Ransomware on Systems of French insurer Uniprévoyance on 20 May 2024,3.0,,,,eurepoc
+EUREPOC-3514,5/21/2024,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown actor gained access to the systems of the BBC Pension Scheme on 21 May 2024,3.0,,,,eurepoc
+EUREPOC-3492,5/22/2024,DNK,T-BA,Cyber,Disruption,Unknown hackers disrupted the Danish digital identification system MitID on 22 May 2024,1.0,,,,eurepoc
+EUREPOC-3496,5/23/2024,DEU,T-BA,Cyber,Disruption,Unknown threat actor targets the state government of Mecklenburg-Western Pomerania with DDoS Attacks on 23 May 2024,1.0,,,,eurepoc
+EUREPOC-3502,5/25/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,The hacker group Head Mare claims to have attacked Russia's largest delivery company CDEK with ransomware in May 2024 ,4.0,,,,eurepoc
+EUREPOC-3501,5/26/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown hackers encrypted the network of the French city  Dammartin-en-Goële on 26 May 2024,4.0,,,,eurepoc
+EUREPOC-3520,5/31/2024,POL,T-BA,Cyber,Hijacking with Misuse,Russian Attackers target the Polish news agency PAP On 31 May 2024,2.0,,,,eurepoc
+EUREPOC-3515,5/31/2024,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,"Unknown Attackers Gained Access To The IT Systems Of Billericay School In Essex, UK, On 31 May 2024",4.0,,,,eurepoc
+EUREPOC-3539,6/1/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown hackers disrupt services of Russian supermarket chain Verny on 1 June 2024,4.0,,,,eurepoc
+EUREPOC-3571,6/1/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown threat actor compromised data of French Geopost in June 2024,3.0,,,,eurepoc
+EUREPOC-4161,6/1/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,"Unknown threat actors stole Microsoft Azure account credentials from automotive, chemical, and industrial manufacturing companies in Europe beginning in June 2024",3.0,,,,eurepoc
+EUREPOC-3521,6/3/2024,GBR,T-BN,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse;Ransomware,Qilin Ransomware Group Targeted Healthcare Provider Synnovis in London With Ransomware Attack On 3 June 2024,5.0,,,,eurepoc
+EUREPOC-3546,6/4/2024,GBR,T-BN,Cyber,Hijacking with Misuse,British crypto market Lykke UK suspended all processing after the theft of $22 million on its plattform on 4 June 2024,2.0,,,,eurepoc
+EUREPOC-3531,6/6/2024,NLD,T-BN,Cyber,Disruption,Pro-Russia group HackNeT targets dutch party websites with DDoS attack on 6 June 2024,1.0,,,,eurepoc
+EUREPOC-3765,6/7/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,"French cybercriminal group, French Hackers Squad, stole personal information from around 50,000 people and companies via an unnamed partner of the French telecommunications company SFR on 7 June 2024",3.0,,,,eurepoc
+EUREPOC-3554,6/11/2024,BEL,T-BN,Cyber,Disruption,Flemish Regional Employment Agency VDAB hit by DDoS attack on 11 June 2024,1.0,,,,eurepoc
+EUREPOC-3553,6/12/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,The Main Intelligence Directorate of the Ministry of Defense of Ukraine (HUR) disrupted three Russian airports and the State Duma of the Stavropol Region on 12 June 2024,3.0,,,,eurepoc
+EUREPOC-3563,6/15/2024,FRA,T-BN,Cyber,Disruption,Russian hacker group NoName057(16) allegedly responsible for DDoS attacks on multiple websites of the French government between 16 and 17 June 2024,1.0,,,,eurepoc
+EUREPOC-3567,6/18/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown threat actor targets German Agatharied Hospital on 18 June 2024,4.0,,,,eurepoc
+EUREPOC-3580,6/24/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat actors paralyzed the servers of the French town Fleury-les-Aubrais on 24 June 2024,4.0,,,,eurepoc
+EUREPOC-3589,6/26/2024,DEU,T-BA,Cyber,Hijacking without Misuse,"Russian State-Sponsored Hacker Group APT29 (aka Midnight Blizzard, Cozy Bear, Nobelium) targeted German Software company TeamViewer on 26 June 2024",1.0,,,,eurepoc
+EUREPOC-4130,7/1/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Unknown Threat Actors Stole Credentials of Employees of 30 Companies Across 12 Industries Worldwide Beginning in Early July 2024,3.0,,,,eurepoc
+EUREPOC-3633,7/1/2024,FRA,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse;Ransomware,Lockbit allegedly stole administrative documents from French department Pays de la Loire in ransomware attack around 19 July 2024,3.0,,,,eurepoc
+EUREPOC-3698,7/1/2024,RUS,T-BA,Cyber,Hijacking with Misuse,Chinese threat actor APT31 launched an espionage campaign against Russian government organizations and IT companies at the end of July,2.0,,,,eurepoc
+EUREPOC-3605,7/6/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,"Unknown actors targeted The Frankfurt University of Applied Sciences, Germany, On 6 July 2024",4.0,,,,eurepoc
+EUREPOC-3627,7/13/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown attacker targeted German garbage collection service company MERB in July 2024,4.0,,,,eurepoc
+EUREPOC-3637,7/13/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown attackers target german thermotechnology manufacturer AKG on 13 July 2024,4.0,,,,eurepoc
+EUREPOC-3629,7/14/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Unknown Attackers Gained Unauthorized Access To German Blockchain Identity Platform Fractal ID Employee Account To Steal User Data On 14 July 2024,4.0,,,,eurepoc
+EUREPOC-3626,7/15/2024,RUS,T-BA,Cyber,Hijacking with Misuse,Main Intelligence Directorate of the Ministry of Defense of Ukraine (HUR) in cooperation with volunteer hackers targeted web resources and defaced websites of 100 Russian websites on 15 July 2024,2.0,,,,eurepoc
+EUREPOC-3869,7/16/2024,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,"Unknown Threat Actors launched a ransomware attack on Lancaster Royal Grammar School in the United Kingdom on July 16, 2024",4.0,,,,eurepoc
+EUREPOC-3642,7/23/2024,RUS,T-BA,Cyber,Disruption,Ukraine's Military Intelligence Claims Responsibility for DDoS Attacks on Russian Banks on 23 July 2024,1.0,,,,eurepoc
+EUREPOC-3740,7/25/2024,GBR,T-BN,Cyber,Hijacking without Misuse,Unknown attackers hit the Canvey Infant School (United Kingdom) on August 2024,1.0,,,,eurepoc
+EUREPOC-3651,7/26/2024,RUS,T-BA,Cyber,Data theft & Doxing;Disruption;Hijacking with Misuse,Russian IT service provider Avanpost breached by pro-Ukrainian Cyber Anarchy Squad on 26 July 2024,5.0,,,,eurepoc
+EUREPOC-3703,8/1/2024,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking without Misuse,Ukrainian cyber hacktivists from the BO team targeted the Russian Internet provider Vega in August 2024,6.0,,,,eurepoc
+EUREPOC-3750,8/1/2024,DEU,T-BA,Cyber,Disruption;Hijacking without Misuse,Unknown Threat Actors Hack German Air Navigation Service Provider Deutsche Flugsicherung in Late August 2024,2.0,,,,eurepoc
+EUREPOC-3686,8/2/2024,BEL,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,Unknown hackers targeted Brussels Institute for Journalism and Communication (IHECS) with ransomware on 2 August 2024,5.0,,,,eurepoc
+EUREPOC-3677,8/3/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,The Brain Cipher group launches a ransomware attack on the Reunion des Musees Nationaux (RMN) on 4 August in 2024,4.0,,,,eurepoc
+EUREPOC-3680,8/4/2024,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,Unknown hackers breached Systems of mobile device management company Mobile Guardian on 4 August 2024,4.0,,,,eurepoc
+EUREPOC-3699,8/6/2024,POL,T-BA,Cyber,Data theft & Doxing;Hijacking with Misuse,"Polish Anti Doping Agency (POLADA) hacked by Russian hacker group Beregini, leaked on 6 August 2024",3.0,,,,eurepoc
+EUREPOC-3691,8/6/2024,GBR,T-BN,Cyber,Disruption,Unknown actors conducted an DDoS attack on the website of the Port of Tyne on 6 August in 2024,1.0,,,,eurepoc
+EUREPOC-3683,8/7/2024,NLD,T-BN,Cyber,Hijacking with Misuse,Nexera DeFi Protocol victim of financial theft on 7 August 2024,2.0,,,,eurepoc
+EUREPOC-3689,8/8/2024,RUS,T-BA,Cyber,Disruption,Unknown actor conducted an DDoS attack on Russia's Kursk region on 8 August 2024,1.0,,,,eurepoc
+EUREPOC-3725,8/11/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Ransomware Group RansomHouse gained access to the systems of Paris-Saclay University and infected internal systems with ransomware on 11 August 2024,4.0,,,,eurepoc
+EUREPOC-3756,8/15/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown hackers attacked the French ERP software provider Octave on 16 August 2024,4.0,,,,eurepoc
+EUREPOC-3742,8/18/2024,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,RansomHub Group targets British Company Banham Poultry with Cyber Attack on 18 August 2024,3.0,,,,eurepoc
+EUREPOC-3715,8/21/2024,RUS,T-BA,Cyber,Disruption,Unknown hackers disrupted a Russian telecommunications operator on 21 August 2024,1.0,,,,eurepoc
+EUREPOC-3729,8/24/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,Members of Ukraine's Main Intelligence Directorate targeted Russian communication and internet service providers on 24 August 2024 ,4.0,,,,eurepoc
+EUREPOC-3736,8/25/2024,FRA,T-BN,Cyber,Disruption,The Malaysian hacktivist group RipperSec disrupted the website of the French comparison website PriceBank on 25 August 2024,1.0,,,,eurepoc
+EUREPOC-3735,8/25/2024,FRA,T-BN,Cyber,Disruption,State-sponsored hacktivist group People's Cyber Army of Russia in collaboration with the pro-Russian hacktivist group disrupted the website of the Supreme Court of France and the Administrative Court of Paris on 25 August 2024,1.0,,,,eurepoc
+EUREPOC-3734,8/25/2024,FRA,T-BN,Cyber,Disruption,The state-sponsored hacktivist group People's Cyber Army of Russia disrupted the website of the Federation of Energy and Digital Infrastructure of Haute-Savoie (Syane) on 25 August 2024,1.0,,,,eurepoc
+EUREPOC-3733,8/25/2024,FRA,T-BN,Cyber,Disruption,Unnamed hacktivists disrupted multiple french websites with DDOS Attacks following the arrest of Telegram Founder Pavel Durov on 24 August 2024,1.0,,,,eurepoc
+EUREPOC-3754,8/27/2024,DEU,T-BA,Cyber,Disruption,Unknown Hackers Engaged in DDoS Attack on the Website of the German AfD Party in Brandenburg on 27 August 2024,2.0,,,,eurepoc
+EUREPOC-3762,9/1/2024,FRA,T-BN,Cyber,Hijacking without Misuse,Unknown hackers attacked the City Hall servers from French Val-de-Reuil in early September 2024,1.0,,,,eurepoc
+EUREPOC-3753,9/1/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown Threat Actors Disrupt IT Systems at German Hospital Operator Wertachkliniken Bobingen and Schwabmünchen on 1 September 2024,4.0,,,,eurepoc
+EUREPOC-3767,9/1/2024,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat actors attacked British Charles Darwin School in Biggin Hill in September 2024,4.0,,,,eurepoc
+EUREPOC-3784,9/1/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,"Data breach targeting French persion scheme CNAV affected 370,000 retirement beneficiaries in September 2024 ",3.0,,,,eurepoc
+EUREPOC-3827,9/1/2024,DEU,T-BA,Cyber,Disruption;Hijacking without Misuse;Ransomware,Unknown threat actors attacked German VBG insurance with ransomware in September 2024,3.0,,,,eurepoc
+EUREPOC-3764,9/2/2024,GBR,T-BN,Cyber,Hijacking without Misuse,Unknown hackers infiltrated the the systems of Transport for London in September 2024,1.0,,,,eurepoc
+EUREPOC-3758,9/2/2024,FRA,T-BN,Cyber,Disruption,"Pro-Russian hacktivist group Noname057 attacked the websites of several French municipalities, cities, and companies at the beginning of September 2024",1.0,,,,eurepoc
+EUREPOC-3763,9/4/2024,GBR,T-BN,Cyber,Hijacking without Misuse,Unknown hackers infiltrated the systems of Tewkesbury Borough Council on September 2024,1.0,,,,eurepoc
+EUREPOC-3547,9/5/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Unknown threat actor gained access to the systems of German christan-democratic party CDU in mid-May 2024,4.0,,,,eurepoc
+EUREPOC-3779,9/8/2024,FRA,T-BN,Cyber,Disruption;Hijacking with Misuse, Unknown Hackers Breached IT Systems of French City Isbergues Potentially Compromising Personal Data on 8 September 2024,4.0,,,,eurepoc
+EUREPOC-3785,9/11/2024,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse,Hunters International claimed to have breached London branch of Industrial and Commercial Bank of China (ICBC) in September 2024,4.0,,,,eurepoc
+EUREPOC-3788,9/16/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown threat actors attacked two schools in Düren with Ransomware on Monday 16 September 2024,4.0,,,,eurepoc
+EUREPOC-3822,9/16/2024,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown Hackers Deploy Ransomware Against UK-Based Fylde Coast Academy Trust Since September 2024,4.0,,,,eurepoc
+EUREPOC-3922,9/22/2024,DEU,T-BA,Cyber,Not available,Unknown Threat Actors Launched a Cyberattack Against German Precision Engineering Company Schumag AG in September 2024,0.0,,,,eurepoc
+EUREPOC-3873,9/23/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,"Ukrainian military intelligence HUR Cyber Corps wiped data on 800 Russian servers of military, administrative, and financial institutions that support Russia's aggression against Ukraine between September 23 and 26, 2024",4.0,,,,eurepoc
+EUREPOC-3884,9/25/2024,GBR,T-BN,Cyber,Disruption;Hijacking with Misuse,"Unknown Threat Actor Compromised Public Wi-Fi at Major UK Railway Stations, Displaying Terror Messages on 25 September 2024",4.0,,,,eurepoc
+EUREPOC-3896,10/1/2024,DEU,T-BA,Cyber,Data theft, Unknown Threat Actors gained access to I-MED Radiology patient portal in late September 2024,1.0,,,,eurepoc
+EUREPOC-3900,10/7/2024,RUS,T-BA,Cyber,Disruption;Hijacking with Misuse,"Pro-Ukrainian hacking group ""Sudo rm-RF"" deleted all data from Russian state television company VGTRK in Russia on 7 October 2024",3.0,,,,eurepoc
+EUREPOC-3902,10/7/2024,BEL,T-BN,Cyber,Disruption,Russian state-sponsored hacker group NoName057(16) disrupted several government websites in Belgium beginning on 7 October 2024,2.0,,,,eurepoc
+EUREPOC-3917,10/7/2024,RUS,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse,"Ukrainian Military Intelligence HUR and Hacktivists ""VO Team"" Attacked Russian Digital Court System Pravosudie on 7 October 2024",4.0,,,,eurepoc
+EUREPOC-3915,10/8/2024,DEU,T-BA,Cyber,Hijacking without Misuse,"Unknown Threat Actors Breached the Systems of Verbandsgemeinde Elbe-Heide in Germany, Causing Precautionary Shutdown of All Systems on 8 October 2024",1.0,,,,eurepoc
+EUREPOC-3927,10/10/2024,FRA,T-BN,Cyber,Data theft & Doxing,Cybercriminals Stole Personal Data of Students and Staff From Pantheon-Sorbonne University in France Between 10 October 2024 and 15 October 2024,2.0,,,,eurepoc
+EUREPOC-3937,10/13/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Ransomware,Unknown Threat Actors Launched a Ransomware Attack on Johannesstift Diakonie in Germany on 13 October 2024,4.0,,,,eurepoc
+EUREPOC-3964,10/14/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown Perpetrators Compromised IT Network of Clairefontaine-en-Yvelines Town Hall on 14 October 2024,3.0,,,,eurepoc
+EUREPOC-3948,10/16/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown Threat Actors Breached Sofinco's Computer Systems and Leaked Customer Data on 16 October 2024,3.0,,,,eurepoc
+EUREPOC-3955,10/19/2024,FRA,T-BN,Cyber,Disruption;Hijacking without Misuse,Unknown Threat Actors Compromised the Online Control System of the Cooperative of Exploitation and Distribution of Pharmaceuticals Brittany Atlantic in France from 19 October 2024,2.0,,,,eurepoc
+EUREPOC-3986,10/21/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse,Unknown Threat Actors Breached French Telecom Free’s Data Management Systems in October 2024,3.0,,,,eurepoc
+EUREPOC-3990,10/23/2024,DEU,T-BA,Cyber,Data theft;Disruption;Hijacking with Misuse;Ransomware,"Unknown Threat Actors Attacked Seven Secondary Schools in the District of Kitzingen, Germany, by Breaching Their IT Systems on 23 October 2024",5.0,,,,eurepoc
+EUREPOC-3977,10/23/2024,DEU,T-BA,Cyber,Hijacking with Misuse,"Unknown Hackers Defaced the Websites of Bold Medya and Turkishminute, Displaying the Names of Those Who Lost Their Lives in the Coup Attempt of 15 July 2016, on 23 October 2024",2.0,,,,eurepoc
+EUREPOC-4004,10/28/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse;Disruption;Hijacking with Misuse,German Pharmaceutical Wholesaler AEP Had Its Systems Encrypted By Unknown Hackers On 28 October 2024,3.0,,,,eurepoc
+EUREPOC-4063,11/1/2024,FRA,T-BN,Cyber,Data theft,"Unknown threat actors stole data from Direct Assurance and its supplier, affecting 6,000 customers and 10,000 prospects, by hacking into the supplier's computer system in November 2024",1.0,,,,eurepoc
+EUREPOC-4003,11/1/2024,GBR,T-BN,Cyber,Disruption,Russian State-Sponsored Hacker Group Noname057(16) Launched A DDoS Campaign On Several Local UK Authorities Between 1 And 3 November 2024,1.0,,,,eurepoc
+EUREPOC-4039,11/12/2024,DEU,T-BA,Cyber,Data theft;Hijacking with Misuse,Prorussian hacking group Indohaxsec based in Indonesia gained access to the network of the Federal Statistical Office of Germany and offered to sell stolen data for 250 USD on the darknet,4.0,,,,eurepoc
+EUREPOC-4074,11/17/2024,FRA,T-BN,Cyber,Data theft;Disruption;Hijacking with Misuse,Unknown threat actors breached and encrypted the computer systems of Haute-Garonne Chamber of Agriculture in mid-November 2024,5.0,,,,eurepoc
+EUREPOC-4064,11/18/2024,FRA,T-BN,Cyber,Disruption;Hijacking without Misuse,Unknown threat actors disrupted the Lozère Chamber of Agriculture in France on 18 November 2024,3.0,,,,eurepoc
+EUREPOC-4075,11/18/2024,FRA,T-BN,Cyber,Data theft;Disruption,Unknown threat actors breached and blocked computer systems of Occitanie’s agricultural chambers in mid-November 2024,3.0,,,,eurepoc
+EUREPOC-4073,11/22/2024,DEU,T-BA,Cyber,Disruption,Apparently pro-palestianian group Mr Hamza launched DDoS attacks on websites of several German security authorities on 22 November 2024,1.0,,,,eurepoc
+EUREPOC-4079,11/23/2024,FRA,T-BN,Cyber,Data theft & Doxing;Hijacking with Misuse,Near2tlg gained access into the extranet of the HR department of the Bank of France,3.0,,,,eurepoc
+EUREPOC-4100,11/25/2024,DEU,T-BA,Cyber,Disruption;Hijacking with Misuse,Unknown threat actors encrypted the electronic systems of three medical practices and their branches at the Hofer Medical Center in Germany on 25 November 2024,2.0,,,,eurepoc
+EUREPOC-4115,12/4/2024,GBR,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,"Black Basta Ransomware Gang Breached BT Conferencing Business Division, Stealing 500GB of Data, Including Financial and Organizational Data, on 4 December 2024",3.0,,,,eurepoc
+EUREPOC-4152,12/8/2024,DEU,T-BA,Cyber,Hijacking without Misuse,"Unknown threat actors gained access to Ingolstädter Klinikum in Germany beginning on December 8, 2024",1.0,,,,eurepoc
+EUREPOC-4156,12/8/2024,FRA,T-BN,Cyber,Data theft;Hijacking with Misuse;Ransomware,Ransomware group Hunters International stole data from French digital services company Ecritel on 8 December 2024,3.0,,,,eurepoc
+EUREPOC-4117,12/9/2024,DNK,T-BA,Cyber,Disruption,Unknown threat actors carried out a DDoS cyberattack against presumably multiple Danish municipalities on 9 December 2024,0.0,,,,eurepoc
+EUREPOC-4155,12/17/2024,DEU,T-BA,Cyber,Disruption,Russian threat actor NoName057(16) launched DDoS campaign against German companies on 17 December 2024,1.0,,,,eurepoc
+DRN-2026-001,3/23/2026,,T-BA,Air/Hybrid,Drone incursion,| date = 23 March 2026 – present,,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-002,3/23/2026,EST,T-BA,Air/Hybrid,Drone incursion,"The first known incident in the series was reported in Lithuania on 23 March, followed by further crashes in Latvia and Estonia on 25 March. On 7 May, two suspected stray Ukrainian drones entered Latvia from Russia, one of them exploding at an oil storage facility in Rēzekne. The Baltic governments ",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-006,3/23/2026,EST,T-BA,Air/Hybrid,Drone incursion,"On 23 March 2026, a Ukrainian drone crashed near Lake Lavysas in the Varėna district of Lithuania. The Centre for Eastern Studies reported that the drone likely veered off course during an attack on the Russian oil terminal in Primorsk, possibly as a result of Russian electronic warfare measures. Re",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-007,3/25/2026,EST,T-BA,Air/Hybrid,Drone incursion,"On 25 March, two Ukrainian military drones entered the airspace of Latvia and Estonia from Russia. According to Reuters, the drones were believed by Latvian and Estonian authorities to have been part of a wider Ukrainian attack on Russia and landed around the same time that Russian officials reporte",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-003,3/25/2026,FIN,T-BA,Air/Hybrid,Drone incursion,"In March 2026, Ukraine intensified long-range drone attacks on Russian oil refineries and export infrastructure. Reuters reported that the attacks on Ust-Luga and Primorsk, two major Russian export terminals on the Baltic Sea, were among the largest Ukrainian strikes on Russian oil export facilities",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-004,3/25/2026,,T-BA,Air/Hybrid,Drone incursion,"Ukraine's Security Service of Ukraine (SBU) said its drones had struck targets in Ust-Luga, damaging oil loading stands and a tank park containing crude oil and petroleum products. Reuters reported that Ust-Luga and Primorsk had briefly resumed exports after earlier attacks before the 25 March strik",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-009,3/29/2026,FIN,T-BA,Air/Hybrid,Drone incursion,"On 29 March 2026, Finnish authorities reported a suspected territorial violation by unmanned aerial vehicles in the southeast of the country. The Finnish Air Force identified one of the drones as a Ukrainian AN-196, while two drones fell in eastern Finland near Kouvola.",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-000,3/29/2026,FIN,T-BA,Air/Hybrid,Drone incursion,"| caption = Remains of an An-196 Liutyi drone in Kouvola, Finland on 29 March",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-024,3/31/2026,RUS,T-BA,Air/Hybrid,Drone incursion,"Russian officials also suggested that the Baltic states may have allowed Ukrainian drones to use their airspace for attacks on Russian targets. On 31 March, Kremlin spokesman Dmitry Peskov said Russia would respond if other countries provided their airspace for what he called hostile activity agains",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-008,3/31/2026,EST,T-BA,Air/Hybrid,Drone incursion,"On 31 March, Estonia and Latvia detected foreign drone activity near their borders with Russia. Reuters reported that the incidents occurred as further drone activity unsettled NATO's eastern flank, while Finnish border guards also found a drone near Finland's border.",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-005,3/31/2026,,T-BA,Air/Hybrid,Drone incursion,"On 31 March, Reuters reported that Ukrainian drones had struck Ust-Luga for the fifth time in ten days, with industry sources saying that Transneft crude oil loading facilities had been hit. Authorities said the port had been attacked on 22, 25, 27, 29 and 31 March, forcing suspensions of export ope",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-025,4/10/2026,EST,T-BA,Air/Hybrid,Drone incursion,"On 10 April, the foreign ministers of Estonia, Latvia and Lithuania issued a joint statement rejecting Russian allegations that the Baltic states had allowed their territory or airspace to be used for Ukrainian drone attacks against Russia. The ministers said the claims were part of a Russian disinf",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-010,5/3/2026,FIN,T-BA,Air/Hybrid,Drone incursion,"A further suspected airspace violation was reported in southeastern Finland on 3 May, when an unmanned aerial vehicle was observed near Virolahti and left Finnish airspace towards Russia. Finnish public broadcaster Yle said the incident occurred as Ukraine attacked the Russian oil port of Primorsk, ",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-026,5/7/2026,LTU,T-BA,Air/Hybrid,Drone incursion,"Following the 7 May incident, Latvia and Lithuania called on NATO to strengthen air defence in the Baltic region. Sprūds said that Baltic airspace was shared NATO airspace and that military units were needed in the region. Lithuanian Defence Minister Robertas Kaunas said NATO should place particular",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-011,5/7/2026,LVA,T-BA,Air/Hybrid,Drone incursion,"On 7 May 2026, two suspected stray Ukrainian drones entered Latvia from Russia and crashed on Latvian territory. Latvian Defence Minister Andris Sprūds said they had probably been launched by Ukraine against targets in Russia and had fallen accidentally on the wrong side of the border.",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-016,5/17/2026,LTU,T-BA,Air/Hybrid,Drone incursion,"On 17 May, Lithuanian authorities reported that a drone had crashed in a field near Samanė village in the Utena district, with initial assessments suggesting that it was a Ukrainian military aircraft. The drone had not been detected by Lithuanian military radar and was reported by local residents; e",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-012,5/17/2026,LVA,T-BA,Air/Hybrid,Drone incursion,"On 17 May, the Latvian National Armed Forces reported that an unmanned vehicle had entered Latvian airspace near the Russian border, prompting warnings in five border municipalities and the activation of air-defence units and NATO Baltic Air Policing aircraft. The drone later left Latvian territory.",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-020,5/19/2026,EST,T-BA,Air/Hybrid,Drone incursion,"On 19 May, a Romanian Air Force F-16 fighter jet, operating under NATO's Baltic Air Policing mission, intercepted and destroyed a suspected Ukrainian drone over Estonia. This marks the first time an unmanned aerial vehicle has been downed in Estonian territory by NATO aircraft since the conflict beg",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-013,5/19/2026,EST,T-BA,Air/Hybrid,Drone incursion,"On 19 May, concurrently with the shooting down of a drone in Estonia, a drone entering the Latvian airspace from Russia triggered an air alert in the border region with Russia. Railway traffic was brought to a halt, exams for ninth-grade school students were suspended and shops were closed down. It ",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-017,5/20/2026,LTU,T-BA,Air/Hybrid,Drone incursion,"On 20 May, Lithuania issued an air warning after a drone violated the country's airspace, prompting the temporary suspension of air traffic at Vilnius Airport, train services around the capital, and working of supermarkekts. This was the first air raid alarm that was issued after restoration of Lith",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-018,5/21/2026,LTU,T-BA,Air/Hybrid,Drone incursion,"Similar situation happened also one day later, on 21 May. In Utena County, there were issued an air warning alert. Some trains were stopped because of two objects detected by radards. NATO fighter jets were involved in the operation.",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-014,5/21/2026,BLR,T-BA,Air/Hybrid,Drone incursion,"On 21 May, Latvia and Lithuania both issued further drone alerts and scrambled NATO fighter jets. Lithuania's military was searching for two drones, while Latvia's armed forces said at least one drone had entered Latvian airspace from Belarus. The Latvian National Armed Forces later said the drone h",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-027,5/22/2026,BLR,T-BA,Air/Hybrid,Drone incursion,"On 22 May, the foreign ministers of Denmark, Estonia, Finland, Iceland, Latvia, Lithuania, Norway and Sweden issued a joint statement rejecting Russian and Belarusian allegations concerning airspace violations in the Nordic and Baltic region and condemning Russian threats to use force against Latvia",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-019,5/23/2026,BLR,T-BA,Air/Hybrid,Drone incursion,"In an ancillary incident on 23 May, a homemade drone flying in from Belarus was forced down by Lithuanian border guards in the Šalčininkai District after air force radar flagged the incoming threat. The aerial vehicle, tracking toward the Eišiškės border post, was neutralized by authorities before c",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-015,5/23/2026,LVA,T-BA,Air/Hybrid,Drone incursion,"On 23 May, LSM reported that a drone had crashed into Lake Drīdzis in Krāslava Municipality at around 08:00 and detonated on contact with the water. No injuries were reported; police and the National Armed Forces were deployed to inspect the crash site, while the armed forces said their sensors had ",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-021,6/8/2026,LVA,T-BA,Air/Hybrid,Drone incursion,"On 8 June, a French Air Force Dassault Rafale fighter, deployed on the Baltic Air Policing mission, intercepted and destroyed a drone above the eastern village of Berzgale. While the Latvian military refrained from identifying the drone's exact origin, they noted it had crossed into Latvian airspace",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-022,8/14/2026,EST,T-BA,Air/Hybrid,Drone incursion,"Aircraft from NATO's Baltic Air Policing patrol shot down a ""foreign drone"" on 14 August over eastern Latvia. Two Italian Eurofighter aircraft took off to face the threat from Šiauliai, Lithuania, supported by two Turkish F-16s from Ämari, Estonia. The UAV was eventually shot down by an Italian figh",,,,,baltic_drone_incursions_2026_wikitext.json
+DRN-2026-023,9/2/2026,FIN,T-BA,Air/Hybrid,Drone incursion,"On 2 September, a drone was discovered on the shores near the city of Porvoo, southern Finland. Two days later, the Finnish Border Guard announced that the drone was a Russian-made Geoscan 701. According to Finnish Defense Minister Antti Häkkänen, Russia had notified the country about the loose dron",,,,,baltic_drone_incursions_2026_wikitext.json

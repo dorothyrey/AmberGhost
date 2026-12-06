@@ -1,0 +1,325 @@
+@prefix ag: <https://amberghost.org/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://amberghost.org/ontology> a owl:Ontology ;
+    rdfs:label "AmberGhost Environmental & Mission-Space Ontology" ;
+    rdfs:comment "Official OWL/Turtle representation of the AmberGhost MDO Environmental Ontology." .
+
+# --- Core Ontology Classes ---
+ag:Domain a owl:Class ; rdfs:label "Operational Domain" .
+ag:NodeClass a owl:Class ; rdfs:label "Node Class" .
+ag:EdgeClass a owl:Class ; rdfs:label "Edge / Relationship Class" .
+ag:InfrastructureClass a owl:Class ; rdfs:label "Infrastructure Class" .
+ag:DependencyClass a owl:Class ; rdfs:label "Dependency Class" .
+ag:ActorClass a owl:Class ; rdfs:label "Actor Class" .
+ag:WarfightingFunction a owl:Class ; rdfs:label "Warfighting Function" .
+ag:OperationalCapability a owl:Class ; rdfs:label "Operational Capability" .
+ag:StrategicCorridor a owl:Class ; rdfs:label "Strategic Corridor" .
+ag:AtlasClass a owl:Class ; rdfs:label "Atlas Class" .
+
+# --- Object Properties ---
+ag:associatedWithDomain a owl:ObjectProperty ; rdfs:label "associated with domain" .
+ag:supportsInfrastructure a owl:ObjectProperty ; rdfs:label "supports infrastructure" .
+ag:hasDependency a owl:ObjectProperty ; rdfs:label "has dependency" .
+ag:locatedInCorridor a owl:ObjectProperty ; rdfs:label "located in corridor" .
+
+# --- Individuals & Crosswalks ---
+ag:InfrastructureClass_Transport_Infrastructure_0 a ag:InfrastructureClass ; rdfs:label "Transport Infrastructure" .
+ag:InfrastructureClass_Transport_Infrastructure_0 ag:associatedWithDomain "Land" .
+ag:InfrastructureClass_Maritime_Infrastructure_1 a ag:InfrastructureClass ; rdfs:label "Maritime Infrastructure" .
+ag:InfrastructureClass_Maritime_Infrastructure_1 ag:associatedWithDomain "Maritime" .
+ag:InfrastructureClass_Air_Infrastructure_2 a ag:InfrastructureClass ; rdfs:label "Air Infrastructure" .
+ag:InfrastructureClass_Air_Infrastructure_2 ag:associatedWithDomain "Air" .
+ag:InfrastructureClass_Space_Infrastructure_3 a ag:InfrastructureClass ; rdfs:label "Space Infrastructure" .
+ag:InfrastructureClass_Space_Infrastructure_3 ag:associatedWithDomain "Space" .
+ag:InfrastructureClass_Cyber_Infrastructure_4 a ag:InfrastructureClass ; rdfs:label "Cyber Infrastructure" .
+ag:InfrastructureClass_Cyber_Infrastructure_4 ag:associatedWithDomain "Cyber" .
+ag:InfrastructureClass_Information_Infrastructure_5 a ag:InfrastructureClass ; rdfs:label "Information Infrastructure" .
+ag:InfrastructureClass_Information_Infrastructure_5 ag:associatedWithDomain "Information" .
+ag:InfrastructureClass_Electromagnetic_Infrastructure_6 a ag:InfrastructureClass ; rdfs:label "Electromagnetic Infrastructure" .
+ag:InfrastructureClass_Electromagnetic_Infrastructure_6 ag:associatedWithDomain "Electromagnetic" .
+ag:InfrastructureClass_Nuclear_Infrastructure_7 a ag:InfrastructureClass ; rdfs:label "Nuclear Infrastructure" .
+ag:InfrastructureClass_Nuclear_Infrastructure_7 ag:associatedWithDomain "Nuclear" .
+ag:InfrastructureClass_Civil_Infrastructure_8 a ag:InfrastructureClass ; rdfs:label "Civil Infrastructure" .
+ag:InfrastructureClass_Civil_Infrastructure_8 ag:associatedWithDomain "Civil Infrastructure" .
+ag:InfrastructureClass_Governance_Infrastructure_9 a ag:InfrastructureClass ; rdfs:label "Governance Infrastructure" .
+ag:InfrastructureClass_Governance_Infrastructure_9 ag:associatedWithDomain "Political" .
+ag:InfrastructureClass_Military_Infrastructure_10 a ag:InfrastructureClass ; rdfs:label "Military Infrastructure" .
+ag:InfrastructureClass_Military_Infrastructure_10 ag:associatedWithDomain "Military" .
+ag:InfrastructureClass_Economic_Infrastructure_11 a ag:InfrastructureClass ; rdfs:label "Economic Infrastructure" .
+ag:InfrastructureClass_Economic_Infrastructure_11 ag:associatedWithDomain "Economic" .
+ag:InfrastructureClass_Intelligence_Infrastructure_12 a ag:InfrastructureClass ; rdfs:label "Intelligence Infrastructure" .
+ag:InfrastructureClass_Intelligence_Infrastructure_12 ag:associatedWithDomain "Intelligence" .
+ag:InfrastructureClass_Diplomatic_Infrastructure_13 a ag:InfrastructureClass ; rdfs:label "Diplomatic Infrastructure" .
+ag:InfrastructureClass_Diplomatic_Infrastructure_13 ag:associatedWithDomain "Diplomatic" .
+ag:InfrastructureClass_Technological_Infrastructure_14 a ag:InfrastructureClass ; rdfs:label "Technological Infrastructure" .
+ag:InfrastructureClass_Technological_Infrastructure_14 ag:associatedWithDomain "Technological" .
+ag:ActorClass_Land_Actors_0 a ag:ActorClass ; rdfs:label "Land Actors" .
+ag:ActorClass_Land_Actors_0 ag:associatedWithDomain "Land" .
+ag:ActorClass_Maritime_Actors_1 a ag:ActorClass ; rdfs:label "Maritime Actors" .
+ag:ActorClass_Maritime_Actors_1 ag:associatedWithDomain "Maritime" .
+ag:ActorClass_Air_Actors_2 a ag:ActorClass ; rdfs:label "Air Actors" .
+ag:ActorClass_Air_Actors_2 ag:associatedWithDomain "Air" .
+ag:ActorClass_Space_Actors_3 a ag:ActorClass ; rdfs:label "Space Actors" .
+ag:ActorClass_Space_Actors_3 ag:associatedWithDomain "Space" .
+ag:ActorClass_Cyber_Actors_4 a ag:ActorClass ; rdfs:label "Cyber Actors" .
+ag:ActorClass_Cyber_Actors_4 ag:associatedWithDomain "Cyber" .
+ag:ActorClass_Information_Actors_5 a ag:ActorClass ; rdfs:label "Information Actors" .
+ag:ActorClass_Information_Actors_5 ag:associatedWithDomain "Information" .
+ag:ActorClass_Electromagnetic_Actors_6 a ag:ActorClass ; rdfs:label "Electromagnetic Actors" .
+ag:ActorClass_Electromagnetic_Actors_6 ag:associatedWithDomain "Electromagnetic" .
+ag:ActorClass_Nuclear_Actors_7 a ag:ActorClass ; rdfs:label "Nuclear Actors" .
+ag:ActorClass_Nuclear_Actors_7 ag:associatedWithDomain "Nuclear" .
+ag:ActorClass_Civil_Infrastructure_Actors_8 a ag:ActorClass ; rdfs:label "Civil-Infrastructure Actors" .
+ag:ActorClass_Civil_Infrastructure_Actors_8 ag:associatedWithDomain "Civil Infrastructure" .
+ag:ActorClass_Political_Actors_9 a ag:ActorClass ; rdfs:label "Political Actors" .
+ag:ActorClass_Political_Actors_9 ag:associatedWithDomain "Political" .
+ag:ActorClass_Military_Actors_10 a ag:ActorClass ; rdfs:label "Military Actors" .
+ag:ActorClass_Military_Actors_10 ag:associatedWithDomain "Military" .
+ag:ActorClass_Economic_Actors_11 a ag:ActorClass ; rdfs:label "Economic Actors" .
+ag:ActorClass_Economic_Actors_11 ag:associatedWithDomain "Economic" .
+ag:ActorClass_Intelligence_Actors_12 a ag:ActorClass ; rdfs:label "Intelligence Actors" .
+ag:ActorClass_Intelligence_Actors_12 ag:associatedWithDomain "Intelligence" .
+ag:ActorClass_Diplomatic_Actors_13 a ag:ActorClass ; rdfs:label "Diplomatic Actors" .
+ag:ActorClass_Diplomatic_Actors_13 ag:associatedWithDomain "Diplomatic" .
+ag:ActorClass_Technological_Actors_14 a ag:ActorClass ; rdfs:label "Technological Actors" .
+ag:ActorClass_Technological_Actors_14 ag:associatedWithDomain "Technological" .
+ag:AtlasClass_Land_Atlas_0 a ag:AtlasClass ; rdfs:label "Land Atlas" .
+ag:AtlasClass_Land_Atlas_0 ag:associatedWithDomain "Land" .
+ag:AtlasClass_Maritime_Atlas_1 a ag:AtlasClass ; rdfs:label "Maritime Atlas" .
+ag:AtlasClass_Maritime_Atlas_1 ag:associatedWithDomain "Maritime" .
+ag:AtlasClass_Air_Atlas_2 a ag:AtlasClass ; rdfs:label "Air Atlas" .
+ag:AtlasClass_Air_Atlas_2 ag:associatedWithDomain "Air" .
+ag:AtlasClass_Space_Atlas_3 a ag:AtlasClass ; rdfs:label "Space Atlas" .
+ag:AtlasClass_Space_Atlas_3 ag:associatedWithDomain "Space" .
+ag:AtlasClass_Cyber_Atlas_4 a ag:AtlasClass ; rdfs:label "Cyber Atlas" .
+ag:AtlasClass_Cyber_Atlas_4 ag:associatedWithDomain "Cyber" .
+ag:AtlasClass_Information_Atlas_5 a ag:AtlasClass ; rdfs:label "Information Atlas" .
+ag:AtlasClass_Information_Atlas_5 ag:associatedWithDomain "Information" .
+ag:AtlasClass_Electromagnetic_Atlas_6 a ag:AtlasClass ; rdfs:label "Electromagnetic Atlas" .
+ag:AtlasClass_Electromagnetic_Atlas_6 ag:associatedWithDomain "Electromagnetic" .
+ag:AtlasClass_Nuclear_Atlas_7 a ag:AtlasClass ; rdfs:label "Nuclear Atlas" .
+ag:AtlasClass_Nuclear_Atlas_7 ag:associatedWithDomain "Nuclear" .
+ag:AtlasClass_Civil_Infrastructure_Atlas_8 a ag:AtlasClass ; rdfs:label "Civil-Infrastructure Atlas" .
+ag:AtlasClass_Civil_Infrastructure_Atlas_8 ag:associatedWithDomain "Civil Infrastructure" .
+ag:AtlasClass_Political_Atlas_9 a ag:AtlasClass ; rdfs:label "Political Atlas" .
+ag:AtlasClass_Political_Atlas_9 ag:associatedWithDomain "Political" .
+ag:AtlasClass_Military_Atlas_10 a ag:AtlasClass ; rdfs:label "Military Atlas" .
+ag:AtlasClass_Military_Atlas_10 ag:associatedWithDomain "Military" .
+ag:AtlasClass_Economic_Atlas_11 a ag:AtlasClass ; rdfs:label "Economic Atlas" .
+ag:AtlasClass_Economic_Atlas_11 ag:associatedWithDomain "Economic" .
+ag:AtlasClass_Intelligence_Atlas_12 a ag:AtlasClass ; rdfs:label "Intelligence Atlas" .
+ag:AtlasClass_Intelligence_Atlas_12 ag:associatedWithDomain "Intelligence" .
+ag:AtlasClass_Diplomatic_Atlas_13 a ag:AtlasClass ; rdfs:label "Diplomatic Atlas" .
+ag:AtlasClass_Diplomatic_Atlas_13 ag:associatedWithDomain "Diplomatic" .
+ag:AtlasClass_Technological_Atlas_14 a ag:AtlasClass ; rdfs:label "Technological Atlas" .
+ag:AtlasClass_Technological_Atlas_14 ag:associatedWithDomain "Technological" .
+ag:OperationalCapability_Land_Mobility_and_Reinforcement_0 a ag:OperationalCapability ; rdfs:label "Land Mobility and Reinforcement" .
+ag:OperationalCapability_Land_Mobility_and_Reinforcement_0 ag:associatedWithDomain "Land; Civil Infrastructure; Military" .
+ag:OperationalCapability_Maritime_Control_and_Protection_1 a ag:OperationalCapability ; rdfs:label "Maritime Control and Protection" .
+ag:OperationalCapability_Maritime_Control_and_Protection_1 ag:associatedWithDomain "Maritime; Intelligence; Electromagnetic; Military" .
+ag:OperationalCapability_Air_Operations_and_Defence_2 a ag:OperationalCapability ; rdfs:label "Air Operations and Defence" .
+ag:OperationalCapability_Air_Operations_and_Defence_2 ag:associatedWithDomain "Air; Electromagnetic; Intelligence; Military" .
+ag:OperationalCapability_Intelligence_Surveillance_and_Warning_3 a ag:OperationalCapability ; rdfs:label "Intelligence, Surveillance and Warning" .
+ag:OperationalCapability_Intelligence_Surveillance_and_Warning_3 ag:associatedWithDomain "Intelligence; Air; Maritime; Space; Cyber; Electromagnetic" .
+ag:OperationalCapability_Space_Support_and_Services_4 a ag:OperationalCapability ; rdfs:label "Space Support and Services" .
+ag:OperationalCapability_Space_Support_and_Services_4 ag:associatedWithDomain "Space; Intelligence; Cyber; Electromagnetic" .
+ag:OperationalCapability_Defensive_Cyber_and_Mission_Assurance_5 a ag:OperationalCapability ; rdfs:label "Defensive Cyber and Mission Assurance" .
+ag:OperationalCapability_Defensive_Cyber_and_Mission_Assurance_5 ag:associatedWithDomain "Cyber; Technological; Civil Infrastructure; Military" .
+ag:OperationalCapability_Strategic_Communications_and_Warning_6 a ag:OperationalCapability ; rdfs:label "Strategic Communications and Warning" .
+ag:OperationalCapability_Strategic_Communications_and_Warning_6 ag:associatedWithDomain "Information; Political; Intelligence; Diplomatic" .
+ag:OperationalCapability_Electromagnetic_and_Navigation_Operations_7 a ag:OperationalCapability ; rdfs:label "Electromagnetic and Navigation Operations" .
+ag:OperationalCapability_Electromagnetic_and_Navigation_Operations_7 ag:associatedWithDomain "Electromagnetic; Air; Maritime; Space; Cyber" .
+ag:OperationalCapability_CBRN_and_Nuclear_Consequence_Management_8 a ag:OperationalCapability ; rdfs:label "CBRN and Nuclear Consequence Management" .
+ag:OperationalCapability_CBRN_and_Nuclear_Consequence_Management_8 ag:associatedWithDomain "Nuclear; Civil Infrastructure; Military; Intelligence" .
+ag:OperationalCapability_Civil_and_Infrastructure_Resilience_9 a ag:OperationalCapability ; rdfs:label "Civil and Infrastructure Resilience" .
+ag:OperationalCapability_Civil_and_Infrastructure_Resilience_9 ag:associatedWithDomain "Civil Infrastructure; Land; Economic; Political" .
+ag:OperationalCapability_Governance_Consultation_and_Coordination_10 a ag:OperationalCapability ; rdfs:label "Governance, Consultation and Coordination" .
+ag:OperationalCapability_Governance_Consultation_and_Coordination_10 ag:associatedWithDomain "Political; Diplomatic; Information; Military" .
+ag:OperationalCapability_Deterrence_and_Collective_Defence_11 a ag:OperationalCapability ; rdfs:label "Deterrence and Collective Defence" .
+ag:OperationalCapability_Deterrence_and_Collective_Defence_11 ag:associatedWithDomain "Military; Nuclear; Land; Maritime; Air; Space; Cyber" .
+ag:OperationalCapability_Economic_Energy_and_Supply_Resilience_12 a ag:OperationalCapability ; rdfs:label "Economic, Energy and Supply Resilience" .
+ag:OperationalCapability_Economic_Energy_and_Supply_Resilience_12 ag:associatedWithDomain "Economic; Civil Infrastructure; Maritime; Land; Cyber" .
+ag:OperationalCapability_Autonomous_and_Advanced_Technology_Operations_13 a ag:OperationalCapability ; rdfs:label "Autonomous and Advanced Technology Operations" .
+ag:OperationalCapability_Autonomous_and_Advanced_Technology_Operations_13 ag:associatedWithDomain "Technological; Maritime; Land; Space; Cyber; Intelligence" .
+ag:OperationalCapability_Host_Nation_and_Basing_Support_14 a ag:OperationalCapability ; rdfs:label "Host-Nation and Basing Support" .
+ag:OperationalCapability_Host_Nation_and_Basing_Support_14 ag:associatedWithDomain "Land; Political; Diplomatic; Military; Civil Infrastructure" .
+ag:OperationalCapability_Maritime_Cable_and_Seabed_Security_15 a ag:OperationalCapability ; rdfs:label "Maritime Cable and Seabed Security" .
+ag:OperationalCapability_Maritime_Cable_and_Seabed_Security_15 ag:associatedWithDomain "Maritime; Cyber; Intelligence; Electromagnetic" .
+ag:OperationalCapability_Aid_to_Civil_Authorities_16 a ag:OperationalCapability ; rdfs:label "Aid to Civil Authorities" .
+ag:OperationalCapability_Aid_to_Civil_Authorities_16 ag:associatedWithDomain "Military; Civil Infrastructure; Political; Nuclear" .
+ag:StrategicCorridor_North_Sea_Corridor_0 a ag:StrategicCorridor ; rdfs:label "North Sea Corridor" .
+ag:StrategicCorridor_North_Sea_Corridor_1 a ag:StrategicCorridor ; rdfs:label "North Sea Corridor" .
+ag:StrategicCorridor_North_Sea_Corridor_2 a ag:StrategicCorridor ; rdfs:label "North Sea Corridor" .
+ag:StrategicCorridor_North_Sea_Corridor_3 a ag:StrategicCorridor ; rdfs:label "North Sea Corridor" .
+ag:StrategicCorridor_North_Sea_Corridor_4 a ag:StrategicCorridor ; rdfs:label "North Sea Corridor" .
+ag:StrategicCorridor_North_Sea_Corridor_5 a ag:StrategicCorridor ; rdfs:label "North Sea Corridor" .
+ag:StrategicCorridor_Baltic_Sea_Corridor_6 a ag:StrategicCorridor ; rdfs:label "Baltic Sea Corridor" .
+ag:StrategicCorridor_Baltic_Sea_Corridor_7 a ag:StrategicCorridor ; rdfs:label "Baltic Sea Corridor" .
+ag:StrategicCorridor_Baltic_Sea_Corridor_8 a ag:StrategicCorridor ; rdfs:label "Baltic Sea Corridor" .
+ag:StrategicCorridor_Baltic_Sea_Corridor_9 a ag:StrategicCorridor ; rdfs:label "Baltic Sea Corridor" .
+ag:StrategicCorridor_Baltic_Sea_Corridor_10 a ag:StrategicCorridor ; rdfs:label "Baltic Sea Corridor" .
+ag:StrategicCorridor_Baltic_Sea_Corridor_11 a ag:StrategicCorridor ; rdfs:label "Baltic Sea Corridor" .
+ag:StrategicCorridor_GIUK_Gap_12 a ag:StrategicCorridor ; rdfs:label "GIUK Gap" .
+ag:StrategicCorridor_GIUK_Gap_13 a ag:StrategicCorridor ; rdfs:label "GIUK Gap" .
+ag:StrategicCorridor_GIUK_Gap_14 a ag:StrategicCorridor ; rdfs:label "GIUK Gap" .
+ag:StrategicCorridor_Ireland_Atlantic_Gateway_15 a ag:StrategicCorridor ; rdfs:label "Ireland-Atlantic Gateway" .
+ag:StrategicCorridor_Ireland_Atlantic_Gateway_16 a ag:StrategicCorridor ; rdfs:label "Ireland-Atlantic Gateway" .
+ag:StrategicCorridor_Ireland_Atlantic_Gateway_17 a ag:StrategicCorridor ; rdfs:label "Ireland-Atlantic Gateway" .
+ag:StrategicCorridor_Suwalki_Corridor_18 a ag:StrategicCorridor ; rdfs:label "Suwalki Corridor" .
+ag:StrategicCorridor_Suwalki_Corridor_19 a ag:StrategicCorridor ; rdfs:label "Suwalki Corridor" .
+ag:StrategicCorridor_Suwalki_Corridor_20 a ag:StrategicCorridor ; rdfs:label "Suwalki Corridor" .
+ag:StrategicCorridor_Suwalki_Corridor_21 a ag:StrategicCorridor ; rdfs:label "Suwalki Corridor" .
+ag:StrategicCorridor_Arctic_Barents_Corridor_22 a ag:StrategicCorridor ; rdfs:label "Arctic-Barents Corridor" .
+ag:StrategicCorridor_Arctic_Barents_Corridor_23 a ag:StrategicCorridor ; rdfs:label "Arctic-Barents Corridor" .
+ag:StrategicCorridor_Arctic_Barents_Corridor_24 a ag:StrategicCorridor ; rdfs:label "Arctic-Barents Corridor" .
+ag:StrategicCorridor_Arctic_Barents_Corridor_25 a ag:StrategicCorridor ; rdfs:label "Arctic-Barents Corridor" .
+ag:StrategicCorridor_Arctic_Barents_Corridor_26 a ag:StrategicCorridor ; rdfs:label "Arctic-Barents Corridor" .
+ag:StrategicCorridor_Arctic_Barents_Corridor_27 a ag:StrategicCorridor ; rdfs:label "Arctic-Barents Corridor" .
+ag:DependencyClass_Land_Dependencies_0 a ag:DependencyClass ; rdfs:label "Land Dependencies" .
+ag:DependencyClass_Land_Dependencies_0 ag:associatedWithDomain "Land" .
+ag:DependencyClass_Maritime_Dependencies_1 a ag:DependencyClass ; rdfs:label "Maritime Dependencies" .
+ag:DependencyClass_Maritime_Dependencies_1 ag:associatedWithDomain "Maritime" .
+ag:DependencyClass_Air_Dependencies_2 a ag:DependencyClass ; rdfs:label "Air Dependencies" .
+ag:DependencyClass_Air_Dependencies_2 ag:associatedWithDomain "Air" .
+ag:DependencyClass_Space_Dependencies_3 a ag:DependencyClass ; rdfs:label "Space Dependencies" .
+ag:DependencyClass_Space_Dependencies_3 ag:associatedWithDomain "Space" .
+ag:DependencyClass_Cyber_Dependencies_4 a ag:DependencyClass ; rdfs:label "Cyber Dependencies" .
+ag:DependencyClass_Cyber_Dependencies_4 ag:associatedWithDomain "Cyber" .
+ag:DependencyClass_Information_Dependencies_5 a ag:DependencyClass ; rdfs:label "Information Dependencies" .
+ag:DependencyClass_Information_Dependencies_5 ag:associatedWithDomain "Information" .
+ag:DependencyClass_Electromagnetic_Dependencies_6 a ag:DependencyClass ; rdfs:label "Electromagnetic Dependencies" .
+ag:DependencyClass_Electromagnetic_Dependencies_6 ag:associatedWithDomain "Electromagnetic" .
+ag:DependencyClass_Nuclear_Dependencies_7 a ag:DependencyClass ; rdfs:label "Nuclear Dependencies" .
+ag:DependencyClass_Nuclear_Dependencies_7 ag:associatedWithDomain "Nuclear" .
+ag:DependencyClass_Civil_Infrastructure_Dependencies_8 a ag:DependencyClass ; rdfs:label "Civil-Infrastructure Dependencies" .
+ag:DependencyClass_Civil_Infrastructure_Dependencies_8 ag:associatedWithDomain "Civil Infrastructure" .
+ag:DependencyClass_Political_Dependencies_9 a ag:DependencyClass ; rdfs:label "Political Dependencies" .
+ag:DependencyClass_Political_Dependencies_9 ag:associatedWithDomain "Political" .
+ag:DependencyClass_Military_Dependencies_10 a ag:DependencyClass ; rdfs:label "Military Dependencies" .
+ag:DependencyClass_Military_Dependencies_10 ag:associatedWithDomain "Military" .
+ag:DependencyClass_Economic_Dependencies_11 a ag:DependencyClass ; rdfs:label "Economic Dependencies" .
+ag:DependencyClass_Economic_Dependencies_11 ag:associatedWithDomain "Economic" .
+ag:DependencyClass_Intelligence_Dependencies_12 a ag:DependencyClass ; rdfs:label "Intelligence Dependencies" .
+ag:DependencyClass_Intelligence_Dependencies_12 ag:associatedWithDomain "Intelligence" .
+ag:DependencyClass_Diplomatic_Dependencies_13 a ag:DependencyClass ; rdfs:label "Diplomatic Dependencies" .
+ag:DependencyClass_Diplomatic_Dependencies_13 ag:associatedWithDomain "Diplomatic" .
+ag:DependencyClass_Technological_Dependencies_14 a ag:DependencyClass ; rdfs:label "Technological Dependencies" .
+ag:DependencyClass_Technological_Dependencies_14 ag:associatedWithDomain "Technological" .
+ag:Domain_Land_0 a ag:Domain ; rdfs:label "Land" .
+ag:Domain_Land_0 ag:associatedWithDomain "Land" .
+ag:Domain_Maritime_1 a ag:Domain ; rdfs:label "Maritime" .
+ag:Domain_Maritime_1 ag:associatedWithDomain "Maritime" .
+ag:Domain_Air_2 a ag:Domain ; rdfs:label "Air" .
+ag:Domain_Air_2 ag:associatedWithDomain "Air" .
+ag:Domain_Space_3 a ag:Domain ; rdfs:label "Space" .
+ag:Domain_Space_3 ag:associatedWithDomain "Space" .
+ag:Domain_Cyber_4 a ag:Domain ; rdfs:label "Cyber" .
+ag:Domain_Cyber_4 ag:associatedWithDomain "Cyber" .
+ag:Domain_Information_5 a ag:Domain ; rdfs:label "Information" .
+ag:Domain_Information_5 ag:associatedWithDomain "Information" .
+ag:Domain_Electromagnetic_6 a ag:Domain ; rdfs:label "Electromagnetic" .
+ag:Domain_Electromagnetic_6 ag:associatedWithDomain "Electromagnetic" .
+ag:Domain_Nuclear_7 a ag:Domain ; rdfs:label "Nuclear" .
+ag:Domain_Nuclear_7 ag:associatedWithDomain "Nuclear" .
+ag:Domain_Civil_Infrastructure_8 a ag:Domain ; rdfs:label "Civil Infrastructure" .
+ag:Domain_Civil_Infrastructure_8 ag:associatedWithDomain "Civil Infrastructure" .
+ag:Domain_Political_9 a ag:Domain ; rdfs:label "Political" .
+ag:Domain_Political_9 ag:associatedWithDomain "Political" .
+ag:Domain_Military_10 a ag:Domain ; rdfs:label "Military" .
+ag:Domain_Military_10 ag:associatedWithDomain "Military" .
+ag:Domain_Economic_11 a ag:Domain ; rdfs:label "Economic" .
+ag:Domain_Economic_11 ag:associatedWithDomain "Economic" .
+ag:Domain_Intelligence_12 a ag:Domain ; rdfs:label "Intelligence" .
+ag:Domain_Intelligence_12 ag:associatedWithDomain "Intelligence" .
+ag:Domain_Diplomatic_13 a ag:Domain ; rdfs:label "Diplomatic" .
+ag:Domain_Diplomatic_13 ag:associatedWithDomain "Diplomatic" .
+ag:Domain_Technological_14 a ag:Domain ; rdfs:label "Technological" .
+ag:Domain_Technological_14 ag:associatedWithDomain "Technological" .
+ag:EdgeClass_Land_Mobility_Edges_0 a ag:EdgeClass ; rdfs:label "Land-Mobility Edges" .
+ag:EdgeClass_Land_Mobility_Edges_0 ag:associatedWithDomain "Land; Civil Infrastructure; Military" .
+ag:EdgeClass_Maritime_Operations_Edges_1 a ag:EdgeClass ; rdfs:label "Maritime-Operations Edges" .
+ag:EdgeClass_Maritime_Operations_Edges_1 ag:associatedWithDomain "Maritime; Intelligence; Electromagnetic; Military" .
+ag:EdgeClass_Air_Operations_Edges_2 a ag:EdgeClass ; rdfs:label "Air-Operations Edges" .
+ag:EdgeClass_Air_Operations_Edges_2 ag:associatedWithDomain "Air; Electromagnetic; Intelligence; Military" .
+ag:EdgeClass_Space_Service_Edges_3 a ag:EdgeClass ; rdfs:label "Space-Service Edges" .
+ag:EdgeClass_Space_Service_Edges_3 ag:associatedWithDomain "Space; Intelligence; Cyber; Electromagnetic" .
+ag:EdgeClass_Cyber_Dependency_Edges_4 a ag:EdgeClass ; rdfs:label "Cyber-Dependency Edges" .
+ag:EdgeClass_Cyber_Dependency_Edges_4 ag:associatedWithDomain "Cyber; Technological; Civil Infrastructure; Military" .
+ag:EdgeClass_Information_Influence_Edges_5 a ag:EdgeClass ; rdfs:label "Information-Influence Edges" .
+ag:EdgeClass_Information_Influence_Edges_5 ag:associatedWithDomain "Information; Political; Intelligence; Diplomatic" .
+ag:EdgeClass_Electromagnetic_Effect_Edges_6 a ag:EdgeClass ; rdfs:label "Electromagnetic-Effect Edges" .
+ag:EdgeClass_Electromagnetic_Effect_Edges_6 ag:associatedWithDomain "Electromagnetic; Air; Maritime; Space; Cyber" .
+ag:EdgeClass_Nuclear_Effect_Edges_7 a ag:EdgeClass ; rdfs:label "Nuclear-Effect Edges" .
+ag:EdgeClass_Nuclear_Effect_Edges_7 ag:associatedWithDomain "Nuclear; Intelligence; Military; Civil Infrastructure" .
+ag:EdgeClass_Civil_Service_Edges_8 a ag:EdgeClass ; rdfs:label "Civil-Service Edges" .
+ag:EdgeClass_Civil_Service_Edges_8 ag:associatedWithDomain "Civil Infrastructure; Economic; Political; Military" .
+ag:EdgeClass_Political_Governance_Edges_9 a ag:EdgeClass ; rdfs:label "Political-Governance Edges" .
+ag:EdgeClass_Political_Governance_Edges_9 ag:associatedWithDomain "Political; Diplomatic; Information; Military" .
+ag:EdgeClass_Military_Command_Edges_10 a ag:EdgeClass ; rdfs:label "Military-Command Edges" .
+ag:EdgeClass_Military_Command_Edges_10 ag:associatedWithDomain "Military; Land; Maritime; Air; Space; Cyber" .
+ag:EdgeClass_Economic_Supply_Edges_11 a ag:EdgeClass ; rdfs:label "Economic-Supply Edges" .
+ag:EdgeClass_Economic_Supply_Edges_11 ag:associatedWithDomain "Economic; Maritime; Land; Civil Infrastructure" .
+ag:EdgeClass_Intelligence_Assessment_Edges_12 a ag:EdgeClass ; rdfs:label "Intelligence-Assessment Edges" .
+ag:EdgeClass_Intelligence_Assessment_Edges_12 ag:associatedWithDomain "Intelligence; Air; Maritime; Space; Cyber; Electromagnetic" .
+ag:EdgeClass_Diplomatic_Coordination_Edges_13 a ag:EdgeClass ; rdfs:label "Diplomatic-Coordination Edges" .
+ag:EdgeClass_Diplomatic_Coordination_Edges_13 ag:associatedWithDomain "Diplomatic; Political; Information" .
+ag:EdgeClass_Technological_Enablement_Edges_14 a ag:EdgeClass ; rdfs:label "Technological-Enablement Edges" .
+ag:EdgeClass_Technological_Enablement_Edges_14 ag:associatedWithDomain "Technological; Cyber; Intelligence; Maritime; Space; Land" .
+ag:NodeClass_Land_Nodes_0 a ag:NodeClass ; rdfs:label "Land Nodes" .
+ag:NodeClass_Land_Nodes_0 ag:associatedWithDomain "Land; Military; Civil Infrastructure" .
+ag:NodeClass_Maritime_Nodes_1 a ag:NodeClass ; rdfs:label "Maritime Nodes" .
+ag:NodeClass_Maritime_Nodes_1 ag:associatedWithDomain "Maritime; Economic; Civil Infrastructure" .
+ag:NodeClass_Air_Nodes_2 a ag:NodeClass ; rdfs:label "Air Nodes" .
+ag:NodeClass_Air_Nodes_2 ag:associatedWithDomain "Air; Electromagnetic; Military" .
+ag:NodeClass_Space_Nodes_3 a ag:NodeClass ; rdfs:label "Space Nodes" .
+ag:NodeClass_Space_Nodes_3 ag:associatedWithDomain "Space; Intelligence; Cyber; Electromagnetic" .
+ag:NodeClass_Cyber_Nodes_4 a ag:NodeClass ; rdfs:label "Cyber Nodes" .
+ag:NodeClass_Cyber_Nodes_4 ag:associatedWithDomain "Cyber; Technological; Civil Infrastructure; Military" .
+ag:NodeClass_Information_Nodes_5 a ag:NodeClass ; rdfs:label "Information Nodes" .
+ag:NodeClass_Information_Nodes_5 ag:associatedWithDomain "Information; Political; Intelligence; Diplomatic" .
+ag:NodeClass_Electromagnetic_Nodes_6 a ag:NodeClass ; rdfs:label "Electromagnetic Nodes" .
+ag:NodeClass_Electromagnetic_Nodes_6 ag:associatedWithDomain "Electromagnetic; Air; Maritime; Space; Cyber" .
+ag:NodeClass_Nuclear_Nodes_7 a ag:NodeClass ; rdfs:label "Nuclear Nodes" .
+ag:NodeClass_Nuclear_Nodes_7 ag:associatedWithDomain "Nuclear; Military; Intelligence; Civil Infrastructure" .
+ag:NodeClass_Civil_Infrastructure_Nodes_8 a ag:NodeClass ; rdfs:label "Civil-Infrastructure Nodes" .
+ag:NodeClass_Civil_Infrastructure_Nodes_8 ag:associatedWithDomain "Civil Infrastructure; Land; Maritime; Economic" .
+ag:NodeClass_Political_Nodes_9 a ag:NodeClass ; rdfs:label "Political Nodes" .
+ag:NodeClass_Political_Nodes_9 ag:associatedWithDomain "Political; Diplomatic; Information" .
+ag:NodeClass_Military_Nodes_10 a ag:NodeClass ; rdfs:label "Military Nodes" .
+ag:NodeClass_Military_Nodes_10 ag:associatedWithDomain "Military; Land; Maritime; Air; Space; Cyber" .
+ag:NodeClass_Economic_Nodes_11 a ag:NodeClass ; rdfs:label "Economic Nodes" .
+ag:NodeClass_Economic_Nodes_11 ag:associatedWithDomain "Economic; Maritime; Land; Civil Infrastructure" .
+ag:NodeClass_Intelligence_Nodes_12 a ag:NodeClass ; rdfs:label "Intelligence Nodes" .
+ag:NodeClass_Intelligence_Nodes_12 ag:associatedWithDomain "Intelligence; Air; Maritime; Space; Cyber; Electromagnetic" .
+ag:NodeClass_Diplomatic_Nodes_13 a ag:NodeClass ; rdfs:label "Diplomatic Nodes" .
+ag:NodeClass_Diplomatic_Nodes_13 ag:associatedWithDomain "Diplomatic; Political; Information" .
+ag:NodeClass_Technological_Nodes_14 a ag:NodeClass ; rdfs:label "Technological Nodes" .
+ag:NodeClass_Technological_Nodes_14 ag:associatedWithDomain "Technological; Cyber; Intelligence; Maritime; Space; Land" .
+ag:WarfightingFunction_Maneuver_Centered_Functions_0 a ag:WarfightingFunction ; rdfs:label "Maneuver-Centered Functions" .
+ag:WarfightingFunction_Maneuver_Centered_Functions_0 ag:associatedWithDomain "Land; Maritime; Civil Infrastructure; Military" .
+ag:WarfightingFunction_Maritime_Intelligence_and_Maneuver_Functions_1 a ag:WarfightingFunction ; rdfs:label "Maritime Intelligence and Maneuver Functions" .
+ag:WarfightingFunction_Maritime_Intelligence_and_Maneuver_Functions_1 ag:associatedWithDomain "Maritime; GIUK; North Sea; Baltic Sea; Ireland–Atlantic Gateway" .
+ag:WarfightingFunction_Air_and_Integrated_Defence_Functions_2 a ag:WarfightingFunction ; rdfs:label "Air and Integrated-Defence Functions" .
+ag:WarfightingFunction_Air_and_Integrated_Defence_Functions_2 ag:associatedWithDomain "Air; Electromagnetic; Space; Military" .
+ag:WarfightingFunction_Space_and_Intelligence_Functions_3 a ag:WarfightingFunction ; rdfs:label "Space and Intelligence Functions" .
+ag:WarfightingFunction_Space_and_Intelligence_Functions_3 ag:associatedWithDomain "Space; Intelligence; Cyber; Electromagnetic" .
+ag:WarfightingFunction_Cyber_and_Mission_Assurance_Functions_4 a ag:WarfightingFunction ; rdfs:label "Cyber and Mission-Assurance Functions" .
+ag:WarfightingFunction_Cyber_and_Mission_Assurance_Functions_4 ag:associatedWithDomain "Cyber; Technological; Civil Infrastructure; Military" .
+ag:WarfightingFunction_Information_and_Governance_Functions_5 a ag:WarfightingFunction ; rdfs:label "Information and Governance Functions" .
+ag:WarfightingFunction_Information_and_Governance_Functions_5 ag:associatedWithDomain "Information; Political; Diplomatic; Intelligence" .
+ag:WarfightingFunction_Electromagnetic_and_Fires_Functions_6 a ag:WarfightingFunction ; rdfs:label "Electromagnetic and Fires Functions" .
+ag:WarfightingFunction_Electromagnetic_and_Fires_Functions_6 ag:associatedWithDomain "Electromagnetic; Air; Maritime; Space; Cyber" .
+ag:WarfightingFunction_Protection_and_Consequence_Management_Functions_7 a ag:WarfightingFunction ; rdfs:label "Protection and Consequence-Management Functions" .
+ag:WarfightingFunction_Protection_and_Consequence_Management_Functions_7 ag:associatedWithDomain "Nuclear; Civil Infrastructure; Political; Military" .
+ag:WarfightingFunction_Sustainment_and_Protection_Functions_8 a ag:WarfightingFunction ; rdfs:label "Sustainment and Protection Functions" .
+ag:WarfightingFunction_Sustainment_and_Protection_Functions_8 ag:associatedWithDomain "Land; Maritime; Civil Infrastructure; Economic; Military" .
+ag:WarfightingFunction_Intelligence_and_Command_Functions_9 a ag:WarfightingFunction ; rdfs:label "Intelligence and Command Functions" .
+ag:WarfightingFunction_Intelligence_and_Command_Functions_9 ag:associatedWithDomain "Intelligence; Space; Air; Maritime; Cyber; Military" .
+ag:WarfightingFunction_Command_and_Information_Functions_10 a ag:WarfightingFunction ; rdfs:label "Command and Information Functions" .
+ag:WarfightingFunction_Command_and_Information_Functions_10 ag:associatedWithDomain "Political; Diplomatic; Information; Military" .
+ag:WarfightingFunction_All_Joint_Functions_11 a ag:WarfightingFunction ; rdfs:label "All Joint Functions" .
+ag:WarfightingFunction_All_Joint_Functions_11 ag:associatedWithDomain "Land; Maritime; Air; Space; Cyber; Information; Electromagnetic; Nuclear; Civil Infrastructure; Political; Military; Economic; Intelligence; Diplomatic; Technological" .
